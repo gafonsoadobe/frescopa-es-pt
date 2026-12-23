@@ -1,0 +1,64 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "cards",
+  "title": "Cards",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Auto-fill grid (min 257px, gap 24px); cards with 5px radius, light shadow, 16px margins; 4:3 cover images."
+    },
+    {
+      "name": "numbered",
+      "class": "numbered",
+      "description": "Section style: one card per row, image (max 468px, radius 20px) beside the body, alternating sides from 600px; a 300/400px Baskerville counter (10% black) behind each body; wrapper padding 40px (20px 90px from 900px); h3 36px (48px from 900px)."
+    },
+    {
+      "name": "home",
+      "class": "home",
+      "description": "Section style: feature cards in a column (row from 900px), white, 12px radius, card shadow, image max 360px tall, body margins 30/30/34 (30/40/34 from 900px)."
+    },
+    {
+      "name": "card-tiles",
+      "class": "card-tiles",
+      "description": "Section style: centred wrap of 224px product tiles (from 900px), white, 12px radius, card shadow, contain-fit images max 100px, centred h5/h6 titles; section capped at 1200px."
+    },
+    {
+      "name": "background",
+      "class": "background",
+      "description": "Section style after another section: 380px tiles (from 900px), 10px radius, contain-fit images max 256px."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "list",
+      "selector": ".cards > ul",
+      "description": "One <li> per authored row."
+    },
+    {
+      "part": "image",
+      "selector": ".cards-card-image",
+      "description": "Cell holding only a picture (or a bare link to an image asset, converted to a picture); same-origin images get a 750px webp/fallback picture."
+    },
+    {
+      "part": "body",
+      "selector": ".cards-card-body",
+      "description": "Every other non-empty cell: heading, paragraphs and links with the source block rhythm (p .5em/1.5625em, p + p 0/1em)."
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": false,
+      "part": "image",
+      "description": "Per row: picture, or a link to an image URL (delivery-tier assets)."
+    },
+    {
+      "name": "body",
+      "type": "richtext",
+      "required": true,
+      "part": "body",
+      "description": "Per row: heading + text + links."
+    }
+  ]
+}

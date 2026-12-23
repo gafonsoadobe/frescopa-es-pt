@@ -1,0 +1,90 @@
+{
+  "slug": "thanksgiving",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-c8d3756"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "ab013e08db4e",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section (archetype /subscription encoder): a metadata-only section would deliver as an empty section with the shell margin"
+    },
+    {
+      "kind": "media-rehost",
+      "reason": "source pictures (frescopa.coffee media bus) and image-link cells (delivery-tier Dynamic Media URLs) rehosted to DA media/subscription/* and authored as <img> (DA media protocol)"
+    }
+  ],
+  "metadata": {
+    "title": "Thanksgiving",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Thanksgiving",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "url": "https://frescopa.coffee/thanksgiving"
+  },
+  "migratedAt": "2026-12-23T03:24:45Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "2db3827a21a3",
+  "sourceProposedSha": "6c7efd43bc84",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim structural clone of capture via archetype /subscription encoder; content-diff capture vs render main root 0 drops (only teaser eyebrow ROLE SWAP classifier note: source div.eyebrow authored as eyebrow cell); chrome findings foundation-owned (stardust/.work/rollout/cluster-program/cdiff-thanksgiving.txt)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /thanksgiving)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fthanksgiving",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "thanksgiving/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "thanksgiving/_meta.json",
+  "driverVersion": "1"
+}

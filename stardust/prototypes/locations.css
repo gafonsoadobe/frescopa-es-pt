@@ -1,0 +1,124 @@
+/*
+ * Locations modules — the store-locator block (heading + shopfinder panel + map).
+ * Same source block (store-locator) as the home page; values lifted from the source
+ * block CSS and stardust/replica/spec/locations-*.json (geometry identical to index-*).
+ * Canon back-port candidate: the .locator module (shared with index.css).
+ */
+
+/* ---------- store locator ---------- */
+.locator {
+  border-radius: var(--radius-card);
+  background-color: var(--c-secondary);
+}
+
+.locator__frame {
+  display: flex;
+  flex-direction: row;
+  max-height: 450px;
+  margin-bottom: 60px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  background-image: url('assets/backgrounds/shopfinder.svg');
+}
+
+.locator__panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 400px;
+  padding: 0 0 0 80px;
+  background-color: #e05633;
+  opacity: 0.8;
+}
+
+.locator__title {
+  max-width: 265px;
+  margin: 0 0 20px;
+  font: 400 32px/36px var(--font-display);
+  letter-spacing: 0;
+  text-align: left;
+  color: #fff;
+}
+
+.locator__label {
+  margin: 5px 0;
+  font: 700 12px/16px roboto, sans-serif;
+  letter-spacing: 0.96px;
+  text-align: left;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.locator__input {
+  width: 180px;
+  height: 50px;
+  padding: 1px 2px 1px 20px;
+  border: 2px solid #fff;
+  border-radius: 100px;
+  outline: none;
+  background-color: transparent;
+  font: 400 15px/20px roboto, sans-serif;
+  letter-spacing: -0.01px;
+  text-align: left;
+  color: #fff;
+}
+
+.locator__input::placeholder {
+  color: #fff;
+}
+
+.locator__button {
+  width: 100px;
+  height: 50px;
+  margin: 0 0 0 -108px;
+  border: 2px solid transparent;
+  border-radius: 100px;
+  background: #fff;
+  font: 700 16px/21px roboto, sans-serif;
+  letter-spacing: 0;
+  color: var(--c-text);
+  cursor: pointer;
+}
+
+.locator__button:hover {
+  background: var(--c-text);
+  color: #fff;
+}
+
+/* map canvas — Google Maps JS passthrough (index.js) renders into it */
+.locator__map {
+  position: relative;
+  flex-grow: 4;
+  width: 60%;
+  height: 100vh;
+  max-height: 320px;
+  overflow: hidden;
+  background-color: #e5e3df;
+  font-family: roboto, arial, sans-serif;
+}
+
+@media (width <= 768px) {
+  .locator__frame {
+    flex-direction: column-reverse;
+    height: 700px;
+    max-height: 700px;
+    margin-bottom: 0;
+    border-radius: 0;
+  }
+
+  .locator__panel {
+    padding: 30px;
+  }
+
+  .locator__label {
+    margin-top: 10px;
+    text-align: center;
+  }
+
+  .locator__map {
+    width: 100%;
+    height: 660px;
+    max-height: 660px;
+  }
+}
+

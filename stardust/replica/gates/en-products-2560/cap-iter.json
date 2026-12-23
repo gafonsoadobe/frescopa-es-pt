@@ -1,0 +1,177 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-23T00:28:11.176Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/en/products",
+      "http://localhost:8791/en-products-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frescopa.coffee/en/products",
+    "http://localhost:8791/en-products-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.appear > main",
+      "isBody": false,
+      "leaves": 2,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.product-list-page-container > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0.5,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.product-list-page-container > div.product-list-page-wrapper",
+        "tier": 2,
+        "share": 0.5,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 285,
+        "via": "fixed",
+        "selector": "div.ds-widgets.bg-body > div.flex.flex-col > div.ds-widgets_results.flex > div.ds-sdk-no-results__page.mx-auto",
+        "tier": 7,
+        "share": 0.5,
+        "section": 1,
+        "w1": 285,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.appear > main > div.section.product-list-page-container > div.default-content-wrapper",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section.product-list-page-container > div.default-content-wrapper"
+      },
+      {
+        "index": 1,
+        "selector": "body.appear > main > div.section.product-list-page-container > div.product-list-page-wrapper",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section.product-list-page-container > div.product-list-page-wrapper"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 33
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 2,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.5,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.5,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 285,
+        "via": "fixed",
+        "selector": "div.section__inner > div.catalog > div.catalog__results > div.catalog__empty",
+        "tier": 5,
+        "share": 0.5,
+        "section": 1,
+        "w1": 285,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--catalog > div.section__inner"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--catalog > div.section__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 25
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1424px = build 1424px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/en-products-2560/cap-iter.json"
+}

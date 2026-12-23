@@ -1,0 +1,9 @@
+{
+ "variations-subscription-var1": {
+  "verdict": "pass",
+  "reason": "source defect: cards item 2 image is about:error on frescopa.coffee; the source renders the broken-image box as an extra numbered row (+209px). Not reproduced (contentDeviations source-broken-image in the sidecar); every other region matches (pixel 0.94%, clip 0, MISSING/HIDDEN 0)",
+  "waives": [
+   "height"
+  ]
+ }
+}

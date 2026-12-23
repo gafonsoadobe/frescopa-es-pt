@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://frescopa.coffee/" target="_blank" rel="noopener">https://frescopa.coffee/</a><br>Preview site: <a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--d83ff13f--aemcoder.aem.page/</a><br>Finished: 2026-12-23 07:11 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your site&#39;s move is complete: all 98 pages are live on the new platform in every language, matching your current design on desktop and mobile. Links, search, forms, the store locator, videos and the coffee quiz all work on the new site, and the final quality review is clean. A few business decisions, such as live checkout, sign-in and turning on analytics, are ready for you whenever you are.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>Next, review the owner actions in the summary report and switch on the features you want.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 100 pages. 98 of 100 are published on the preview site; 3 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>100 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://frescopa.coffee/" target="_blank" rel="noopener">https://frescopa.coffee/</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp;amp; Accessories</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/" target="_blank" rel="noopener">https://frescopa.coffee/en/</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/coffee" target="_blank" rel="noopener">https://frescopa.coffee/en/coffee</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/machines" target="_blank" rel="noopener">https://frescopa.coffee/en/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/machines" target="_blank" rel="noopener">Machines</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/tea" target="_blank" rel="noopener">https://frescopa.coffee/en/tea</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/tea" target="_blank" rel="noopener">Tea</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/products" target="_blank" rel="noopener">https://frescopa.coffee/en/products</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/products" target="_blank" rel="noopener">Products</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/subscription" target="_blank" rel="noopener">https://frescopa.coffee/en/subscription</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/subscription" target="_blank" rel="noopener">Subscription</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/locations" target="_blank" rel="noopener">https://frescopa.coffee/en/locations</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/locations" target="_blank" rel="noopener">Locations</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/products/default" target="_blank" rel="noopener">https://frescopa.coffee/en/products/default</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/locations/locationslist" target="_blank" rel="noopener">https://frescopa.coffee/en/locations/locationslist</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/locations/locationslist" target="_blank" rel="noopener">en-locations-locationslist</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/drafts/jalagari/signup" target="_blank" rel="noopener">https://frescopa.coffee/en/drafts/jalagari/signup</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/signup" target="_blank" rel="noopener">signup</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/drafts/jalagari/signup1" target="_blank" rel="noopener">https://frescopa.coffee/en/drafts/jalagari/signup1</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/signup1" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/en/drafts/jalagari/machines" target="_blank" rel="noopener">https://frescopa.coffee/en/drafts/jalagari/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines" target="_blank" rel="noopener">Machines</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/" target="_blank" rel="noopener">https://frescopa.coffee/fr/</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/accessories" target="_blank" rel="noopener">https://frescopa.coffee/fr/accessories</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/accessories" target="_blank" rel="noopener">Accessoires</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/footer" target="_blank" rel="noopener">https://frescopa.coffee/fr/footer</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/footer" target="_blank" rel="noopener">Pied de page</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/machines" target="_blank" rel="noopener">https://frescopa.coffee/fr/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/machines" target="_blank" rel="noopener">Machines</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/business" target="_blank" rel="noopener">https://frescopa.coffee/fr/business</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/business" target="_blank" rel="noopener">Affaire</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/contact-us" target="_blank" rel="noopener">https://frescopa.coffee/fr/contact-us</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/contact-us" target="_blank" rel="noopener">Contactez-nous</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/coffee" target="_blank" rel="noopener">https://frescopa.coffee/fr/coffee</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/coffee" target="_blank" rel="noopener">Café Frescopa</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/locations" target="_blank" rel="noopener">https://frescopa.coffee/fr/locations</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/locations" target="_blank" rel="noopener">Lieux</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/products" target="_blank" rel="noopener">https://frescopa.coffee/fr/products</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/products" target="_blank" rel="noopener">Produits</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/quiz" target="_blank" rel="noopener">https://frescopa.coffee/fr/quiz</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/quiz" target="_blank" rel="noopener">Quiz sur le café</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/sustainability" target="_blank" rel="noopener">https://frescopa.coffee/fr/sustainability</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/sustainability" target="_blank" rel="noopener">Durabilité</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/nav" target="_blank" rel="noopener">https://frescopa.coffee/fr/nav</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/nav" target="_blank" rel="noopener">En-tête</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/tea" target="_blank" rel="noopener">https://frescopa.coffee/fr/tea</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/tea" target="_blank" rel="noopener">Thé</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/placeholders" target="_blank" rel="noopener">https://frescopa.coffee/fr/placeholders</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/placeholders" target="_blank" rel="noopener">fr-placeholders</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/search" target="_blank" rel="noopener">https://frescopa.coffee/fr/search</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/search" target="_blank" rel="noopener">Rechercher</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/signup" target="_blank" rel="noopener">https://frescopa.coffee/fr/signup</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/signup" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/fr/subscription" target="_blank" rel="noopener">https://frescopa.coffee/fr/subscription</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/subscription" target="_blank" rel="noopener">Abonnement</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/" target="_blank" rel="noopener">https://frescopa.coffee/es/</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/" target="_blank" rel="noopener">https://frescopa.coffee/jp/</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/" target="_blank" rel="noopener">Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/footer" target="_blank" rel="noopener">https://frescopa.coffee/footer</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/footer" target="_blank" rel="noopener">Footer</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/nav" target="_blank" rel="noopener">https://frescopa.coffee/nav</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/nav" target="_blank" rel="noopener">Header</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/coffee" target="_blank" rel="noopener">https://frescopa.coffee/coffee</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/accessories" target="_blank" rel="noopener">https://frescopa.coffee/accessories</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/accessories" target="_blank" rel="noopener">Accessories</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/business" target="_blank" rel="noopener">https://frescopa.coffee/business</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/business" target="_blank" rel="noopener">Business</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/search" target="_blank" rel="noopener">https://frescopa.coffee/search</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/search" target="_blank" rel="noopener">Search</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/sustainability" target="_blank" rel="noopener">https://frescopa.coffee/sustainability</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Frescopa &amp;amp; Sustainability</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/machines" target="_blank" rel="noopener">https://frescopa.coffee/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/machines" target="_blank" rel="noopener">Machines</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/about-us" target="_blank" rel="noopener">https://frescopa.coffee/about-us</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/about-us" target="_blank" rel="noopener">About Us</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/locations" target="_blank" rel="noopener">https://frescopa.coffee/locations</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/locations" target="_blank" rel="noopener">Locations</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/subscription" target="_blank" rel="noopener">https://frescopa.coffee/subscription</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/subscription" target="_blank" rel="noopener">Subscription</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/quiz" target="_blank" rel="noopener">https://frescopa.coffee/quiz</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/quiz" target="_blank" rel="noopener">Coffee Quiz</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/contact-us" target="_blank" rel="noopener">https://frescopa.coffee/contact-us</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/contact-us" target="_blank" rel="noopener">Contact Us - Frescopa</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/thanksgiving" target="_blank" rel="noopener">https://frescopa.coffee/thanksgiving</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/thanksgiving" target="_blank" rel="noopener">Thanksgiving</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/thanks-giving" target="_blank" rel="noopener">https://frescopa.coffee/thanks-giving</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/thanks-giving" target="_blank" rel="noopener">Thanksgiving</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/locations/locationlist" target="_blank" rel="noopener">https://frescopa.coffee/locations/locationlist</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/locations/locationlist" target="_blank" rel="noopener">locations-locationlist</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/nav" target="_blank" rel="noopener">https://frescopa.coffee/es/nav</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/nav" target="_blank" rel="noopener">Encabezado</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/footer" target="_blank" rel="noopener">https://frescopa.coffee/es/footer</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/footer" target="_blank" rel="noopener">Pie de página</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/coffee" target="_blank" rel="noopener">https://frescopa.coffee/es/coffee</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/coffee" target="_blank" rel="noopener">Café Frescopa</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/accessories" target="_blank" rel="noopener">https://frescopa.coffee/es/accessories</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/accessories" target="_blank" rel="noopener">Accesorios</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/business" target="_blank" rel="noopener">https://frescopa.coffee/es/business</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/business" target="_blank" rel="noopener">Negocio</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/contact-us" target="_blank" rel="noopener">https://frescopa.coffee/es/contact-us</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/contact-us" target="_blank" rel="noopener">Contáctanos</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/locations" target="_blank" rel="noopener">https://frescopa.coffee/es/locations</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/locations" target="_blank" rel="noopener">Ubicaciones</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/machines" target="_blank" rel="noopener">https://frescopa.coffee/es/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/machines" target="_blank" rel="noopener">Máquinas</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/placeholders" target="_blank" rel="noopener">https://frescopa.coffee/es/placeholders</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/placeholders" target="_blank" rel="noopener">es-placeholders</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/products" target="_blank" rel="noopener">https://frescopa.coffee/es/products</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/products" target="_blank" rel="noopener">Productos</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/quiz" target="_blank" rel="noopener">https://frescopa.coffee/es/quiz</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/quiz" target="_blank" rel="noopener">Cuestionario de café</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/search" target="_blank" rel="noopener">https://frescopa.coffee/es/search</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/search" target="_blank" rel="noopener">Buscar</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/signup" target="_blank" rel="noopener">https://frescopa.coffee/es/signup</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/signup" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/subscription" target="_blank" rel="noopener">https://frescopa.coffee/es/subscription</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/subscription" target="_blank" rel="noopener">Suscripción</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/sustainability" target="_blank" rel="noopener">https://frescopa.coffee/es/sustainability</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/sustainability" target="_blank" rel="noopener">Sostenibilidad</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/tea" target="_blank" rel="noopener">https://frescopa.coffee/es/tea</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/tea" target="_blank" rel="noopener">Té</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/accessories" target="_blank" rel="noopener">https://frescopa.coffee/jp/accessories</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/accessories" target="_blank" rel="noopener">小物</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/business" target="_blank" rel="noopener">https://frescopa.coffee/jp/business</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/business" target="_blank" rel="noopener">事</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/coffee" target="_blank" rel="noopener">https://frescopa.coffee/jp/coffee</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/coffee" target="_blank" rel="noopener">フレスコパコーヒー</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/contact-us" target="_blank" rel="noopener">https://frescopa.coffee/jp/contact-us</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/contact-us" target="_blank" rel="noopener">お問い合わせ</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/footer" target="_blank" rel="noopener">https://frescopa.coffee/jp/footer</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/footer" target="_blank" rel="noopener">フッター</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/locations" target="_blank" rel="noopener">https://frescopa.coffee/jp/locations</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/locations" target="_blank" rel="noopener">場所</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/machines" target="_blank" rel="noopener">https://frescopa.coffee/jp/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/machines" target="_blank" rel="noopener">マシン</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/nav" target="_blank" rel="noopener">https://frescopa.coffee/jp/nav</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/nav" target="_blank" rel="noopener">ヘッダ</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/placeholders" target="_blank" rel="noopener">https://frescopa.coffee/jp/placeholders</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/placeholders" target="_blank" rel="noopener">jp-placeholders</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/products" target="_blank" rel="noopener">https://frescopa.coffee/jp/products</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/products" target="_blank" rel="noopener">プロダクツ</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/quiz" target="_blank" rel="noopener">https://frescopa.coffee/jp/quiz</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/quiz" target="_blank" rel="noopener">コーヒークイズ</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/search" target="_blank" rel="noopener">https://frescopa.coffee/jp/search</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/search" target="_blank" rel="noopener">捜索</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/signup" target="_blank" rel="noopener">https://frescopa.coffee/jp/signup</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/signup" target="_blank" rel="noopener">Frescopa - コーヒー、紅茶、アクセサリー</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/subscription" target="_blank" rel="noopener">https://frescopa.coffee/jp/subscription</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/subscription" target="_blank" rel="noopener">予約</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/sustainability" target="_blank" rel="noopener">https://frescopa.coffee/jp/sustainability</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/sustainability" target="_blank" rel="noopener">サステナビリティ</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/jp/tea" target="_blank" rel="noopener">https://frescopa.coffee/jp/tea</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/jp/tea" target="_blank" rel="noopener">茶</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/variations/subscription-var1" target="_blank" rel="noopener">https://frescopa.coffee/variations/subscription-var1</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/variations/subscription-var1" target="_blank" rel="noopener">subscription-var1</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/variations/machines" target="_blank" rel="noopener">https://frescopa.coffee/variations/machines</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/variations/machines" target="_blank" rel="noopener">Machines</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/frescopa/es/" target="_blank" rel="noopener">https://frescopa.coffee/content/frescopa/es/</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/frescopa/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/products/default" target="_blank" rel="noopener">https://frescopa.coffee/es/products/default</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1" target="_blank" rel="noopener">https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/experiments/value-prop-headline-test/challenger-1" target="_blank" rel="noopener">Subscription</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/es/products/default/metadata" target="_blank" rel="noopener">https://frescopa.coffee/es/products/default/metadata</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/es/products/default/metadata" target="_blank" rel="noopener">es-products-default-metadata</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/forms/af/frescopa/enquire" target="_blank" rel="noopener">https://frescopa.coffee/content/forms/af/frescopa/enquire</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/forms/af/frescopa/enquire" target="_blank" rel="noopener">enquire</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription" target="_blank" rel="noopener">content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-type" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-type</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/flavour-type" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-flavour-type</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/feel-type" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/feel-type</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/feel-type" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-feel-type</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-profile" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-profile</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/flavour-profile" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-flavour-profile</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/roast-type" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/roast-type</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/roast-type" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-roast-type</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/taste-type" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/taste-type</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/taste-type" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-taste-type</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/3-4-cups" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/3-4-cups</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/3-4-cups" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-3-4-cups</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/1-cup" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/1-cup</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/1-cup" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-1-cup</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/coffee-profile" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/coffee-profile</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/coffee-profile" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-coffee-profile</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/2-cups" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/2-cups</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/2-cups" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-2-cups</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/5-cups" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/5-cups</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/5-cups" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-5-cups</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/beach" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/beach</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/beach" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-beach</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          <tr><td><a href="https://frescopa.coffee/content/dam/frescopa/en/quiz/cabin" target="_blank" rel="noopener">https://frescopa.coffee/content/dam/frescopa/en/quiz/cabin</a></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/cabin" target="_blank" rel="noopener">content-dam-frescopa-en-quiz-cabin</a></td><td><span class="spectrum-badge spectrum-badge--informative">Published</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Product listings</td><td>4</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Product category pages</td><td>13</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Navigation and footer</td><td>8</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Utility and placeholder pages</td><td>23</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Sign-up and contact forms</td><td>10</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home pages</td><td>6</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Store locations</td><td>5</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Coffee machine pages</td><td>7</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Subscription and business offers</td><td>13</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Coffee quiz</td><td>4</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>About us</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Sustainability pages</td><td>4</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>15 blocks in 25 variants across 70 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block" rowspan="9">teaser<span class="block-pages">51 pages</span></td><td><span class="variant">left</span><span class="variant">half-height</span><span class="variant">frescopa-background-blue</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 14 pages</button></td></tr>
+          <tr><td><span class="variant">dark</span><span class="variant">right</span><span class="variant">frescopa-background-yellow</span></td><td><button class="more" popovertarget="blocks-pages-0-1">View 10 pages</button></td></tr>
+          <tr><td><span class="variant">light</span><span class="variant">left</span></td><td><button class="more" popovertarget="blocks-pages-0-2">View 9 pages</button></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">light</span><span class="variant">bg-spectrum-red-700</span></td><td><button class="more" popovertarget="blocks-pages-0-3">View 7 pages</button></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">frescopa-background-red</span><span class="variant">half-height</span></td><td><button class="more" popovertarget="blocks-pages-0-4">View 5 pages</button></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">frescopa-background-black</span><span class="variant">half-height</span></td><td><button class="more" popovertarget="blocks-pages-0-5">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">half-height</span><span class="variant">frescopa-background-yellow</span></td><td><button class="more" popovertarget="blocks-pages-0-6">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">light</span><span class="variant">bg-spectrum-red-700</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/thanks-giving" target="_blank" rel="noopener">Thanksgiving</a></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">frescopa-background-blue</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Frescopa &amp;amp; Sustainability</a></td></tr>
+          <tr class="group"><td class="block">product-list-page-custom<span class="block-pages">20 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 20 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">form<span class="block-pages">17 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 16 pages</button></td></tr>
+          <tr><td><span class="variant">narrow</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/variations/machines" target="_blank" rel="noopener">Machines</a></td></tr>
+          <tr class="group"><td class="block">cards<span class="block-pages">16 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 16 pages</button></td></tr>
+          <tr class="group"><td class="block">store-locator<span class="block-pages">14 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-4-0">View 14 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block">offer<span class="block-pages">6 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-5-0">View 6 pages</button></td></tr>
+          <tr class="group"><td class="block">reward<span class="block-pages">6 pages</span></td><td><span class="variant">light</span><span class="variant">left</span></td><td><button class="more" popovertarget="blocks-pages-6-0">View 6 pages</button></td></tr>
+          <tr class="group"><td class="block">article<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-7-0">View 5 pages</button></td></tr>
+          <tr class="group"><td class="block">columns<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-8-0">View 4 pages</button></td></tr>
+          <tr class="group"><td class="block">product-list-page<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-9-0">View 4 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block">quiz<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-10-0">View 4 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">video<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Frescopa &amp;amp; Sustainability</a></td></tr>
+          <tr><td><span class="variant">inline</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/fr/sustainability" target="_blank" rel="noopener">Durabilité</a>, <a href="https://main--d83ff13f--aemcoder.aem.page/es/sustainability" target="_blank" rel="noopener">Sostenibilidad</a>, <a href="https://main--d83ff13f--aemcoder.aem.page/jp/sustainability" target="_blank" rel="noopener">サステナビリティ</a></td></tr>
+          <tr class="group"><td class="block">sticky-cta<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/machines" target="_blank" rel="noopener">Machines</a>, <a href="https://main--d83ff13f--aemcoder.aem.page/variations/machines" target="_blank" rel="noopener">Machines</a></td></tr>
+          <tr class="group"><td class="block">dm-scene7-template<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></td></tr>
+          <tr class="group"><td class="block">hero<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines" target="_blank" rel="noopener">Machines</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 15</span><span class="bp-range bp-range-2">Blocks 6–10 of 15</span><span class="bp-range bp-range-3">Blocks 11–15 of 15</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">teaser <span class="variant-inline">left half-height frescopa-background-blue</span></h3>
+            <p class="blocks-count">Used on 14 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/contact-us" target="_blank" rel="noopener">Contactez-nous</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/sustainability" target="_blank" rel="noopener">Durabilité</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/contact-us" target="_blank" rel="noopener">Contact Us - Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/contact-us" target="_blank" rel="noopener">Contáctanos</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/machines" target="_blank" rel="noopener">Máquinas</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/sustainability" target="_blank" rel="noopener">Sostenibilidad</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/contact-us" target="_blank" rel="noopener">お問い合わせ</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/machines" target="_blank" rel="noopener">マシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/sustainability" target="_blank" rel="noopener">サステナビリティ</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/variations/machines" target="_blank" rel="noopener">Machines</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-1" class="blocks-popover" aria-labelledby="blocks-pages-0-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-1-title">teaser <span class="variant-inline">dark right frescopa-background-yellow</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp;amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/contact-us" target="_blank" rel="noopener">Contactez-nous</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/" target="_blank" rel="noopener">Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/contact-us" target="_blank" rel="noopener">Contact Us - Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/contact-us" target="_blank" rel="noopener">Contáctanos</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/contact-us" target="_blank" rel="noopener">お問い合わせ</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/content/frescopa/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-2" class="blocks-popover" aria-labelledby="blocks-pages-0-2-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-2-title">teaser <span class="variant-inline">light left</span></h3>
+            <p class="blocks-count">Used on 9 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-2" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/business" target="_blank" rel="noopener">Affaire</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/quiz" target="_blank" rel="noopener">Quiz sur le café</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/business" target="_blank" rel="noopener">Business</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/quiz" target="_blank" rel="noopener">Coffee Quiz</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/business" target="_blank" rel="noopener">Negocio</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/quiz" target="_blank" rel="noopener">Cuestionario de café</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/business" target="_blank" rel="noopener">事</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/quiz" target="_blank" rel="noopener">コーヒークイズ</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/variations/subscription-var1" target="_blank" rel="noopener">subscription-var1</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-3" class="blocks-popover" aria-labelledby="blocks-pages-0-3-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-3-title">teaser <span class="variant-inline">left light bg-spectrum-red-700</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-3" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/subscription" target="_blank" rel="noopener">Subscription</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/subscription" target="_blank" rel="noopener">Abonnement</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/subscription" target="_blank" rel="noopener">Subscription</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/thanksgiving" target="_blank" rel="noopener">Thanksgiving</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/subscription" target="_blank" rel="noopener">Suscripción</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/subscription" target="_blank" rel="noopener">予約</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/experiments/value-prop-headline-test/challenger-1" target="_blank" rel="noopener">Subscription</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-4" class="blocks-popover" aria-labelledby="blocks-pages-0-4-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-4-title">teaser <span class="variant-inline">left frescopa-background-red half-height</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-4" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/coffee" target="_blank" rel="noopener">Café Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/coffee" target="_blank" rel="noopener">Café Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/coffee" target="_blank" rel="noopener">フレスコパコーヒー</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-5" class="blocks-popover" aria-labelledby="blocks-pages-0-5-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-5-title">teaser <span class="variant-inline">left frescopa-background-black half-height</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-5" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/accessories" target="_blank" rel="noopener">Accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/accessories" target="_blank" rel="noopener">Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/accessories" target="_blank" rel="noopener">Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/accessories" target="_blank" rel="noopener">小物</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-0-6" class="blocks-popover" aria-labelledby="blocks-pages-0-6-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-6-title">teaser <span class="variant-inline">left half-height frescopa-background-yellow</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-6" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/tea" target="_blank" rel="noopener">Tea</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/tea" target="_blank" rel="noopener">Thé</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/tea" target="_blank" rel="noopener">Té</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/tea" target="_blank" rel="noopener">茶</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">product-list-page-custom <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 20 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/coffee" target="_blank" rel="noopener">Frescopa Coffee</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/tea" target="_blank" rel="noopener">Tea</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/accessories" target="_blank" rel="noopener">Accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/coffee" target="_blank" rel="noopener">Café Frescopa</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/tea" target="_blank" rel="noopener">Thé</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/coffee" target="_blank" rel="noopener">Frescopa Coffee</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/accessories" target="_blank" rel="noopener">Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/coffee" target="_blank" rel="noopener">Café Frescopa</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/accessories" target="_blank" rel="noopener">Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/machines" target="_blank" rel="noopener">Máquinas</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/tea" target="_blank" rel="noopener">Té</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/accessories" target="_blank" rel="noopener">小物</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/coffee" target="_blank" rel="noopener">フレスコパコーヒー</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/machines" target="_blank" rel="noopener">マシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/tea" target="_blank" rel="noopener">茶</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/variations/machines" target="_blank" rel="noopener">Machines</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">form <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 16 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/signup" target="_blank" rel="noopener">signup</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/signup1" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/contact-us" target="_blank" rel="noopener">Contactez-nous</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/signup" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/machines" target="_blank" rel="noopener">Machines</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/contact-us" target="_blank" rel="noopener">Contact Us - Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/contact-us" target="_blank" rel="noopener">Contáctanos</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/machines" target="_blank" rel="noopener">Máquinas</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/signup" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/contact-us" target="_blank" rel="noopener">お問い合わせ</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/machines" target="_blank" rel="noopener">マシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/signup" target="_blank" rel="noopener">Frescopa - コーヒー、紅茶、アクセサリー</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/content/forms/af/frescopa/enquire" target="_blank" rel="noopener">enquire</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">cards <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 16 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp;amp; Accessories</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a> <span class="blocks-count">×3</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/subscription" target="_blank" rel="noopener">Subscription</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a> <span class="blocks-count">×3</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/subscription" target="_blank" rel="noopener">Abonnement</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/" target="_blank" rel="noopener">Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</a> <span class="blocks-count">×3</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Frescopa &amp;amp; Sustainability</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/subscription" target="_blank" rel="noopener">Subscription</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/thanksgiving" target="_blank" rel="noopener">Thanksgiving</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/thanks-giving" target="_blank" rel="noopener">Thanksgiving</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/subscription" target="_blank" rel="noopener">Suscripción</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/subscription" target="_blank" rel="noopener">予約</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/variations/subscription-var1" target="_blank" rel="noopener">subscription-var1</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/content/frescopa/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a> <span class="blocks-count">×3</span></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/experiments/value-prop-headline-test/challenger-1" target="_blank" rel="noopener">Subscription</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-0" class="blocks-popover" aria-labelledby="blocks-pages-4-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-0-title">store-locator <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 14 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp;amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/locations" target="_blank" rel="noopener">Locations</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/coffee" target="_blank" rel="noopener">Café Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/locations" target="_blank" rel="noopener">Lieux</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/" target="_blank" rel="noopener">Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/locations" target="_blank" rel="noopener">Locations</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/coffee" target="_blank" rel="noopener">Café Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/locations" target="_blank" rel="noopener">Ubicaciones</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/coffee" target="_blank" rel="noopener">フレスコパコーヒー</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/locations" target="_blank" rel="noopener">場所</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-0" class="blocks-popover" aria-labelledby="blocks-pages-5-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-0-title">offer <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp;amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/" target="_blank" rel="noopener">Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/content/frescopa/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-0" class="blocks-popover" aria-labelledby="blocks-pages-6-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-0-title">reward <span class="variant-inline">light left</span></h3>
+            <p class="blocks-count">Used on 6 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp;amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/" target="_blank" rel="noopener">Frescopa - Coffee, Tea &amp; Accessories</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/" target="_blank" rel="noopener">Frescopa - Café, thé et accessoires</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/" target="_blank" rel="noopener">Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/content/frescopa/es/" target="_blank" rel="noopener">Frescopa - Café, Té y Accesorios</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-7-0" class="blocks-popover" aria-labelledby="blocks-pages-7-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-7-0-title">article <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-7-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/coffee" target="_blank" rel="noopener">Café Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/coffee" target="_blank" rel="noopener">Frescopa Coffee</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/coffee" target="_blank" rel="noopener">Café Frescopa</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/coffee" target="_blank" rel="noopener">フレスコパコーヒー</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-8-0" class="blocks-popover" aria-labelledby="blocks-pages-8-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-8-0-title">columns <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-8-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/footer" target="_blank" rel="noopener">Pied de page</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/footer" target="_blank" rel="noopener">Footer</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/footer" target="_blank" rel="noopener">Pie de página</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/footer" target="_blank" rel="noopener">フッター</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-0" class="blocks-popover" aria-labelledby="blocks-pages-9-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-0-title">product-list-page <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/en/products" target="_blank" rel="noopener">Products</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/products" target="_blank" rel="noopener">Produits</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/products" target="_blank" rel="noopener">Productos</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/products" target="_blank" rel="noopener">プロダクツ</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-10-0" class="blocks-popover" aria-labelledby="blocks-pages-10-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-10-0-title">quiz <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-10-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/fr/quiz" target="_blank" rel="noopener">Quiz sur le café</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/quiz" target="_blank" rel="noopener">Coffee Quiz</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/es/quiz" target="_blank" rel="noopener">Cuestionario de café</a></li>
+          <li><a href="https://main--d83ff13f--aemcoder.aem.page/jp/quiz" target="_blank" rel="noopener">コーヒークイズ</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

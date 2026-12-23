@@ -1,0 +1,73 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-23T04:21:51.523Z",
+  "url": "https://frescopa.coffee/es/search",
+  "width": 360,
+  "vh": 900,
+  "height": 1581,
+  "settle": true,
+  "chunks": 2,
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 1581,
+    "pct": 0,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    1581,
+    1581
+  ],
+  "noiseFloor": 0,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [],
+  "variableShare": 0,
+  "maskArg": "",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-23T04:22:14.168Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": "en-US",
+    "vh": null,
+    "headed": true,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-23T04:21:49.749Z",
+    "contentHash": "sha256:a1b0d7c570e90f7e376aaeadaf17b71ea54992895bd16abef0554b3a1c4e685e"
+  }
+}

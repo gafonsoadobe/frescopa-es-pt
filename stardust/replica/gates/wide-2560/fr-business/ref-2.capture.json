@@ -1,0 +1,27 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/fr/business",
+  "width": 2560,
+  "vh": 900,
+  "height": 1029,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "at": "2026-12-23T06:01:57.077Z"
+}

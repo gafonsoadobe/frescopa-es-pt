@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/es/tea",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/es-tea",
+    "capturedAt": "2026-12-23T03:32:44.297Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-360/es-tea/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-condensed-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:13:35.981Z"
+}

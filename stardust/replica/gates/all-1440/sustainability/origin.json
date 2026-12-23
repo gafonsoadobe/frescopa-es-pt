@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/sustainability",
+  "reference": {
+    "dir": "stardust/replica/gates/sustainability-1440",
+    "capturedAt": "2026-12-23T01:03:21.685Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 2.02,
+    "variableRows": 576,
+    "maskArg": "4272:576"
+  },
+  "note": "reused stardust/replica/gates/sustainability-1440/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-23T05:03:32.576Z"
+}

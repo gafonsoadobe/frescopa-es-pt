@@ -1,0 +1,67 @@
+{
+ "source": "file:///workspace/d83ff13f/stardust/prototypes/quiz-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "MYBARISTA COFFEE QUIZ"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Give us the skinny (or the breve) on your coffee."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Where would you choose to enjoy your favourite coffee???"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "With your toes in the sand...."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Watching the sunrise."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "In a rustic villa abroad."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Cozied up in a cabin."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Question 1 of 4"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.section__inner",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

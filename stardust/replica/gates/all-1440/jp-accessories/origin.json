@@ -1,0 +1,23 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/jp/accessories",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/jp-accessories",
+    "capturedAt": "2026-12-23T03:23:11.199Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/jp-accessories/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-condensed-fallback",
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal",
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T04:42:10.810Z"
+}

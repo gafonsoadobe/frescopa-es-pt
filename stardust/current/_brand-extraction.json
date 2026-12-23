@@ -1,0 +1,1332 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-22T23:17:02.870Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json#aggregate",
+      "stardust/current/pages/*.json (98 records)",
+      "stardust/current/pages/index.html",
+      "stardust/current/pages/*.html (header/footer landmarks)",
+      "https://frescopa.coffee/styles/styles.css",
+      "https://frescopa.coffee/styles/fonts.css",
+      "https://frescopa.coffee/icons/frescopa_logo.svg"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "1.1.5",
+    "notes": [
+      "Heading family: census aggregate.type.headingFamily reads \"roboto\" because the 12 footer column <h6> elements repeat on every page (98 pages x 12 = 1176 headings at 15px/500, e.g. https://frescopa.coffee/ footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h6). Every content heading h1-h5 is \"Baskerville, serif\" (452 headings; styles.css h1-h5 rules, e.g. h2 { font: normal normal normal 48px/52px Baskerville, serif }). headingFamily is therefore recorded as Baskerville; the footer h6 is recorded as a roboto label style (type.labelStyle).",
+      "Baskerville has no @font-face on the source: it is a system font (macOS/iOS ship it; most Windows/Linux machines fall back to the generic serif). No file can be captured; the replica must reproduce the same stack (Baskerville, serif) and accept platform fallback, or license a webfont as an explicit inconsistency-register entry.",
+      "Body family: body/p rules declare \"Roboto, sans-serif\" (styles.css body { font: normal normal normal 18px/24px Roboto, sans-serif }) while buttons/nav/footer use the custom property --type-base-font-family \"roboto, roboto-fallback\". CSS family matching is case-insensitive, so both resolve to the self-hosted @font-face roboto (fonts.css). The Google Fonts <link> for Roboto/Google Sans in the captured <head> is injected by the Google Maps widget (store-locator), not by the site stylesheet.",
+      "Palette selection: the 8 entries are the census colours that the site's own brand custom properties declare (--frescopa-color-background #F4E9DC, -brand #A33532, -primary #00647D, -secondary #DC6E52, -tertiary #EBA439, -text #58181D; home customProps) plus the page background #ffffff and the Shop-Now button fill #95351d (census role secondary). Dropped despite census weight: #2b2b2b (weight 600; nav icon buttons text/border and the link-hover target; ~= --frescopa-color-black #2C2C2C), #ffbb63 (258; form input borders on /machines), #000000 (58; Google-Maps chrome), #7a4a2f (48; quiz h2), #e5e3df / #1a73e8 / #0000008a / #0000001f / #000000de (Google-Maps widget chrome), #e05633 (store-locator inner panel), #854d0e, #fefce8, #f7ede0e6, #2f2318 (single draft page).",
+      "Census palette roles: the census tagged #58181d roles [text, heading], #ffffff [background], #00647d [primary], #95351d [secondary], #f4e9dc [surface], #2b2b2b [accent], #ffbb63 [border]; brand roles brand/accent-1/accent-2 are taken from the --frescopa-color-* custom property names.",
+      "Border radius: census count-mode is 20px (346, dominated by contact/machines form inputs, e.g. https://frescopa.coffee/contact-us form > div:nth-of-type(2) > input) while the area-mode is 12px (259 elements, 61.2M px^2: the teaser/offer/store-locator panels on every home locale). Home-only mode is 12px (12 elements). Recorded: primary 12px (area-weighted, the visible card/panel motif), secondary 20px (count mode, inputs), buttons 24px (button radius), pill 100px. The site's own --shape-border-radius-1..3 tokens (3px/8px/24px) are mostly unused by the frescopa blocks.",
+      "Icon font: census iconFont.families is empty; the only glyphs observed are VideoJS player-chrome glyphs (vjs-icon-placeholder, U+F101 etc., on /sustainability locale pages). That is the vendor video player's font, not a brand icon font: iconFont = null. Site icons are SVG files under /icons/ (e.g. /icons/frescopa_logo.svg via span.icon).",
+      "Census aggregate.logo.source is \"none\" (the logo <img> renders at 16x16 attribute size inside span.icon); the logo was located in the header DOM: header .nav-brand a[aria-label=\"Home - Frescopa\"] span.icon-frescopa_logo img[src=\"/icons/frescopa_logo.svg\"].",
+      "Favicon: none on the source (crawl found no <link rel=icon>); favicon = null.",
+      "Cross-promo: the only heading cluster meeting the 0.6 overlap threshold (anchor \"Machines\", 63 pages; Accessories, Fréscopa Coffee & Tea, Coffee, Tea, About Fréscopa) is the site footer's column headings (<h6> in <footer>), already captured as system component site-footer; it is not an interior cross-promo band, so crossPromo.detected = false.",
+      "Hero image: home media records carry intrinsic width/height but no rects; the teaser background image (1360x480 attributes, aspect 2.83, first section at y=140 in census surfaces main > div:nth-of-type(1)) is the only candidate inside the first viewport above the area threshold. rect is null.",
+      "Locales: the 98 pages span four locales (en root + /en, /es, /fr, /jp); header and footer are the same component with localized copy (fingerprints differ only by text).",
+      "h6 (footer column headings) is not a Baskerville level: roboto 15px/24px weight 500, letter-spacing 0.6px, colour #58181d (census https://frescopa.coffee/ footer h6). It is omitted from type.levels and recorded in type.labelStyle.",
+      "Containers: main > .section > div { max-width: 1360px } and --site-width: 1360px (styles.css L156, L444); the census surfaces confirm #nav maxWidth 1360px. cap-probe sizing.json was not run in this pass, so containerMaxWidth is CSS-declared, not probe-measured."
+    ]
+  },
+  "site": {
+    "name": "Fréscopa",
+    "tagline": "Smiles one cup at a time.",
+    "originUrl": "https://frescopa.coffee",
+    "taglineSource": "footer text, https://frescopa.coffee/ <footer>"
+  },
+  "origins": [
+    {
+      "origin": "https://frescopa.coffee",
+      "role": "primary",
+      "pagesCaptured": 98,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "img",
+    "sourceSelector": "header .nav-brand a[aria-label=\"Home - Frescopa\"] img[src=\"/icons/frescopa_logo.svg\"]",
+    "url": "https://frescopa.coffee/icons/frescopa_logo.svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 1391,
+    "intrinsicHeight": 378,
+    "fills": [
+      "#58181d",
+      "#eaa33a",
+      "#fff"
+    ],
+    "synthesized": false,
+    "synthesizedBasis": null
+  },
+  "favicon": null,
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 2048,
+      "bgArea": 503558331,
+      "usedAs": [
+        "background",
+        "text",
+        "border"
+      ],
+      "byProp": {
+        "background": 1104,
+        "text": 596,
+        "button-text": 140,
+        "button-background": 60,
+        "border": 10,
+        "heading": 138
+      },
+      "sourceSelectors": [
+        "body"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/en/drafts/jalagari/machines",
+          "selector": "body",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/es/machines",
+          "selector": "body",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/fr/machines",
+          "selector": "body",
+          "prop": "background"
+        }
+      ],
+      "cssSource": "styles.css body { background-color:#fff }"
+    },
+    {
+      "role": "surface",
+      "value": "#f4e9dc",
+      "occurrences": 218,
+      "bgArea": 110723668,
+      "usedAs": [
+        "background",
+        "text"
+      ],
+      "byProp": {
+        "background": 216,
+        "text": 2
+      },
+      "sourceSelectors": [
+        "main > div:nth-of-type(2) > div > div > div"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/fr/",
+          "selector": "main > div:nth-of-type(2) > div > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/content/frescopa/es/",
+          "selector": "main > div:nth-of-type(2) > div > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/en/",
+          "selector": "main > div:nth-of-type(2) > div > div > div",
+          "prop": "background"
+        }
+      ],
+      "cssSource": "--frescopa-color-background: #F4E9DC"
+    },
+    {
+      "role": "text-primary",
+      "value": "#58181d",
+      "occurrences": 11152,
+      "bgArea": 3920,
+      "usedAs": [
+        "text",
+        "background"
+      ],
+      "byProp": {
+        "text": 9080,
+        "link": 452,
+        "background": 98,
+        "heading": 1522
+      },
+      "sourceSelectors": [
+        "#nav > div:nth-of-type(3) > div > ul > li:nth-of-type(1) > a",
+        "main > div:nth-of-type(2) > div:nth-of-type(1) > h2"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/sustainability",
+          "selector": "#nav > div:nth-of-type(3) > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        },
+        {
+          "url": "https://frescopa.coffee/sustainability",
+          "selector": "main > div:nth-of-type(2) > div:nth-of-type(1) > h2",
+          "prop": "text"
+        },
+        {
+          "url": "https://frescopa.coffee/fr/footer",
+          "selector": "#nav > div:nth-of-type(3) > div > ul > li:nth-of-type(1) > a",
+          "prop": "text"
+        }
+      ],
+      "cssSource": "--frescopa-color-text: #58181D; body { color: #58181D }"
+    },
+    {
+      "role": "primary",
+      "value": "#00647d",
+      "occurrences": 264,
+      "bgArea": 10209460,
+      "usedAs": [
+        "background"
+      ],
+      "byProp": {
+        "background": 154,
+        "button-background": 110
+      },
+      "sourceSelectors": [
+        "main > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+        "div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(1) > div:nth-of-type(2) > p:nth-of-type(2) > a"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/fr/",
+          "selector": "main > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/content/frescopa/es/",
+          "selector": "main > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/jp/",
+          "selector": "main > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+          "prop": "background"
+        }
+      ],
+      "cssSource": "--frescopa-color-primary: #00647D"
+    },
+    {
+      "role": "secondary",
+      "value": "#95351d",
+      "occurrences": 116,
+      "bgArea": 297710,
+      "usedAs": [
+        "background",
+        "border"
+      ],
+      "byProp": {
+        "background": 34,
+        "border": 24,
+        "button-background": 34,
+        "button-border": 24
+      },
+      "sourceSelectors": [
+        "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > a"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/content/frescopa/es/",
+          "selector": "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > a",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/en/",
+          "selector": "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > a",
+          "prop": "background"
+        }
+      ],
+      "cssSource": null
+    },
+    {
+      "role": "brand",
+      "value": "#a33532",
+      "occurrences": 118,
+      "bgArea": 10381145,
+      "usedAs": [
+        "background"
+      ],
+      "byProp": {
+        "background": 118
+      },
+      "sourceSelectors": [
+        "header > div:nth-of-type(2) > div > div"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/coffee",
+          "selector": "header > div:nth-of-type(2) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/en/coffee",
+          "selector": "header > div:nth-of-type(2) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/es/coffee",
+          "selector": "header > div:nth-of-type(2) > div > div",
+          "prop": "background"
+        }
+      ],
+      "cssSource": "--frescopa-color-brand: #A33532"
+    },
+    {
+      "role": "accent-1",
+      "value": "#eba439",
+      "occurrences": 36,
+      "bgArea": 9404960,
+      "usedAs": [
+        "background",
+        "border"
+      ],
+      "byProp": {
+        "background": 28,
+        "border": 8
+      },
+      "sourceSelectors": [
+        "main > div:nth-of-type(1) > div > div"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/content/frescopa/es/",
+          "selector": "main > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/en/",
+          "selector": "main > div:nth-of-type(1) > div > div",
+          "prop": "background"
+        }
+      ],
+      "cssSource": "--frescopa-color-tertiary: #EBA439"
+    },
+    {
+      "role": "accent-2",
+      "value": "#dc6e52",
+      "occurrences": 22,
+      "bgArea": 3547552,
+      "usedAs": [
+        "background"
+      ],
+      "byProp": {
+        "background": 22
+      },
+      "sourceSelectors": [
+        "main > div:nth-of-type(3) > div > div",
+        "main > div > div:nth-of-type(2) > div"
+      ],
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(3) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/es/",
+          "selector": "main > div:nth-of-type(3) > div > div",
+          "prop": "background"
+        },
+        {
+          "url": "https://frescopa.coffee/fr/",
+          "selector": "main > div:nth-of-type(3) > div > div",
+          "prop": "background"
+        }
+      ],
+      "cssSource": "--frescopa-color-secondary: #DC6E52"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Baskerville",
+      "stack": "Baskerville, serif",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "56px",
+        "48px",
+        "36px",
+        "32px",
+        "24px"
+      ],
+      "lineHeights": [
+        "56px",
+        "52px",
+        "42px",
+        "32px",
+        "30px"
+      ],
+      "letterSpacing": [
+        "0.04em",
+        "0.04em",
+        "0.04em",
+        "0",
+        "0"
+      ],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3",
+        "h4",
+        "h5"
+      ],
+      "headingCount": 452,
+      "source": {
+        "url": "https://frescopa.coffee/styles/styles.css",
+        "rule": "h1 { font: normal normal normal 56px/56px Baskerville, serif } … h5 { font: normal normal normal 24px/30px Baskerville, serif }"
+      }
+    },
+    "bodyFamily": {
+      "name": "Roboto",
+      "stack": "roboto, roboto-fallback, sans-serif",
+      "weights": [
+        400,
+        500,
+        700
+      ],
+      "sizes": [
+        "18px",
+        "13px",
+        "12px"
+      ],
+      "lineHeights": [
+        "24px",
+        "24px",
+        "16px"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "body",
+        "p",
+        "li",
+        "a.button"
+      ],
+      "textCount": 975,
+      "source": {
+        "url": "https://frescopa.coffee/styles/styles.css",
+        "rule": "body { font: normal normal normal 18px/24px Roboto, sans-serif } ; --type-base-font-family: roboto, roboto-fallback"
+      }
+    },
+    "monoFamily": null,
+    "condensedFamily": {
+      "name": "roboto-condensed",
+      "stack": "roboto-condensed, roboto-condensed-fallback, sans-serif",
+      "weights": [
+        700
+      ],
+      "count": 48,
+      "note": "census families[3]: 48 headings; --type-condensed-font-family"
+    },
+    "labelStyle": {
+      "fontFamily": "roboto, roboto-fallback",
+      "fontSize": "15px",
+      "fontWeight": 500,
+      "lineHeight": "24px",
+      "letterSpacing": "0.6px",
+      "use": "footer column headings (h6)",
+      "source": {
+        "url": "https://frescopa.coffee/",
+        "selector": "footer > div > div > div:nth-of-type(1) > div:nth-of-type(1) > h6",
+        "prop": "font"
+      }
+    },
+    "buttonStyle": {
+      "fontFamily": "roboto, roboto-fallback",
+      "fontSize": "16px",
+      "fontWeight": 500,
+      "letterSpacing": "1.28px",
+      "textTransform": "none"
+    },
+    "eyebrowStyle": {
+      "fontFamily": "Roboto, sans-serif",
+      "fontSize": "12px",
+      "fontWeight": 700,
+      "lineHeight": "16px",
+      "letterSpacing": "0.96px",
+      "textTransform": "uppercase",
+      "source": {
+        "url": "https://frescopa.coffee/",
+        "selector": "main > div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > p",
+        "prop": "font"
+      }
+    },
+    "levels": {
+      "h1": {
+        "fontSize": 56,
+        "fontWeight": 400,
+        "lineHeight": "56px",
+        "letterSpacing": "0.04em",
+        "count": 4,
+        "score": 112
+      },
+      "h2": {
+        "fontSize": 48,
+        "fontWeight": 400,
+        "lineHeight": "52px",
+        "letterSpacing": "0.04em",
+        "count": 50,
+        "score": 339.41
+      },
+      "h3": {
+        "fontSize": 36,
+        "fontWeight": 400,
+        "lineHeight": "42px",
+        "letterSpacing": "0.04em",
+        "count": 109,
+        "score": 375.85
+      },
+      "h4": {
+        "fontSize": 32,
+        "fontWeight": 400,
+        "lineHeight": "32px",
+        "letterSpacing": "0",
+        "count": 34,
+        "score": 186.59
+      },
+      "h5": {
+        "fontSize": 24,
+        "fontWeight": 400,
+        "lineHeight": "30px",
+        "letterSpacing": "0",
+        "count": 84,
+        "score": 219.96
+      }
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.167,
+        1.333,
+        1.125,
+        1.333
+      ],
+      "matchedScale": null,
+      "note": "h1..h5 = 56/48/36/32/24px; ratios 1.167, 1.333, 1.125, 1.333 match no single canonical scale (±0.025)."
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://frescopa.coffee/fonts/roboto-regular.woff2",
+        "family": "roboto",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "localPath": "stardust/current/assets/fonts/roboto-regular.woff2",
+        "sourceCssRule": "@font-face { font-family: roboto; font-style: normal; font-weight: 400; font-display: swap; src: url('../fonts/roboto-regular.woff2') format('woff2'); } (https://frescopa.coffee/styles/fonts.css)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://frescopa.coffee/fonts/roboto-medium.woff2",
+        "family": "roboto",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "localPath": "stardust/current/assets/fonts/roboto-medium.woff2",
+        "sourceCssRule": "@font-face { font-family: roboto; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/roboto-medium.woff2') format('woff2'); } (https://frescopa.coffee/styles/fonts.css)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://frescopa.coffee/fonts/roboto-bold.woff2",
+        "family": "roboto",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "localPath": "stardust/current/assets/fonts/roboto-bold.woff2",
+        "sourceCssRule": "@font-face { font-family: roboto; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/roboto-bold.woff2') format('woff2'); } (https://frescopa.coffee/styles/fonts.css)",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://frescopa.coffee/fonts/roboto-condensed-bold.woff2",
+        "family": "roboto-condensed",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "localPath": "stardust/current/assets/fonts/roboto-condensed-bold.woff2",
+        "sourceCssRule": "@font-face { font-family: roboto-condensed; font-style: normal; font-weight: 700; font-display: swap; src: url('../fonts/roboto-condensed-bold.woff2') format('woff2'); } (https://frescopa.coffee/styles/fonts.css)",
+        "licensingFlag": "open"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "scale": [
+      4,
+      8,
+      16,
+      24,
+      32,
+      40,
+      48,
+      64,
+      72,
+      96,
+      120,
+      144,
+      192
+    ],
+    "scaleSource": "styles.css :root --spacing-xxsmall 4px … --spacing-xxhuge 192px (home customProps)",
+    "observedModes": [
+      {
+        "value": "10px",
+        "count": 8280
+      },
+      {
+        "value": "20px",
+        "count": 2078
+      },
+      {
+        "value": "16px",
+        "count": 1446
+      },
+      {
+        "value": "7px",
+        "count": 1372
+      },
+      {
+        "value": "40px",
+        "count": 1227
+      },
+      {
+        "value": "24px",
+        "count": 1214
+      },
+      {
+        "value": "3.75px",
+        "count": 1176
+      },
+      {
+        "value": "12px",
+        "count": 1069
+      }
+    ],
+    "sectionPadding": "40px",
+    "sectionPaddingSource": "styles.css main > .section { margin: var(--spacing-xbig) 0 } (40px); first section margin-top 70px at >=900px",
+    "containerMaxWidth": "1360px",
+    "containerGutter": "32px",
+    "containerGutterSource": "main > .section > div { padding: 0 var(--spacing-big) } at >=900px; 24px below",
+    "gridGap": "24px",
+    "gridGapSource": "--grid-3-gutters: 24px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "12px",
+      "secondary": "20px",
+      "pill": "100px",
+      "button": "24px",
+      "primarySources": [
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(1) > div > div"
+        },
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(2) > div > div > div"
+        },
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(3) > div > div"
+        }
+      ],
+      "secondarySources": [
+        {
+          "url": "https://frescopa.coffee/contact-us",
+          "selector": "div:nth-of-type(4) > div > div > div > div > form > div:nth-of-type(2) > input"
+        },
+        {
+          "url": "https://frescopa.coffee/contact-us",
+          "selector": "div:nth-of-type(4) > div > div > div > div > form > div:nth-of-type(3) > input"
+        },
+        {
+          "url": "https://frescopa.coffee/contact-us",
+          "selector": "div:nth-of-type(4) > div > div > div > div > form > div:nth-of-type(4) > input"
+        }
+      ],
+      "pillSources": [
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > div > input"
+        },
+        {
+          "url": "https://frescopa.coffee/",
+          "selector": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > div > button"
+        },
+        {
+          "url": "https://frescopa.coffee/es/",
+          "selector": "div:nth-of-type(3) > div > div > div > div:nth-of-type(1) > div > div > input"
+        }
+      ],
+      "occurrences": {
+        "20px": 346,
+        "12px": 259,
+        "24px": 120,
+        "2px": 98,
+        "5px": 72,
+        "8px": 66,
+        "14px": 36,
+        "4px": 34,
+        "50px": 34,
+        "10px": 24,
+        "10px 10px 0px 0px": 24,
+        "100px": 20,
+        "18px": 8
+      },
+      "censusCountMode": "20px",
+      "censusAreaMode": "12px"
+    },
+    "shadows": [
+      {
+        "value": "rgba(0, 0, 0, 0.05) 0px 3px 5px 0px",
+        "uses": "header",
+        "count": 196,
+        "sources": [
+          {
+            "url": "https://frescopa.coffee/",
+            "selector": "header > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frescopa.coffee/about-us",
+            "selector": "header > div:nth-of-type(2) > div"
+          },
+          {
+            "url": "https://frescopa.coffee/accessories",
+            "selector": "header > div:nth-of-type(2) > div"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.12) 0px 10px 20px 0px",
+        "uses": "card",
+        "count": 84,
+        "sources": [
+          {
+            "url": "https://frescopa.coffee/",
+            "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(1)"
+          },
+          {
+            "url": "https://frescopa.coffee/",
+            "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(2)"
+          },
+          {
+            "url": "https://frescopa.coffee/",
+            "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(3)"
+          }
+        ]
+      },
+      {
+        "value": "rgba(0, 0, 0, 0.1) 0px 10px 20px 0px",
+        "uses": "card-alt",
+        "count": 24,
+        "sources": [
+          {
+            "url": "https://frescopa.coffee/content/frescopa/es/",
+            "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(1)"
+          },
+          {
+            "url": "https://frescopa.coffee/content/frescopa/es/",
+            "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(2)"
+          },
+          {
+            "url": "https://frescopa.coffee/content/frescopa/es/",
+            "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(3)"
+          }
+        ]
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(rgba(0, 0, 0, 0.8), rgba(255, 255, 255, 0))",
+        "uses": "video-overlay (VideoJS text-track/control scrim)",
+        "count": 6,
+        "sources": [
+          {
+            "url": "https://frescopa.coffee/es/sustainability",
+            "selector": "#video-abxkgr1dc > div:nth-of-type(6)"
+          },
+          {
+            "url": "https://frescopa.coffee/es/sustainability",
+            "selector": "#video-r14cg4gy9 > div:nth-of-type(6)"
+          },
+          {
+            "url": "https://frescopa.coffee/fr/sustainability",
+            "selector": "#video-qrwdbkh23 > div:nth-of-type(6)"
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "colour-block-teaser",
+        "evidence": "rounded 12px teaser panels on brand-colour grounds via section classes frescopa-background-yellow (14 uses), -blue (15), -red (5), -black (4) across captured HTML; home hero = yellow #eba439 teaser with illustration"
+      },
+      {
+        "name": "hero-with-illustration",
+        "evidence": "home teaser: illustrated image right, Baskerville headline + eyebrow + pill CTA left (pages/index.html .teaser.dark.right.frescopa-background-yellow)"
+      },
+      {
+        "name": "offer-band",
+        "evidence": "cream (#f4e9dc) offer panel with headline, body and #95351d pill CTA (offer block, home locales)"
+      },
+      {
+        "name": "store-locator-map",
+        "evidence": "#dc6e52 panel with Google Map (store-locator block, home + locations)"
+      },
+      {
+        "name": "icon-category-cards",
+        "evidence": "5-up white cards with 0 10px 20px rgba(0,0,0,.12) shadow, \"Shop all Fréscopa products.\" (home cards block)"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "2-up image cards with 10px 10px 0 0 image radius and Learn More / Subscribe CTAs (home cards block)"
+      },
+      {
+        "name": "reward-banner",
+        "evidence": "teal (#00647d) banner with reward-banner-v1.svg ground, \"Rewards unclaimed is a Gift missed!\" (reward block, 6 home-locale pages)"
+      },
+      {
+        "name": "promo-bar",
+        "evidence": "#a33532 announcement bar above nav, \"FREE SHIPPING FROM $35 …\" + SHOP NOW (header, all 98 pages)"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "cream footer, brand column + 5 link columns (footer, all 98 pages)"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#00647d",
+        "color": "#ffffff",
+        "borderRadius": "24px",
+        "padding": "8px 19.2px",
+        "fontWeight": 500,
+        "fontSize": "16px",
+        "letterSpacing": "1.28px",
+        "border": "2px solid transparent",
+        "shadow": null,
+        "hoverDelta": "none on teaser/cards CTAs (census hover.changed=false); form submit: background → #666666, border → #ffffff (census aggregate.hover[1], 32)",
+        "source": {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div > div:nth-of-type(4) > a",
+          "prop": "background"
+        }
+      },
+      "secondary": {
+        "background": "#95351d",
+        "color": "#ffffff",
+        "borderRadius": "24px",
+        "padding": "8px 19.2px",
+        "fontWeight": 500,
+        "fontSize": "16px",
+        "letterSpacing": "1.28px",
+        "border": "3px solid #95351d",
+        "shadow": null,
+        "hoverDelta": "text → #383838 (census aggregate.hover[2], 12)",
+        "source": {
+          "url": "https://frescopa.coffee/",
+          "selector": "main > div:nth-of-type(2) > div > div > div > div:nth-of-type(2) > a",
+          "prop": "background"
+        }
+      },
+      "form": {
+        "background": "#00647d",
+        "color": "#ffffff",
+        "borderRadius": "50px",
+        "padding": "15px 40px",
+        "fontWeight": 500,
+        "fontSize": "18px",
+        "letterSpacing": "1.44px",
+        "shadow": null,
+        "source": {
+          "url": "https://frescopa.coffee/contact-us",
+          "selector": "#submit-5c76d60ff7",
+          "prop": "background"
+        }
+      }
+    },
+    "dualCTAPattern": null,
+    "linkHover": {
+      "from": "#58181d",
+      "to": "#2b2b2b",
+      "count": 40,
+      "source": {
+        "url": "https://frescopa.coffee/accessories",
+        "selector": "div > div > div:nth-of-type(2) > div:nth-of-type(3) > ol > li:nth-of-type(1) > div:nth-of-type(2) > a"
+      }
+    },
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": null,
+      "padding": null,
+      "shadow": "rgba(0, 0, 0, 0.12) 0px 10px 20px 0px",
+      "border": null,
+      "source": {
+        "url": "https://frescopa.coffee/",
+        "selector": "main > div:nth-of-type(4) > div:nth-of-type(2) > div > ul > li:nth-of-type(1)"
+      },
+      "note": "category cards: radius/padding not captured by the census"
+    },
+    "panels": {
+      "borderRadius": "12px",
+      "note": "teaser/offer/store-locator panels",
+      "source": {
+        "url": "https://frescopa.coffee/",
+        "selector": "main > div:nth-of-type(1) > div > div"
+      }
+    },
+    "inputs": {
+      "borderRadius": "20px",
+      "padding": null,
+      "border": "#ffbb63 (machines form inputs)",
+      "focusRing": null,
+      "sources": [
+        {
+          "url": "https://frescopa.coffee/contact-us",
+          "selector": "div:nth-of-type(4) > div > div > div > div > form > div:nth-of-type(2) > input"
+        },
+        {
+          "url": "https://frescopa.coffee/en/drafts/jalagari/machines",
+          "selector": "div:nth-of-type(2) > div > div > div > form > fieldset > div:nth-of-type(1) > input",
+          "prop": "border"
+        }
+      ]
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 98,
+      "headingSequence": [],
+      "ctaLabels": [
+        "SHOP NOW",
+        "Coffee",
+        "Tea",
+        "Machines",
+        "Accessories",
+        "Locations",
+        "Sustainability",
+        "Search",
+        "Sign in"
+      ],
+      "domFingerprintHash": "sha256:755b9012a854cc89…",
+      "exampleSlug": "index",
+      "exampleSelector": "header",
+      "examplePages": [
+        "about-us",
+        "accessories",
+        "business",
+        "coffee"
+      ],
+      "localeVariants": [
+        {
+          "pages": 46,
+          "first": "FREE SHIPPING FROM $35 &amp; FREE COFFEE SAMPLES with code Frescopa."
+        },
+        {
+          "pages": 18,
+          "first": "ENVÍO GRATIS DESDE $35 Y MUESTRAS DE CAFÉ GRATIS con el código Frescopa."
+        },
+        {
+          "pages": 17,
+          "first": "LIVRAISON GRATUITE À PARTIR DE 35 $ ET ÉCHANTILLONS DE CAFÉ GRATUITS avec le code Frescopa."
+        },
+        {
+          "pages": 17,
+          "first": "$ 35から送料無料&amp;コードFrescopaで無料のコーヒーサンプル。"
+        }
+      ],
+      "note": "promo bar (#a33532) + nav: logo, 6 links, search, sign-in, cart; header shadow rgba(0,0,0,0.05) 0 3px 5px; --nav-height 70px"
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 98,
+      "headingSequence": [
+        "Fréscopa Coffee & Tea",
+        "Machines",
+        "Coffee",
+        "Tea",
+        "Accessories",
+        "About Fréscopa"
+      ],
+      "ctaLabels": [
+        "info@frescopa.coffee",
+        "About Us",
+        "Find a Retailer",
+        "Fréscopa Enterprise",
+        "Sustainability",
+        "Blog"
+      ],
+      "domFingerprintHash": "sha256:a172fc3ddff813cb…",
+      "exampleSlug": "index",
+      "exampleSelector": "footer",
+      "examplePages": [
+        "about-us",
+        "accessories",
+        "business",
+        "coffee"
+      ],
+      "localeVariants": [
+        {
+          "pages": 46,
+          "first": "Fréscopa Coffee &amp; Tea"
+        },
+        {
+          "pages": 18,
+          "first": "Fréscopa Café &amp; Té"
+        },
+        {
+          "pages": 17,
+          "first": ":frescopa_logo&nbsp;:"
+        },
+        {
+          "pages": 17,
+          "first": "フレスコパ コーヒー&amp;ティー"
+        }
+      ],
+      "note": "background #f4e9dc; legal row: Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social Responsibility | Site Map"
+    },
+    {
+      "name": "background-motif-small",
+      "kind": "background-motif",
+      "occurrences": 5,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": null,
+      "exampleSlug": "index",
+      "exampleSelector": null,
+      "examplePages": [
+        "index",
+        "en",
+        "es",
+        "fr",
+        "content-frescopa-es"
+      ],
+      "exampleBlock": {
+        "url": "https://frescopa.coffee/styles/backgrounds/small.svg",
+        "domPath": null,
+        "boundingClientRect": null,
+        "backgroundSize": null,
+        "backgroundPosition": null,
+        "note": "used on 6 home-locale pages; selector not captured"
+      }
+    },
+    {
+      "name": "background-motif-big",
+      "kind": "background-motif",
+      "occurrences": 4,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": null,
+      "exampleSlug": "en",
+      "exampleSelector": "main > .section + .background",
+      "examplePages": [
+        "en",
+        "fr",
+        "jp",
+        "content-frescopa-es"
+      ],
+      "exampleBlock": {
+        "url": "https://frescopa.coffee/styles/backgrounds/big.svg",
+        "domPath": "main > .section + .background",
+        "boundingClientRect": null,
+        "backgroundSize": "cover",
+        "backgroundPosition": "center center",
+        "note": "styles.css L572: background: var(--frescopa-color-background) url(../../styles/backgrounds/big.svg) no-repeat center center/cover"
+      }
+    },
+    {
+      "name": "background-motif-reward-banner-v1",
+      "kind": "background-motif",
+      "occurrences": 5,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "domFingerprintHash": null,
+      "exampleSlug": "index",
+      "exampleSelector": null,
+      "examplePages": [
+        "index",
+        "en",
+        "es",
+        "fr",
+        "content-frescopa-es"
+      ],
+      "exampleBlock": {
+        "url": "https://frescopa.coffee/styles/backgrounds/reward-banner-v1.svg",
+        "domPath": null,
+        "boundingClientRect": null,
+        "backgroundSize": null,
+        "backgroundPosition": null,
+        "note": "reward banner ground, 6 home-locale pages"
+      }
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Your perfect coffee in four questions away!",
+    "heroEyebrow": "MYBARISTA COFFEE QUIZ...",
+    "heroSubcopy": null,
+    "heroImage": {
+      "url": "https://frescopa.coffee/media_16d1b6ae5df297ba08072ceabac42bde14b12fce1.png?width=2000&format=webply&optimize=medium",
+      "alt": "",
+      "source": "img",
+      "domPath": "main > div.section.teaser-container .teaser .background picture > img",
+      "localPath": null,
+      "rect": null,
+      "intrinsic": {
+        "width": 1360,
+        "height": 480
+      }
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "Take our Coffee Quiz",
+    "ctaSamples": [
+      "Take our Coffee Quiz",
+      "Shop Now",
+      "Learn More",
+      "Subscribe",
+      "Claim Rewards"
+    ],
+    "navItems": [
+      "Coffee",
+      "Tea",
+      "Machines",
+      "Accessories",
+      "Locations",
+      "Sustainability",
+      "Search",
+      "Sign in"
+    ],
+    "footerHeadings": [
+      "Fréscopa Coffee & Tea",
+      "Machines",
+      "Coffee",
+      "Tea",
+      "Accessories",
+      "About Fréscopa"
+    ],
+    "firstParagraph": "With a MyBarista subscription, savor hand-selected coffees—each chosen for their unique taste and aroma—delivered right to your door every month. Experience new flavors, curated for your lifestyle.",
+    "tone": {
+      "guess": "professional-warm",
+      "evidence": "sensory, second-person invitations (\"Fall in love with rich aromas and bold flavors—every single day\", \"Surprise your loved ones…\"); short exclamatory promos (\"Bundles!!!\", \"Rewards unclaimed is a Gift missed!\"); sentence-case headings, no jargon"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "Search",
+        "total": 102,
+        "pageCount": 98,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Sign in",
+        "total": 98,
+        "pageCount": 98,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Sustainability",
+        "total": 94,
+        "pageCount": 46,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Blog",
+        "total": 66,
+        "pageCount": 64,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Machines",
+        "total": 65,
+        "pageCount": 63,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Coffee",
+        "total": 47,
+        "pageCount": 46,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Tea",
+        "total": 47,
+        "pageCount": 46,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      },
+      {
+        "label": "Accessories",
+        "total": 47,
+        "pageCount": 46,
+        "pages": [
+          "about-us",
+          "accessories",
+          "business",
+          "coffee",
+          "contact-us",
+          "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription"
+        ]
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "Machines",
+        "total": 65,
+        "pageCount": 63,
+        "level": 6
+      },
+      {
+        "text": "Accessories",
+        "total": 49,
+        "pageCount": 46,
+        "level": 6
+      },
+      {
+        "text": "Fréscopa Coffee & Tea",
+        "total": 47,
+        "pageCount": 46,
+        "level": 6
+      },
+      {
+        "text": "Coffee",
+        "total": 47,
+        "pageCount": 46,
+        "level": 6
+      },
+      {
+        "text": "Tea",
+        "total": 47,
+        "pageCount": 46,
+        "level": 6
+      },
+      {
+        "text": "About Fréscopa",
+        "total": 47,
+        "pageCount": 46,
+        "level": 6
+      },
+      {
+        "text": "Café",
+        "total": 37,
+        "pageCount": 35,
+        "level": 6
+      },
+      {
+        "text": "Accesorios",
+        "total": 21,
+        "pageCount": 19,
+        "level": 5
+      },
+      {
+        "text": "Fréscopa Café & Té",
+        "total": 19,
+        "pageCount": 18,
+        "level": 6
+      },
+      {
+        "text": "Máquinas",
+        "total": 19,
+        "pageCount": 18,
+        "level": 6
+      },
+      {
+        "text": "Té",
+        "total": 19,
+        "pageCount": 18,
+        "level": 6
+      },
+      {
+        "text": "Sobre Fréscopa",
+        "total": 19,
+        "pageCount": 18,
+        "level": 6
+      }
+    ],
+    "toneMetrics": {
+      "headingsTotal": 838,
+      "headingsUppercasePercent": 0,
+      "distinctHeadings": 179,
+      "distinctCtaLabels": 128
+    },
+    "note": "ctaFrequency is built from pages/*.json ctas[].label; pages/*.json links[] holds hrefs only, so no closed-list link-text supplement was possible."
+  },
+  "crossPromo": {
+    "detected": false,
+    "anchorHeading": null,
+    "cluster": null,
+    "pages": null,
+    "pageCount": null,
+    "totalPages": 98
+  },
+  "register": "brand",
+  "registerEvidence": "home is a marketing landing surface: illustrated hero with a quiz CTA, subscription offer, store locator, product-category cards, rewards banner; sign-in and cart exist but no content is gated."
+}

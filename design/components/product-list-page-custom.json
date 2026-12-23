@@ -1,0 +1,67 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-list-page-custom",
+  "title": "Product list page",
+  "looks": [
+    {
+      "name": "default",
+      "description": "2-up product grid below 900px (Filters / Sort By toolbar), 3-up above with a zero-width facets column; count, sort menu and pagination hidden at every width as on the source."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "facets",
+      "selector": ".plp-facets",
+      "description": "Empty facets column (one 20px flex gap from 900px)."
+    },
+    {
+      "part": "title",
+      "selector": ".plp-title",
+      "description": "Count and sort menu (hidden)."
+    },
+    {
+      "part": "toolbar",
+      "selector": ".plp-menu",
+      "description": "Filters / Sort By outline buttons, below 900px only."
+    },
+    {
+      "part": "list",
+      "selector": ".plp-list",
+      "description": "Grid of product tiles."
+    },
+    {
+      "part": "product",
+      "selector": ".plp-product",
+      "repeats": true,
+      "description": "Picture (75% wide, 1:1.2 contain) linked to the product, Baskerville name, description link, condensed price."
+    },
+    {
+      "part": "pagination",
+      "selector": ".plp-pagination",
+      "description": "Page size / page selects (hidden)."
+    }
+  ],
+  "properties": [
+    {
+      "name": "category",
+      "type": "text",
+      "required": false,
+      "part": "list",
+      "description": "Config row `category | <id>` (source model; text-as-metadata)."
+    },
+    {
+      "name": "url-path",
+      "type": "text",
+      "required": false,
+      "part": "list",
+      "description": "Config row `urlPath | <category path>`; with /config.json present the block refreshes prices from the commerce catalog service for this path."
+    },
+    {
+      "name": "products",
+      "type": "richtext",
+      "required": true,
+      "part": "product",
+      "description": "One row per product (static catalog snapshot): picture | name link + description link + price."
+    }
+  ]
+}

@@ -1,0 +1,1836 @@
+{
+ "archetype": "https://frescopa.coffee/coffee",
+ "width": 1440,
+ "tolerance": 2,
+ "probes": {
+  "teaser": ".teaser",
+  "plp": ".product-list-page-custom",
+  "li": ".product-list-page-custom li",
+  "h3": "main h3"
+ },
+ "archetypeRaw": {
+  "sections": [
+   {
+    "label": "teaser-container",
+    "h": 200
+   },
+   {
+    "label": "product-list-page-custom-container.dm-scene7-template-container",
+    "h": 1918
+   }
+  ],
+  "probes": {
+   "teaser": {
+    "sel": ".teaser",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 1360,
+      "h": 200
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(163, 53, 50)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "12px",
+     "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+     "image": {
+      "w": 1360,
+      "h": 200
+     },
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "THERE'S NOTHING QUITE LIKE Frescopa Coffee"
+   },
+   "plp": {
+    "sel": ".product-list-page-custom",
+    "count": 2,
+    "first": {
+     "rect": {
+      "w": 1360,
+      "h": 634
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "0px",
+     "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+     "image": {
+      "w": 315,
+      "h": 378
+     },
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+   },
+   "li": {
+    "sel": ".product-list-page-custom li",
+    "count": 6,
+    "first": {
+     "rect": {
+      "w": 420,
+      "h": 584
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 13px/24px 400",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": {
+      "w": 315,
+      "h": 378
+     },
+     "listStyle": "none",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "House Blend - Dark RoastA bold blend of Arabica and Robusta "
+   },
+   "h3": {
+    "sel": "main h3",
+    "count": 3,
+    "first": {
+     "rect": {
+      "w": 540,
+      "h": 56
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(255, 255, 255)",
+     "padding": "0px 0px 0px 0px",
+     "font": "baskerville 56px/56px 400",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 2,
+    "text": "Frescopa Coffee"
+   }
+  }
+ },
+ "siblings": [
+  {
+   "url": "https://frescopa.coffee/en/coffee",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921708"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container.article-container",
+      "h": 1708
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(163, 53, 50)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": {
+        "w": 1360,
+        "h": 200
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE Frescopa Coffee"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 634
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 584
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "House Blend - Dark RoastA bold blend of Arabica and Robusta "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "Frescopa Coffee"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/en/tea",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u2192586"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(235, 164, 57); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 586}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 3 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 536}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 586
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(235, 164, 57)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE Frescopa Tea"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 586
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 536
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Sunrise MeadowA soothing blend that captures the essence of "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Frescopa Tea"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/fr/accessories",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921200"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(44, 44, 44); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 1200}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 5 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 560}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 1200
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(44, 44, 44)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THE PERFECT COMBINATION OF Accessoires Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 1200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(5 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 5,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 560
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Compostable CupsPack of 50$7.99"
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Accessoires Frescopa"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/fr/coffee",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921708"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container.article-container",
+      "h": 1708
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(163, 53, 50)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": {
+        "w": 1360,
+        "h": 200
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE Caf\u00e9 Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 634
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 584
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "House Blend - Dark RoastA bold blend of Arabica and Robusta "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "Caf\u00e9 Frescopa"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/fr/tea",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u2192586"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(235, 164, 57); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 586}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 3 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 536}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 586
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(235, 164, 57)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE Th\u00e9 Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 586
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 536
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Sunrise MeadowA soothing blend that captures the essence of "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Th\u00e9 Frescopa"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/accessories",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921200"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(44, 44, 44); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 1200}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 5 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 560}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 1200
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(44, 44, 44)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THE PERFECT COMBINATION OF Frescopa Accessories"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 1200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(5 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 5,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 560
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Compostable CupsPack of 50$7.99"
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Frescopa Accessories"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/es/coffee",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921708"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container.article-container",
+      "h": 1708
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(163, 53, 50)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": {
+        "w": 1360,
+        "h": 200
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE Caf\u00e9 Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 634
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 584
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "House Blend - Dark RoastA bold blend of Arabica and Robusta "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "Caf\u00e9 Frescopa"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/es/accessories",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921200"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(44, 44, 44); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 1200}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 5 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 560}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 1200
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(44, 44, 44)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THE PERFECT COMBINATION OF Accesorios Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 1200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(5 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 5,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 560
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Compostable CupsPack of 50$7.99"
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Accesorios Frescopa"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/es/tea",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u2192586"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(235, 164, 57); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 586}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 3 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 536}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 586
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(235, 164, 57)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE T\u00e9 Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 586
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 536
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Sunrise MeadowA soothing blend that captures the essence of "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "T\u00e9 Frescopa"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/jp/accessories",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921200"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(44, 44, 44); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 1200}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 5 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 560}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "h3",
+     "msg": "rect{h 56 \u2192 112}"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 1200
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(44, 44, 44)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THE PERFECT COMBINATION OF Frescopa\u30a2\u30af\u30bb\u30b5\u30ea\u30fc"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 1200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(5 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 5,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 560
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Compostable CupsPack of 50$7.99"
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 112
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Frescopa\u30a2\u30af\u30bb\u30b5\u30ea\u30fc"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/jp/coffee",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u21921708"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container.article-container",
+      "h": 1708
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(163, 53, 50)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": {
+        "w": 1360,
+        "h": 200
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE \u30d5\u30ec\u30b9\u30b3\u30d1\u30b3\u30fc\u30d2\u30fc"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 634
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 6,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 584
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "House Blend - Dark RoastA bold blend of Arabica and Robusta "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "\u30d5\u30ec\u30b9\u30b3\u30d1\u30b3\u30fc\u30d2\u30fc"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/jp/tea",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "product-list-page-custom-container.dm-scene7-template-container 1918\u2192586"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "teaser",
+     "msg": "backgroundColor rgb(163, 53, 50) \u2192 rgb(235, 164, 57); image [object Object] \u2192 null"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "plp",
+     "msg": "2 \u2192 1 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "plp",
+     "msg": "rect{h 634 \u2192 586}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "li",
+     "msg": "6 \u2192 3 matches"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "li",
+     "msg": "rect{h 584 \u2192 536}"
+    },
+    {
+     "kind": "COUNT",
+     "probe": "h3",
+     "msg": "3 \u2192 1 matches"
+    },
+    {
+     "kind": "CLUSTERS",
+     "probe": "h3",
+     "msg": "2 \u2192 1 distinct style families among matches (a second visual family = a variant class)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 586
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(235, 164, 57)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "THERE'S NOTHING QUITE LIKE \u30d5\u30ec\u30b9\u30b3\u30d1\u30c6\u30a3\u30fc"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1360,
+        "h": 586
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "li": {
+      "sel": ".product-list-page-custom li",
+      "count": 3,
+      "first": {
+       "rect": {
+        "w": 420,
+        "h": 536
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 13px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 315,
+        "h": 378
+       },
+       "listStyle": "none",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Sunrise MeadowA soothing blend that captures the essence of "
+     },
+     "h3": {
+      "sel": "main h3",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 540,
+        "h": 56
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(255, 255, 255)",
+       "padding": "0px 0px 0px 0px",
+       "font": "baskerville 56px/56px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "\u30d5\u30ec\u30b9\u30b3\u30d1\u30c6\u30a3\u30fc"
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "siblings": 12,
+  "varying": 12,
+  "probesVarying": [
+   "SECTION HEIGHTS",
+   "teaser",
+   "plp",
+   "li",
+   "h3"
+  ]
+ }
+}

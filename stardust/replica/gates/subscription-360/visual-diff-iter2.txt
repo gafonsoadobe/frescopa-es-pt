@@ -1,0 +1,240 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/subscription-360/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/subscription-360/live-snapshot.json (frozen 2026-12-23T00:22:35.441Z) — no live navigation; proto-full.png = stardust/replica/gates/subscription-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2667,
+  "textLen": 1057,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a4281a43ddea4d4a8724791b391f1bc25db2fd3f.png?width=750&format=webply&optimize=medium",
+    "natural": "750x461",
+    "rendered": "312x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_207599767.avif",
+    "natural": "5674x8510",
+    "rendered": "208x156",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "coffee-package.png",
+    "natural": "1634x1090",
+    "rendered": "208x156",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frescopa-coffee-friends-104.png?smartcrop=Banner-1300x435",
+    "natural": "1300x435",
+    "rendered": "208x156",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Open the door to a world of flav",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uncover your flavor profile.",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Your first order. So exciting!",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Well, what did you think?",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "MYBARISTA SUBSCRIPTION",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "title",
+    "width": 233,
+    "left": 64
+   },
+   {
+    "sel": "long-description",
+    "width": 233,
+    "left": 64
+   },
+   {
+    "sel": "cards",
+    "width": 240,
+    "left": 60
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2667,
+  "textLen": 1057,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1a4281a43ddea4d4a8724791b391f1bc25db2fd3f.png?width=750&format=webply&optimize=medium",
+    "natural": "750x461",
+    "rendered": "312x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_207599767.avif",
+    "natural": "5674x8510",
+    "rendered": "208x156",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "coffee-package.png",
+    "natural": "1634x1090",
+    "rendered": "208x156",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Frescopa-coffee-friends-104.png?smartcrop=Banner-1300x435",
+    "natural": "1300x435",
+    "rendered": "208x156",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Open the door to a world of flav",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Uncover your flavor profile.",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Your first order. So exciting!",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Well, what did you think?",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "MYBARISTA SUBSCRIPTION",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser__desc",
+    "width": 233,
+    "left": 64
+   },
+   {
+    "sel": "steps",
+    "width": 240,
+    "left": 60
+   }
+  ]
+ }
+}

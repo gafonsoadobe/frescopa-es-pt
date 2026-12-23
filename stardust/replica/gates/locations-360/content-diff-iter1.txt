@@ -1,0 +1,24 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/locations-360/live-snapshot.json (frozen 2026-12-23T00:38:14.885Z) — no live navigation
+root "main"
+  source: 15 text nodes — 2 headings, 1 eyebrows, 3 CTAs, 9 body; 11 img
+  build: 15 text nodes — 2 headings, 1 eyebrows, 3 CTAs, 9 body; 11 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 19 / build 19; icons: source 1 / build 1
+root "header"
+  source: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  build: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 16 / build 18; icons: source 5 / build 4
+root "footer"
+  source: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  build: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 15 / build 15
+  attributes (placeholder/aria-label/title): source 9 / build 9; icons: source 0 / build 0
+
+Findings: 3 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "password" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

@@ -1,0 +1,125 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "teaser",
+  "title": "Teaser",
+  "looks": [
+    {
+      "name": "default",
+      "description": "490px rounded (12px) banner; text column capped at 540px, 70px/40px padding below 900px, vertically centred with 87px side padding above; white Baskerville title 54/50 (56/56 from 900px)."
+    },
+    {
+      "name": "dark",
+      "class": "dark",
+      "description": "Eyebrow in the brand text colour (#58181d) instead of white."
+    },
+    {
+      "name": "frescopa-background-blue",
+      "class": "frescopa-background-blue",
+      "description": "Brand blue ground (--c-primary #00647d)."
+    },
+    {
+      "name": "frescopa-background-red",
+      "class": "frescopa-background-red",
+      "description": "Brand red ground (--c-brand #a33532)."
+    },
+    {
+      "name": "frescopa-background-yellow",
+      "class": "frescopa-background-yellow",
+      "description": "Brand yellow ground (--c-tertiary #eba439)."
+    },
+    {
+      "name": "half-height",
+      "class": "half-height",
+      "description": "200px tall banner."
+    },
+    {
+      "name": "left",
+      "class": "left",
+      "description": "Text on the left (the default placement; no style of its own on the source)."
+    },
+    {
+      "name": "light",
+      "class": "light",
+      "description": "Authored tone word kept from the source; no style of its own on the source."
+    },
+    {
+      "name": "right",
+      "class": "right",
+      "description": "Authored placement word kept from the source; the source renders it like left."
+    },
+    {
+      "name": "title-only",
+      "class": "title-only",
+      "description": "Derived by the block (not authored): a half-height teaser with only a title is centred below 900px (register R-03)."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".teaser-media",
+      "description": "Absolute, full-bleed background picture (object-fit: cover); absent when no picture is authored."
+    },
+    {
+      "part": "content",
+      "selector": ".teaser-content",
+      "description": "Text column, max 540px; scrolls inside the fixed box below 900px (R-04/R-05)."
+    },
+    {
+      "part": "eyebrow",
+      "selector": ".teaser-eyebrow",
+      "description": "Bold 12/16 uppercase label above the title (link-free text before the heading)."
+    },
+    {
+      "part": "title",
+      "selector": ".teaser-title",
+      "description": "Wrapper of the authored heading (any level; the page lead is the h1)."
+    },
+    {
+      "part": "description",
+      "selector": ".teaser-desc",
+      "description": "White body paragraphs with the styles.css block rhythm."
+    },
+    {
+      "part": "cta",
+      "selector": ".teaser-cta",
+      "description": "Link paragraphs rendered as primary pill buttons without border."
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": false,
+      "part": "media",
+      "description": "Row 1: background picture."
+    },
+    {
+      "name": "eyebrow",
+      "type": "text",
+      "required": false,
+      "part": "eyebrow",
+      "description": "Row 2: short label."
+    },
+    {
+      "name": "title",
+      "type": "richtext",
+      "required": true,
+      "part": "title",
+      "description": "Row 3: the heading."
+    },
+    {
+      "name": "description",
+      "type": "richtext",
+      "required": false,
+      "part": "description",
+      "description": "Rows 4-5: long and short description."
+    },
+    {
+      "name": "ctas",
+      "type": "link",
+      "required": false,
+      "part": "cta",
+      "description": "Rows 6-7: first and second CTA link."
+    }
+  ]
+}

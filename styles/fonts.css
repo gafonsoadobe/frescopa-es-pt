@@ -1,4 +1,11 @@
 /* stylelint-disable max-line-length */
+
+/*
+ * Brand faces (self-hosted, byte-identical to the captured source faces).
+ * Weight 300 resolves to the regular face: outside the home page the live site
+ * loads no Roboto Light (canon back-port, 9 of 10 templates). The captured
+ * Light face ships as fonts/roboto-light.woff2 for the home template only.
+ */
 @font-face {
   font-family: roboto-condensed;
   font-style: normal;
@@ -30,6 +37,15 @@
   font-family: roboto;
   font-style: normal;
   font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/roboto-regular.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
   font-display: swap;
   src: url('../fonts/roboto-regular.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;

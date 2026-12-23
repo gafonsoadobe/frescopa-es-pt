@@ -1,0 +1,53 @@
+{
+  "round": "iter1",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/sustainability-1440/diff-iter1.png",
+    "json": "stardust/replica/gates/sustainability-1440/pixel-iter1.json",
+    "pct": 2.8,
+    "alignedPct": 2.8,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 576,
+    "noiseFloor": 2.02,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-23T01:03:21.685Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": "4272:576"
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/sustainability-1440/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/sustainability-1440/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/sustainability-1440/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/sustainability-1440/clip-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/sustainability-1440/live-snapshot.json",
+    "capturedAt": "2026-12-23T01:03:20.004Z",
+    "contentHash": "sha256:e969faf20c256dca375ff94f24bc5ded7d462eb6600d2533fe6cb9fd68aa9748"
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-12-23T01:04:31.677Z"
+}

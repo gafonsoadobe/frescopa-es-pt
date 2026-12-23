@@ -1,0 +1,74 @@
+{
+  "/en/drafts/jalagari/signup": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:15.933Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/drafts/jalagari/signup1": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:20.964Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/contact-us": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:26.775Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/signup": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:31.940Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/contact-us": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:37.678Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/signup": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:42.366Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/contact-us": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:47.196Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/signup": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:09:51.696Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

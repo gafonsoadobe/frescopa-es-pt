@@ -1,0 +1,1960 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 100,
+    "selection": "pages",
+    "source": "pages",
+    "max": 25,
+    "concurrency": 2
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": null,
+  "crawl": {
+    "failures": [
+      {
+        "url": "https://frescopa.coffee/en/products/default",
+        "slug": "en-products-default",
+        "errorClass": "EmptyPageError",
+        "message": "empty page — possibly soft-404",
+        "at": "2026-12-22T22:39:31.998Z"
+      },
+      {
+        "url": "https://frescopa.coffee/es/products/default",
+        "slug": "es-products-default",
+        "errorClass": "EmptyPageError",
+        "message": "empty page — possibly soft-404",
+        "at": "2026-12-22T22:44:24.532Z"
+      }
+    ],
+    "degraded": [],
+    "redirects": [],
+    "notFound": {
+      "url": "https://frescopa.coffee/stardust-404-1b7592f3",
+      "status": 404,
+      "fingerprint": null
+    },
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [
+      {
+        "root": "/en",
+        "slug": "en",
+        "linked": 3,
+        "uncaptured": []
+      },
+      {
+        "root": "/en/tea",
+        "slug": "en-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/es",
+        "slug": "es",
+        "linked": 8,
+        "uncaptured": [
+          "/es/about-us.html",
+          "/es/blog.html"
+        ]
+      },
+      {
+        "root": "/es/nav",
+        "slug": "es-nav",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/es/tea",
+        "slug": "es-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/fr",
+        "slug": "fr",
+        "linked": 6,
+        "uncaptured": []
+      },
+      {
+        "root": "/fr/nav",
+        "slug": "fr-nav",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/fr/tea",
+        "slug": "fr-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/jp",
+        "slug": "jp",
+        "linked": 8,
+        "uncaptured": []
+      },
+      {
+        "root": "/jp/nav",
+        "slug": "jp-nav",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/jp/tea",
+        "slug": "jp-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/nav",
+        "slug": "nav",
+        "linked": 0,
+        "uncaptured": []
+      }
+    ],
+    "detail": "uncaptured first-level targets: en 0, en/tea 0, es 2, es/nav 0, es/tea 0, fr 0, fr/nav 0, fr/tea 0, jp 0, jp/nav 0, jp/tea 0, nav 0"
+  },
+  "dynamicSurface": {
+    "pages": 98,
+    "pagesWithSameSiteData": 98,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/config.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/config.json",
+        "pages": 98,
+        "examples": [
+          "index",
+          "en",
+          "en-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.aemshop.net",
+        "path": "/graphql",
+        "query": [
+          "query"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://www.aemshop.net/graphql",
+        "pages": 98,
+        "examples": [
+          "index",
+          "en",
+          "en-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/auth/me",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/auth/me",
+        "pages": 98,
+        "examples": [
+          "index",
+          "en",
+          "en-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/mini-cart.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/mini-cart.plain.html",
+        "pages": 87,
+        "examples": [
+          "index",
+          "fr",
+          "fr-accessories"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/footer.plain.html",
+        "pages": 46,
+        "examples": [
+          "index",
+          "en",
+          "en-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/nav.plain.html",
+        "pages": 46,
+        "examples": [
+          "index",
+          "en",
+          "en-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "catalog-service-sandbox.adobe.io",
+        "path": "/graphql",
+        "query": [
+          "cb",
+          "query",
+          "variables"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://catalog-service-sandbox.adobe.io/graphql",
+        "pages": 20,
+        "examples": [
+          "en-coffee",
+          "en-machines",
+          "en-tea"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/es/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/es/footer.plain.html",
+        "pages": 18,
+        "examples": [
+          "es",
+          "es-nav",
+          "es-footer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/es/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/es/nav.plain.html",
+        "pages": 18,
+        "examples": [
+          "es",
+          "es-nav",
+          "es-footer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/fr/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/fr/footer.plain.html",
+        "pages": 17,
+        "examples": [
+          "fr",
+          "fr-accessories",
+          "fr-footer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/fr/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/fr/nav.plain.html",
+        "pages": 17,
+        "examples": [
+          "fr",
+          "fr-accessories",
+          "fr-footer"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/jp/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/jp/footer.plain.html",
+        "pages": 17,
+        "examples": [
+          "jp",
+          "jp-accessories",
+          "jp-business"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/jp/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/jp/nav.plain.html",
+        "pages": 17,
+        "examples": [
+          "jp",
+          "jp-accessories",
+          "jp-business"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/en/mini-cart.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/en/mini-cart.plain.html",
+        "pages": 11,
+        "examples": [
+          "en",
+          "en-coffee",
+          "en-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "maps.googleapis.com",
+        "path": "/maps/api/mapsjs/gen_204",
+        "query": [
+          "csp_test"
+        ],
+        "resourceType": "xhr",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://maps.googleapis.com/maps/api/mapsjs/gen_204",
+        "pages": 5,
+        "examples": [
+          "index",
+          "fr",
+          "es"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "maps.googleapis.com",
+        "path": "/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/json+protobuf",
+        "sameSite": false,
+        "example": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+        "pages": 5,
+        "examples": [
+          "index",
+          "fr",
+          "es"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "catalog-service-sandbox.adobe.io",
+        "path": "/graphql",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://catalog-service-sandbox.adobe.io/graphql",
+        "pages": 4,
+        "examples": [
+          "en-products",
+          "fr-products",
+          "es-products"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546481.adobeaemcloud.com",
+        "path": "/adobe/assets/urn:aaid:aem:{uuid}/manifest.mpd",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "text/plain",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b373646a-af94-445a-91f5-154f53d90b0b/manifest.mpd",
+        "pages": 3,
+        "examples": [
+          "fr-sustainability",
+          "es-sustainability",
+          "jp-sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZm9ybXMvYWYvZnJlc2NvcGEvZW5xdWlyZQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZm9ybXMvYWYvZnJlc2NvcGEvZW5xdWlyZQ==",
+        "pages": 2,
+        "examples": [
+          "machines",
+          "content-forms-af-frescopa-enquire"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=603.2026598343759",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=603.2026598343759",
+        "pages": 1,
+        "examples": [
+          "index"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=279.1387942018413",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=279.1387942018413",
+        "pages": 1,
+        "examples": [
+          "en"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=41.312974236791256",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=41.312974236791256",
+        "pages": 1,
+        "examples": [
+          "en-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "pages": 1,
+        "examples": [
+          "en-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cC9qY3I6Y29udGVudC9yb290L3NlY3Rpb24vZm9ybQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cC9qY3I6Y29udGVudC9yb290L3NlY3Rpb24vZm9ybQ==",
+        "pages": 1,
+        "examples": [
+          "en-drafts-jalagari-signup"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cDEvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzI2MDMxMjk2MC9mb3Jt",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cDEvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzI2MDMxMjk2MC9mb3Jt",
+        "pages": 1,
+        "examples": [
+          "en-drafts-jalagari-signup1"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL21hY2hpbmVzL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8xNjk1OTE0NDAxL2Zvcm0=",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL21hY2hpbmVzL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8xNjk1OTE0NDAxL2Zvcm0=",
+        "pages": 1,
+        "examples": [
+          "en-drafts-jalagari-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/fr/offers/fall-in-love-my-barista-subscription;variation=main;ts=323.9305124213109",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/fr/offers/fall-in-love-my-barista-subscription;variation=main;ts=323.9305124213109",
+        "pages": 1,
+        "examples": [
+          "fr"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "pages": 1,
+        "examples": [
+          "fr-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "pages": 1,
+        "examples": [
+          "fr-contact-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=344.2317901071259",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=344.2317901071259",
+        "pages": 1,
+        "examples": [
+          "fr-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=5.346023326330496",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=5.346023326330496",
+        "pages": 1,
+        "examples": [
+          "fr-quiz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==",
+        "pages": 1,
+        "examples": [
+          "fr-signup"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=355.04227411055314",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=355.04227411055314",
+        "pages": 1,
+        "examples": [
+          "es"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/ja/offers/fall-in-love-my-barista-subscription;variation=main;ts=539.2774451023313",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/ja/offers/fall-in-love-my-barista-subscription;variation=main;ts=539.2774451023313",
+        "pages": 1,
+        "examples": [
+          "jp"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=438.93479183055706",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=438.93479183055706",
+        "pages": 1,
+        "examples": [
+          "coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/metadata",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/metadata",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Standard",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Standard",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Widescreen",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Widescreen",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/VerticalFeed",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/VerticalFeed",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/assets/urn:aaid:aem:{uuid}/manifest.mpd",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp4",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/manifest.mpd",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Vertical",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Vertical",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Square",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Square",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/assets/urn:aaid:aem:{uuid}/manifest_2init.mp4",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp4",
+        "sameSite": false,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/manifest_2init.mp4",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/content/forms/af/frescopa/enquire.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://frescopa.coffee/content/forms/af/frescopa/enquire.plain.html",
+        "pages": 1,
+        "examples": [
+          "machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=555.8062195781943",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=555.8062195781943",
+        "pages": 1,
+        "examples": [
+          "quiz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "pages": 1,
+        "examples": [
+          "contact-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=938.5408670497987",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=938.5408670497987",
+        "pages": 1,
+        "examples": [
+          "es-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "pages": 1,
+        "examples": [
+          "es-contact-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "pages": 1,
+        "examples": [
+          "es-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=242.80500173480246",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=242.80500173480246",
+        "pages": 1,
+        "examples": [
+          "es-quiz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==",
+        "pages": 1,
+        "examples": [
+          "es-signup"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=3.5315889086992014",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=3.5315889086992014",
+        "pages": 1,
+        "examples": [
+          "jp-coffee"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==",
+        "pages": 1,
+        "examples": [
+          "jp-contact-us"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt",
+        "pages": 1,
+        "examples": [
+          "jp-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=145.37097958716683",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=145.37097958716683",
+        "pages": 1,
+        "examples": [
+          "jp-quiz"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==",
+        "pages": 1,
+        "examples": [
+          "jp-signup"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "forms.adobe.com",
+        "path": "/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvdmFyaWF0aW9ucy9tYWNoaW5lcy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fMTgzNDcyMzI5L2Zvcm0=",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvdmFyaWF0aW9ucy9tYWNoaW5lcy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fMTgzNDcyMzI5L2Zvcm0=",
+        "pages": 1,
+        "examples": [
+          "variations-machines"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=134.52149276348635",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=134.52149276348635",
+        "pages": 1,
+        "examples": [
+          "content-frescopa-es"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "maps.googleapis.com",
+        "pages": 5,
+        "examples": [
+          "index",
+          "fr",
+          "es"
+        ]
+      },
+      {
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "pages": 1,
+        "examples": [
+          "sustainability"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [],
+    "formTargets": [
+      {
+        "action": "https://frescopa.coffee/en/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "middleName",
+          "lastName",
+          "emailAddress",
+          "phoneNumber",
+          "preferredCoffeeMachine",
+          "preferredPaymentMethod",
+          "quantityRequired",
+          "budgetRange",
+          "purpose",
+          "termsAndConditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/en/drafts/jalagari/signup",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "login",
+          "password",
+          "terms_conditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-drafts-jalagari-signup"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/en/drafts/jalagari/signup1",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "first_name",
+          "last_name",
+          "login",
+          "password",
+          "terms_conditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-drafts-jalagari-signup1"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/en/drafts/jalagari/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "first_name",
+          "middle_name",
+          "last_name",
+          "email_address",
+          "phone_number",
+          "preferred_coffee_machine",
+          "preferred_payment_method",
+          "quantity_required",
+          "budget_range",
+          "purpose_of_purchase",
+          "terms_conditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "en-drafts-jalagari-machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/fr/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "prénom",
+          "nomNom de famille",
+          "adresse e-mail",
+          "Numéro de téléphone",
+          "preferredMachine à café",
+          "preferredPaymentMethod",
+          "quantitéObligatoire",
+          "budgetRange",
+          "but",
+          "termesAndConditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "fr-machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/fr/contact-us",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "Entrée de texte1750946391905",
+          "textinput_5359301461750946497074",
+          "e-mailinput1750946502275",
+          "téléphoned’entrée1750946905124",
+          "liste déroulante1750948167408",
+          "textinput_10290074611750946911583"
+        ],
+        "pages": 1,
+        "examples": [
+          "fr-contact-us"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/fr/signup",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "first_name",
+          "last_name",
+          "connectez-vous",
+          "mot de passe",
+          "terms_conditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "fr-signup"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email",
+          "mobileNo",
+          "preferredCoffeeMachine",
+          "preferredPaymentMethod",
+          "quantity",
+          "budget",
+          "purpose",
+          "consent"
+        ],
+        "pages": 1,
+        "examples": [
+          "machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/contact-us",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "textinput1750946391905",
+          "textinput_5359301461750946497074",
+          "emailinput1750946502275",
+          "teléfonoentrada1750946905124",
+          "menú desplegable1750948167408",
+          "textinput_10290074611750946911583"
+        ],
+        "pages": 1,
+        "examples": [
+          "contact-us"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/es/contact-us",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "textinput1750946391905",
+          "textinput_5359301461750946497074",
+          "emailinput1750946502275",
+          "teléfonoentrada1750946905124",
+          "menú desplegable1750948167408",
+          "textinput_10290074611750946911583"
+        ],
+        "pages": 1,
+        "examples": [
+          "es-contact-us"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/es/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "Nombre de pila",
+          "Nombre del medio",
+          "apellido",
+          "emailAddress",
+          "número de teléfono",
+          "preferredCoffeeMachine",
+          "preferredPaymentMethod",
+          "cantidadRequerido",
+          "budgetRange",
+          "propósito",
+          "Términos y condiciones"
+        ],
+        "pages": 1,
+        "examples": [
+          "es-machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/es/signup",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "first_name",
+          "last_name",
+          "Iniciar sesión",
+          "contraseña",
+          "terms_conditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "es-signup"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/jp/contact-us",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "テキスト入力1750946391905",
+          "textinput_5359301461750946497074",
+          "メール入力1750946502275",
+          "電話入力1750946905124",
+          "ドロップダウン1750948167408",
+          "textinput_10290074611750946911583"
+        ],
+        "pages": 1,
+        "examples": [
+          "jp-contact-us"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/jp/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "ファーストネーム",
+          "ミドルネーム",
+          "姓",
+          "メールアドレス",
+          "電話番号",
+          "好ましいコーヒーマシン",
+          "preferredPaymentメソッド",
+          "数量必須",
+          "予算範囲",
+          "目的",
+          "termsAndConditions (利用規約)"
+        ],
+        "pages": 1,
+        "examples": [
+          "jp-machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/jp/signup",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "first_name",
+          "last_name",
+          "ログイン",
+          "パスワード",
+          "terms_conditions"
+        ],
+        "pages": 1,
+        "examples": [
+          "jp-signup"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/variations/machines",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "user_email",
+          "firstName",
+          "middleName",
+          "lastName",
+          "phoneNumber",
+          "preferredCoffeeMachine"
+        ],
+        "pages": 1,
+        "examples": [
+          "variations-machines"
+        ]
+      },
+      {
+        "action": "https://frescopa.coffee/content/forms/af/frescopa/enquire",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "firstName",
+          "lastName",
+          "email",
+          "mobileNo",
+          "preferredCoffeeMachine",
+          "preferredPaymentMethod",
+          "quantity",
+          "budget",
+          "purpose",
+          "consent"
+        ],
+        "pages": 1,
+        "examples": [
+          "content-forms-af-frescopa-enquire"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-22T22:30:48.280Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://frescopa.coffee/en/products/default",
+            "slug": "en-products-default",
+            "errorClass": "EmptyPageError",
+            "message": "empty page — possibly soft-404",
+            "at": "2026-12-22T22:28:00.606Z"
+          },
+          {
+            "url": "https://frescopa.coffee/es/products/default",
+            "slug": "es-products-default",
+            "errorClass": "EmptyPageError",
+            "message": "empty page — possibly soft-404",
+            "at": "2026-12-22T22:30:20.489Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://frescopa.coffee/stardust-404-570d4532",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-22T22:31:13.773Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 3,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://frescopa.coffee/en/products/default",
+            "slug": "en-products-default",
+            "errorClass": "EmptyPageError",
+            "message": "empty page — possibly soft-404",
+            "at": "2026-12-22T22:31:06.553Z"
+          },
+          {
+            "url": "https://frescopa.coffee/es/products/default",
+            "slug": "es-products-default",
+            "errorClass": "EmptyPageError",
+            "message": "empty page — possibly soft-404",
+            "at": "2026-12-22T22:31:13.703Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://frescopa.coffee/stardust-404-0e83388e",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-22T22:45:26.810Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "source": "pages",
+        "max": 25,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://frescopa.coffee/en/products/default",
+            "slug": "en-products-default",
+            "errorClass": "EmptyPageError",
+            "message": "empty page — possibly soft-404",
+            "at": "2026-12-22T22:39:31.998Z"
+          },
+          {
+            "url": "https://frescopa.coffee/es/products/default",
+            "slug": "es-products-default",
+            "errorClass": "EmptyPageError",
+            "message": "empty page — possibly soft-404",
+            "at": "2026-12-22T22:44:24.532Z"
+          }
+        ],
+        "degraded": [],
+        "redirects": [],
+        "notFound": {
+          "url": "https://frescopa.coffee/stardust-404-1b7592f3",
+          "status": 404,
+          "fingerprint": null
+        },
+        "pageTimeoutMs": 60000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "Google Maps load-error dialog in store-locator band (source state)"
+    },
+    {
+      "slug": "en",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-coffee",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-machines",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-tea",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-products",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-subscription",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-locations",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-locations-locationslist",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-drafts-jalagari-signup",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-drafts-jalagari-signup1",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "en-drafts-jalagari-machines",
+      "verdict": "ok",
+      "notes": "draft page; sidebar overflow on source"
+    },
+    {
+      "slug": "fr",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "fr-accessories",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-footer",
+      "verdict": "ok",
+      "notes": "footer logo image broken on source (alt text shown) — replicate as captured"
+    },
+    {
+      "slug": "fr-machines",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-business",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-contact-us",
+      "verdict": "ok",
+      "notes": "help-banner image broken on source"
+    },
+    {
+      "slug": "fr-coffee",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-locations",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-products",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-quiz",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-sustainability",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-nav",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-tea",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-placeholders",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-search",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-signup",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "fr-subscription",
+      "verdict": "ok",
+      "notes": "rendered; footer logo broken on source"
+    },
+    {
+      "slug": "es",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "footer",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "nav",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "coffee",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "accessories",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "business",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "search",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "sustainability",
+      "verdict": "ok",
+      "notes": "bottom video iframe renders black in capture"
+    },
+    {
+      "slug": "machines",
+      "verdict": "ok",
+      "notes": "Register for Webinar sticky button overlaps first product on source"
+    },
+    {
+      "slug": "about-us",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "locations",
+      "verdict": "ok",
+      "notes": "Google Maps load error on source"
+    },
+    {
+      "slug": "subscription",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "quiz",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "contact-us",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "thanksgiving",
+      "verdict": "ok",
+      "notes": "hero image carries logo; first heading is next section"
+    },
+    {
+      "slug": "thanks-giving",
+      "verdict": "ok",
+      "notes": "hero has no heading; first heading is next section"
+    },
+    {
+      "slug": "locations-locationlist",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-nav",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-footer",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-coffee",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-accessories",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-business",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-contact-us",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-locations",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-machines",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-placeholders",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-products",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-quiz",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-search",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-signup",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-subscription",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-sustainability",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-tea",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-accessories",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-business",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-coffee",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-contact-us",
+      "verdict": "ok",
+      "notes": "help-banner image broken on source"
+    },
+    {
+      "slug": "jp-footer",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-locations",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-machines",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-nav",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-placeholders",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-products",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-quiz",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-search",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-signup",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-subscription",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-sustainability",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "jp-tea",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "variations-subscription-var1",
+      "verdict": "ok",
+      "notes": "step 2 image broken on source"
+    },
+    {
+      "slug": "variations-machines",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-frescopa-es",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "experiments-value-prop-headline-test-challenger-1",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "es-products-default-metadata",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-forms-af-frescopa-enquire",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-type",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-feel-type",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-roast-type",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-taste-type",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-1-cup",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-2-cups",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-5-cups",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-beach",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-cabin",
+      "verdict": "ok",
+      "notes": "rendered; record matches thumbnail"
+    }
+  ]
+}

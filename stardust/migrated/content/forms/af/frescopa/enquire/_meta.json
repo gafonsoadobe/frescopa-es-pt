@@ -1,0 +1,79 @@
+{
+  "slug": "content-forms-af-frescopa-enquire",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-d00b398"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "51653e55e6e4",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "enquire",
+    "description": "",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "enquire",
+    "description": "",
+    "url": "https://frescopa.coffee/content/forms/af/frescopa/enquire"
+  },
+  "migratedAt": "2026-12-23T03:10:13Z",
+  "designSha": "c7c8a30b67cc",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "79d02752d2d2",
+  "sourceProposedSha": "d6d0eb4e0cc3",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-form/cd-content-forms-af-frescopa-enquire.txt); source form definition verbatim; document deployed by the machines unit (content/content/forms/af/frescopa/enquire.html)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /content/forms/af/frescopa/enquire)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fcontent%2Fforms%2Faf%2Ffrescopa%2Fenquire",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "content/forms/af/frescopa/enquire/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "content/forms/af/frescopa/enquire/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/5-cups",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/content-dam-frescopa-en-quiz-5-cups",
+    "capturedAt": "2026-12-23T05:33:42.486Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/content-dam-frescopa-en-quiz-5-cups/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:34:05.368Z"
+}

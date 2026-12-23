@@ -1,0 +1,163 @@
+{
+  "pageType": "static",
+  "type": "static",
+  "archetype": "about-us",
+  "slug": "about-us",
+  "liveUrl": "https://frescopa.coffee/about-us",
+  "prototype": "stardust/prototypes/about-us-proposed.html",
+  "css": [
+    "stardust/prototypes/canon.css",
+    "stardust/prototypes/about-us.css"
+  ],
+  "js": [
+    "stardust/prototypes/canon.js"
+  ],
+  "sharedLayers": {
+    "canon": "stardust/prototypes/canon.css + canon.js imported unchanged (header/footer markup copied from sustainability-proposed.html; login redirect set to %2Fabout-us)",
+    "assets": "stardust/prototypes/assets/ (fonts, icons); no page images"
+  },
+  "canonBackport": [
+    "about-us.css: default-content paragraph/list rhythm (`p, ul { margin: .5em 0 1.5625em }`, `p + p { 0 / 1em }`, ul padding-left 40px) scoped to .section--about — same rule contact-us.css scopes to .section--contacts; canon's bare `p { margin: 10px }` indents default content, so canon should carry the styles.css rhythm for main default content once",
+    "about-us.css: Roboto 300 → roboto-regular re-point (live loads no Light outside home) — copy of coffee/machines/subscription/contact-us; belongs in canon as the non-home default",
+    "about-us-proposed.html: one default-content section = one .section__inner wrapper (as live's single .default-content-wrapper)"
+  ],
+  "sourceSpecCompare": {
+    "360": "exit 0: 0 section deltas, total offset 0px, 0 node(s) off, 0 missing, 0 extra (page 2917 = 2917)",
+    "1440": "exit 0: 0 section deltas, total offset 0px, 0 node(s) off, 0 missing, 0 extra (page 1237 = 1237)"
+  },
+  "breakpoints": {
+    "360": {
+      "iterations": 2,
+      "rounds": {
+        "counted": 2,
+        "labels": [
+          "iter1 (--full)",
+          "iter2 (--full, confirmation, post-motion)"
+        ],
+        "decision": "accept-residual",
+        "ledger": "stardust/replica/gates/about-us-360/rounds.json"
+      },
+      "result": {
+        "pixelPct": 0.0,
+        "differingPixels": 33,
+        "offsets": "alignment not used (no offset step)",
+        "heightDelta": 0,
+        "contentDiff": {
+          "structuralRed": 1,
+          "nothingLostYellow": 0,
+          "advisory": 2
+        },
+        "visualFlags": "none",
+        "clipped": 0,
+        "overflow": "none (scrollWidth 360 = viewport)",
+        "chromeParity": "1 delta: EXTRA 'Sign in' (off-viewport live link, same as index/machines/subscription/locations/sustainability)",
+        "pass": false,
+        "status": "residual-accepted"
+      },
+      "justified": [
+        {
+          "probe": "content",
+          "flag": "🔴 MISSING ICON [header] empty icon box (0×0) at \"password\"",
+          "why": "hidden account sign-in panel (same as every earlier archetype): source lock svg class dropin-input__field-icon--left vs the canon svg; not visible at rest (invisible-only red)"
+        },
+        {
+          "probe": "chrome-parity",
+          "flag": "EXTRA \"Sign in\" (header, 360)",
+          "why": "source tools row overflows the 360 viewport; live link not registered as visible (same as index/machines/subscription/locations/sustainability)"
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\", search input \"Search\"",
+          "why": "canon chrome semantics (role parity); advisory"
+        }
+      ],
+      "residuals": [
+        {
+          "region": "header account panel (hidden)",
+          "pct": 0,
+          "cause": "instrument pairing: icon-box fingerprint (see index)",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "evidence": "stardust/replica/gates/about-us-360/"
+    },
+    "1440": {
+      "iterations": 2,
+      "rounds": {
+        "counted": 2,
+        "labels": [
+          "iter1 (--full)",
+          "iter2 (--full, confirmation, post-motion)"
+        ],
+        "decision": "accept-residual",
+        "ledger": "stardust/replica/gates/about-us-1440/rounds.json"
+      },
+      "result": {
+        "pixelPct": 0.0,
+        "differingPixels": 33,
+        "offsets": "alignment not used (no offset step)",
+        "heightDelta": 0,
+        "contentDiff": {
+          "structuralRed": 1,
+          "nothingLostYellow": 0,
+          "advisory": 2
+        },
+        "visualFlags": "none",
+        "clipped": 0,
+        "overflow": "none (scrollWidth 1440 = viewport)",
+        "chromeParity": "✓ within tolerance (gate round and standalone run; footer 34/34 texts paired)",
+        "capProbe": "PASS at 2560 — 0 of 12 rows failed (stardust/replica/gates/about-us-2560/cap-iter.json), first probe",
+        "pass": false,
+        "status": "residual-accepted"
+      },
+      "justified": [
+        {
+          "probe": "content",
+          "flag": "🔴 MISSING ICON [header] empty icon box (0×0) at \"password\"",
+          "why": "hidden account sign-in panel (same as every earlier archetype): source lock svg class dropin-input__field-icon--left vs the canon svg; not visible at rest (invisible-only red)"
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\", search input \"Search\"",
+          "why": "canon chrome semantics (role parity); advisory"
+        }
+      ],
+      "residuals": [
+        {
+          "region": "header account panel (hidden)",
+          "pct": 0,
+          "cause": "instrument pairing: icon-box fingerprint (see index)",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "evidence": "stardust/replica/gates/about-us-1440/"
+    }
+  },
+  "referenceFreeze": "both widths: gate.sh's own freeze came back UNSTABLE (exit 5, not counted) because the local() roboto-fallback face failed on one capture only (noise floor 0.00%, prime 0%); re-frozen with `reference.mjs freeze <live> <dir> --width <w> --hold-timers` → stable, noise floor 0.00%, no variable region (1440 had one interim --force freeze without the hold, superseded)",
+  "dynamic": [
+    "none in main (default content only); search form static on the source too; chrome endpoints carried by canon"
+  ],
+  "motion": {
+    "observed": "live: text-decoration-color 500ms transition on links, nav-tools-panel--show on search click; header scroll-morph, nav link, footer link and main h3 hovers dead (no measured hover diff); search widget frame change dead",
+    "implemented": "canon link transition + panel toggle (no page-layer motion code)",
+    "dead": [
+      "header scroll-morph",
+      "nav link hover",
+      "footer link hover",
+      "main h3 hover",
+      "search widget frame change"
+    ],
+    "compare": "2 parity, 0 missing, 0 extra (motion-compare.mjs)",
+    "postMotionPixel": "confirmation rounds after the motion pass: 1440 iter2 0.00% (= iter1), 360 iter2 0.00% (= iter1); no code change from motion",
+    "evidence": [
+      "stardust/replica/motion/about-us-live.json",
+      "stardust/replica/motion/about-us-proto.json",
+      "stardust/replica/motion/about-us-compare.json"
+    ]
+  },
+  "register": [
+    "none — nothing on this page breaks a hard assert"
+  ],
+  "status": "residual-accepted",
+  "approvedBy": "hands-off"
+}

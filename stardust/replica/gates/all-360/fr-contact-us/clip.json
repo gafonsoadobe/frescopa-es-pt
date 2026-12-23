@@ -1,0 +1,47 @@
+{
+ "url": "https://main--d83ff13f--aemcoder.aem.page/fr/contact-us",
+ "at": "2026-12-23T05:20:15.674Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 1,
+  "horizontal": 0,
+  "offPage": 1,
+  "textNodes": 66,
+  "controls": 18,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT SCROLL-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.teaser-content",
+   "path": "div.teaser-content > div.teaser-text > div.teaser-desc > p",
+   "text": "we love hearing from our customers, so grab a cup and tell u",
+   "cutMin": null,
+   "cutMax": null
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 1,
+   "textNodes": 66,
+   "controls": 18,
+   "total": 1
+  }
+ }
+}

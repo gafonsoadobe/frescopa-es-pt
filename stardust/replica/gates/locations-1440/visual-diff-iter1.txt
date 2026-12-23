@@ -1,0 +1,401 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/locations-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/locations-1440/live-snapshot.json (frozen 2026-12-23T00:36:25.124Z) — no live navigation; proto-full.png = stardust/replica/gates/locations-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 571,
+  "textLen": 198,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=21144",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=100447",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=27511",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=94080",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23605!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=87713",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23605!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=72912",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23605!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=14777",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23602!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=106814",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23602!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=33878",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=79279",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23602!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=92013",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=85646",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "300x126",
+    "rendered": "66x26",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "google_gray.svg",
+    "natural": "300x98",
+    "rendered": "52x17",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Our Locations",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Try a new roast at a Fréscopa ne",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Find A Location",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "gm-style",
+    "width": 880,
+    "left": 520
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 571,
+  "textLen": 198,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=21144",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=94080",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=27511",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=100447",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23605!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=14777",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23605!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=72912",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23602!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=33878",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23605!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=87713",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23602!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=106814",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=79279",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23602!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=92013",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=85646",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "300x126",
+    "rendered": "66x26",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "google_gray.svg",
+    "natural": "300x98",
+    "rendered": "52x17",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Our Locations",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Try a new roast at a Fréscopa ne",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "Find A Location",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "gm-style",
+    "width": 880,
+    "left": 520
+   }
+  ]
+ }
+}

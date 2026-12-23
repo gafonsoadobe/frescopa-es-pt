@@ -1,0 +1,88 @@
+{
+  "slug": "es-contact-us",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-d00b398"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "a6f939a6ec12",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Contáctanos",
+    "description": "Para preguntas e inquietudes generales, comuníquese con nosotros en contact@frescopa.coffee",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contáctanos",
+    "description": "Para preguntas e inquietudes generales, comuníquese con nosotros en contact@frescopa.coffee",
+    "url": "https://frescopa.coffee/es/contact-us"
+  },
+  "migratedAt": "2026-12-23T03:05:39Z",
+  "designSha": "c7c8a30b67cc",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8925b6f2a705",
+  "sourceProposedSha": "9f04f77b7353",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-form/cd-es-contact-us.txt); verbatim source cells + source form definition",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /es/contact-us)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fes%2Fcontact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es/contact-us/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "es/contact-us/_meta.json",
+  "driverVersion": "1"
+}

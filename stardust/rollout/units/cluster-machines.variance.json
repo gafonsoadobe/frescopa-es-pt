@@ -1,0 +1,819 @@
+{
+ "archetype": "https://frescopa.coffee/machines",
+ "width": 1440,
+ "tolerance": 2,
+ "probes": {
+  "teaser": ".teaser",
+  "plp": ".product-list-page-custom",
+  "form": ".form",
+  "sticky": ".sticky-cta"
+ },
+ "archetypeRaw": {
+  "sections": [
+   {
+    "label": "teaser-container",
+    "h": 200
+   },
+   {
+    "label": "product-list-page-custom-container",
+    "h": 639
+   },
+   {
+    "label": "embed-adaptive-form-container",
+    "h": 1682
+   },
+   {
+    "label": "sticky-cta-container",
+    "h": 0
+   }
+  ],
+  "probes": {
+   "teaser": {
+    "sel": ".teaser",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 1296,
+      "h": 200
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(0, 100, 125)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "12px",
+     "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "Frescopa Coffee Machines"
+   },
+   "plp": {
+    "sel": ".product-list-page-custom",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 1296,
+      "h": 639
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "0px",
+     "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+     "image": {
+      "w": 299,
+      "h": 359
+     },
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+   },
+   "form": {
+    "sel": ".form",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 1296,
+      "h": 1500
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(255, 255, 255)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "Contacts detailsFirst nameLast nameEmailPhone numberMachine "
+   },
+   "sticky": {
+    "sel": ".sticky-cta",
+    "count": 2,
+    "first": {
+     "rect": {
+      "w": 0,
+      "h": 0
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgba(0, 0, 0, 0)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "0px",
+     "heading": null,
+     "image": {
+      "w": 28,
+      "h": 28
+     },
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "Register for Webinar"
+   }
+  }
+ },
+ "siblings": [
+  {
+   "url": "https://frescopa.coffee/en/machines",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 3 top-level sections (archetype: teaser-container > product-list-page-custom-container > embed-adaptive-form-container > sticky-cta-container; sibling: teaser-container > product-list-page-custom-container > form-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1500 \u2192 1672}; heading null \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "sticky",
+     "msg": "\".sticky-cta\" matches 2 on the archetype, 0 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 639
+     },
+     {
+      "label": "form-container",
+      "h": 1672
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Frescopa Coffee Machines"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 639
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 299,
+        "h": 359
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1672
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Enquiry form Looking for a high-quality coffee machine to el"
+     },
+     "sticky": {
+      "sel": ".sticky-cta",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/en/drafts/jalagari/machines",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 3 top-level sections (archetype: teaser-container > product-list-page-custom-container > embed-adaptive-form-container > sticky-cta-container; sibling: teaser-container > columns.hero-container > product-list-page-custom-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 1296 \u2192 709, h 1500 \u2192 1505}; heading null \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "sticky",
+     "msg": "\".sticky-cta\" matches 2 on the archetype, 0 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "columns.hero-container",
+      "h": 1585
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 639
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Frescopa Coffee Machines"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 639
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 299,
+        "h": 359
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 709,
+        "h": 1505
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Enquiry form Ask away, go on...Enquiry FormFirst NameMiddle "
+     },
+     "sticky": {
+      "sel": ".sticky-cta",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/fr/machines",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 3 top-level sections (archetype: teaser-container > product-list-page-custom-container > embed-adaptive-form-container > sticky-cta-container; sibling: teaser-container > product-list-page-custom-container > form-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1500 \u2192 1663}; heading null \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "sticky",
+     "msg": "\".sticky-cta\" matches 2 on the archetype, 0 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 639
+     },
+     {
+      "label": "form-container",
+      "h": 1663
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Machines \u00e0 caf\u00e9 Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 639
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 299,
+        "h": 359
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1663
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Formulaire de demandeSi vous aspirez \u00e0 une exp\u00e9rience caf\u00e9 d"
+     },
+     "sticky": {
+      "sel": ".sticky-cta",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/es/machines",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 3 top-level sections (archetype: teaser-container > product-list-page-custom-container > embed-adaptive-form-container > sticky-cta-container; sibling: teaser-container > product-list-page-custom-container > form-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1500 \u2192 1696}; heading null \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "sticky",
+     "msg": "\".sticky-cta\" matches 2 on the archetype, 0 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 639
+     },
+     {
+      "label": "form-container",
+      "h": 1696
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Cafeteras Frescopa"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 639
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 299,
+        "h": 359
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1696
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Formulario de consulta \u00bfBuscas una m\u00e1quina de caf\u00e9 de alta c"
+     },
+     "sticky": {
+      "sel": ".sticky-cta",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/jp/machines",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 3 top-level sections (archetype: teaser-container > product-list-page-custom-container > embed-adaptive-form-container > sticky-cta-container; sibling: teaser-container > product-list-page-custom-container > form-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1500 \u2192 1696}; heading null \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "sticky",
+     "msg": "\".sticky-cta\" matches 2 on the archetype, 0 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 639
+     },
+     {
+      "label": "form-container",
+      "h": 1696
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "\u30d5\u30ec\u30b9\u30b3\u30d1\u30b3\u30fc\u30d2\u30fc\u30de\u30b7\u30f3"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 639
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 299,
+        "h": 359
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1696
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "\u304a\u554f\u3044\u5408\u308f\u305b\u30d5\u30a9\u30fc\u30e0 \u3042\u306a\u305f\u306e\u30b3\u30fc\u30d2\u30fc\u4f53\u9a13\u3092\u5411\u4e0a\u3055\u305b\u308b\u9ad8\u54c1\u8cea\u306e\u30b3\u30fc\u30d2\u30fc\u30de\u30b7\u30f3\u3092\u304a\u63a2\u3057\u3067\u3059\u304b?\u3042\u306a\u305f\u304c\u30db\u30fc\u30e0\u30d0\u30ea\u30b9\u30bf\u3067\u3042\u308d"
+     },
+     "sticky": {
+      "sel": ".sticky-cta",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/variations/machines",
+   "findings": [
+    {
+     "kind": "SECTION HEIGHTS",
+     "msg": "embed-adaptive-form-container 1682\u2192696"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1500 \u2192 696}; heading null \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "product-list-page-custom-container",
+      "h": 639
+     },
+     {
+      "label": "form-container",
+      "h": 696
+     },
+     {
+      "label": "sticky-cta-container",
+      "h": 0
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Frescopa Machines"
+     },
+     "plp": {
+      "sel": ".product-list-page-custom",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 639
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(88, 24, 29)",
+       "image": {
+        "w": 299,
+        "h": 359
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "(3 Products)Sort By: RelevanceClosePrice: High to LowPrice: "
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 696
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Enquiry form Looking for a high-quality coffee machine to el"
+     },
+     "sticky": {
+      "sel": ".sticky-cta",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 0,
+        "h": 0
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgba(0, 0, 0, 0)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": {
+        "w": 28,
+        "h": 28
+       },
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Register for Webinar"
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "siblings": 6,
+  "varying": 6,
+  "probesVarying": [
+   "SECTIONS",
+   "form",
+   "sticky",
+   "SECTION HEIGHTS"
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "fr-tea",
+  "type": "category",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-aa7debd"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "9249d77f70fa",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Thé",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Thé",
+    "url": "https://frescopa.coffee/fr/tea"
+  },
+  "migratedAt": "2026-12-23T03:15:37Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d4e625ae45db",
+  "sourceProposedSha": "6766e4c93b03",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "frescopa-background-yellow"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: 0 looks-same red, 0 nothing-lost yellow (stardust/.work/cluster-category/cd-fr-tea.txt); block-roundtrip closed"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Ffr%2Ftea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea103/tea103",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea103/tea103",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea103/tea103",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea105/tea105",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea105/tea105",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea105/tea105",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea106/tea106",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea106/tea106",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/tea106/tea106",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "fr/tea/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "fr/tea/_meta.json",
+  "driverVersion": "1"
+}

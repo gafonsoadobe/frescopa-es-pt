@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-565cecd",
+  "title": "article",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    }
+  ]
+}

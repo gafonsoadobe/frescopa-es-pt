@@ -1,0 +1,8 @@
+{
+ "cache-control": "max-age=7200, must-revalidate",
+ "strict-transport-security": "max-age=31557600",
+ "x-cache": "MISS, HIT, MISS, HIT",
+ "x-cache-hits": "0, 16, 0, 1",
+ "x-served-by": "cache-iad-kiad7000163-IAD, cache-iad-kiad7000163-IAD, cache-lax-kwhp1940144-LAX, cache-lax-kwhp1940068-LAX",
+ "x-timer": "S1797981666.693534,VS0,VE2"
+}

@@ -1,0 +1,47 @@
+{
+ "url": "https://main--d83ff13f--aemcoder.aem.page/es/sustainability",
+ "at": "2026-12-23T05:18:05.436Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 1,
+  "offPage": 1,
+  "textNodes": 37,
+  "controls": 15,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.teaser-content",
+   "path": "div.teaser-content > div.teaser-text > div.teaser-title > h3#frescopa-y-la-sostenibilidad",
+   "text": "frescopa y la sostenibilidad",
+   "cutMin": 28,
+   "cutMax": 28
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 38,
+   "controls": 16,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "fr-products",
+  "type": "catalog",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c7f7f02"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "b29279be077b",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Produits",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Produits",
+    "url": "https://frescopa.coffee/fr/products"
+  },
+  "migratedAt": "2026-12-23T02:47:30Z",
+  "designSha": "f81681484b6f",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "0b5d99c55d2f",
+  "sourceProposedSha": "b8213d97637a",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance en/products vs fr/es/jp at 1440 (probes plp, notice, heading): 0 varying (stardust/.work/cluster-catalog/variance.json)",
+    "content-fidelity": "content-diff capture vs render (main): 0 red / 0 nothing-lost; chrome deltas are the render's EN canon chrome, delivery uses the localized nav/footer (stardust/.work/cluster-catalog/cdiff-fr.txt)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Ffr%2Fproducts",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "fr/products/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "fr/products/_meta.json",
+  "driverVersion": "1"
+}

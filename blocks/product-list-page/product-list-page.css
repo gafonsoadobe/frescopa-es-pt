@@ -1,0 +1,84 @@
+/*
+ * product-list-page — the empty-result state the live LiveSearch PLP widget renders.
+ * Values lifted from the source block CSS (min-height 700px below 750px) and the
+ * widget's computed boxes (prototype en-products.css).
+ */
+.product-list-page {
+  min-height: 700px;
+}
+
+.product-list-page *,
+.product-list-page *::before,
+.product-list-page *::after {
+  box-sizing: border-box;
+}
+
+.product-list-page .plp-results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1px; /* the widget's empty sort row: mb-[1px] */
+}
+
+.product-list-page .plp-count[hidden] {
+  display: none;
+}
+
+.product-list-page .plp-count {
+  margin: 0 0 16px;
+}
+
+.product-list-page .plp-empty {
+  padding: 30px 10px;
+}
+
+.product-list-page .plp-notice {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: rgb(254 252 232);
+}
+
+.product-list-page .plp-icon {
+  flex-shrink: 0;
+  padding: 2.5px;
+  color: rgb(250 204 21);
+  line-height: 0;
+}
+
+.product-list-page .plp-icon svg {
+  display: block;
+  width: 12.5px;
+  height: 12.5px;
+}
+
+.product-list-page .plp-notice .plp-message {
+  margin: 0 0 0 7.5px;
+  font: 500 15.75px/19.6875px var(--font-display);
+  letter-spacing: 0.04em;
+  color: rgb(133 77 14);
+}
+
+/* live passthrough tiles (only when the commerce config is served) */
+.product-list-page .plp-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-list-page .plp-picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (width >= 750px) {
+  .product-list-page {
+    min-height: auto;
+  }
+}

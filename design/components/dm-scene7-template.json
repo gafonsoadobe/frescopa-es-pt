@@ -1,0 +1,34 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "dm-scene7-template",
+  "title": "Dynamic Media Scene7 template",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Full-width block image (width 100%, height auto) of a Scene7 is/image template, lazy-loaded; a noscript link fallback."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "image",
+      "selector": "img",
+      "description": "The Scene7 template image, full content width, natural aspect ratio."
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "link",
+      "required": true,
+      "part": "image",
+      "description": "Row 1: Scene7 is/image URL (link, image or bare text); a non-Scene7 URL leaves the block as authored."
+    },
+    {
+      "name": "image-alt",
+      "type": "text",
+      "required": false,
+      "part": "image",
+      "description": "Row 2: optional alt text (empty = decorative)."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/jp/footer",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/jp-footer",
+    "capturedAt": "2026-12-23T04:38:21.187Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-360/jp-footer/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-condensed-fallback",
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal",
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:18:28.047Z"
+}

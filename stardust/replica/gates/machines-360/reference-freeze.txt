@@ -1,0 +1,1 @@
+reference: frozen 360×5247, primed, noise floor 0.00%, no variable region; dead on the source: roboto-condensed-fallback, roboto-fallback; timers held: 1

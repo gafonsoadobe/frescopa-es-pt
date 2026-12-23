@@ -1,0 +1,120 @@
+{
+  "slug": "content-frescopa-es",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-98362e3",
+    "candidate-c8d3756",
+    "candidate-a4402e7"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "ba62f38fa7d8",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frescopa - Café, Té y Accesorios",
+    "description": "Experimente las notas brillantes y cítricas y el final suave de Morning Muse Light Roast. Un comienzo perfecto para cualquier día.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa - Café, Té y Accesorios",
+    "description": "Experimente las notas brillantes y cítricas y el final suave de Morning Muse Light Roast. Un comienzo perfecto para cualquier día.",
+    "url": "https://frescopa.coffee/content/frescopa/es/"
+  },
+  "migratedAt": "2026-12-23T03:59:34Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "ee2afd5be66d",
+  "sourceProposedSha": "6fc9c7af5411",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "cards-background"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (source CSS mirror) vs render (stardust/.work/rollout/cluster-landing/cd-content-frescopa-es.txt): main 0 red / 0 nothing-lost; header/footer reds are canon chrome (frozen foundation) + the known hidden sign-in icon residual"
+  },
+  "contentDeviations": [
+    {
+      "kind": "block-to-default-content",
+      "source": "store-locator block with 1 text row (the source block throws on < 4 rows and leaves the row as plain text, no panel, no map)",
+      "target": "default-content <p> in its own section (cluster-form precedent, foundation-requests store-locator line)",
+      "reason": "same visible text and height class as the source render; the shared store-locator block (owned by locations) would build a panel + map from one row"
+    }
+  ],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fcontent%2Ffrescopa%2Fes%2F",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/frescopa/es/coffee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/frescopa/es/machines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/frescopa/accessories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/frescopa/es/coffee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/frescopa/es/subscription",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/signup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "content/frescopa/es/index.html",
+  "outputPathDefault": null,
+  "sidecar": "content/frescopa/es/_meta.json",
+  "driverVersion": "1"
+}

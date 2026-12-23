@@ -1,27 +1,289 @@
+/*
+ * cards — the source cards block and its section styles. Values: the source cards.css,
+ * the gated prototypes (sustainability/subscription `.numbered` steps, index tiles and
+ * feature cards) and stardust/replica/spec/*. Content-box model (foundation).
+ */
+
+/* source styles.css: `body { counter-reset: my-card-counter }` drives the numbered cards */
+main {
+  counter-reset: my-card-counter;
+}
+
 .cards > ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(257px, 1fr));
   gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .cards > ul > li {
-  border: 1px solid #dadada;
-  background-color: var(--background-color);
-}
-
-.cards .cards-card-body {
+  position: relative;
   margin: 16px;
+  border-radius: 5px;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 15%);
+  background-color: var(--c-bg);
+  list-style: none;
 }
 
 .cards .cards-card-image {
   line-height: 0;
 }
 
+.cards .cards-card-image picture {
+  display: block;
+}
+
 .cards > ul > li img {
   width: 100%;
+  max-width: 100%;
+  height: auto;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+.cards .cards-card-body {
+  margin: 16px;
+}
+
+/* source styles.css block-content rhythm (p: .5em / 1.5625em; p + p: 0 / 1em) */
+.cards .cards-card-body p {
+  margin: 0.5em 0 1.5625em;
+}
+
+.cards .cards-card-body p + p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+/* ---------- numbered: alternating step cards with a large counter ---------- */
+
+/* source styles.css: `main > .section + .numbered { margin: 20px }` */
+main > .section + .section.numbered {
+  margin: 20px;
+}
+
+main > .section.numbered > .cards-wrapper {
+  box-sizing: border-box;
+  padding: 40px;
+}
+
+.numbered .cards > ul {
+  display: flex;
+  flex-direction: column;
+}
+
+.numbered .cards > ul > li {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: none;
+}
+
+.numbered .cards .cards-card-image {
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.numbered .cards .cards-card-image img {
+  border-radius: 20px;
+}
+
+.numbered .cards .cards-card-body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: none;
+  text-align: center;
+}
+
+.numbered .cards .cards-card-body::before {
+  content: counter(my-card-counter);
+  counter-increment: my-card-counter;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font: 300px/300px Baskerville, serif;
+  color: rgb(0 0 0 / 10%);
+}
+
+.numbered .cards .cards-card-body h3 {
+  font-size: 36px;
+}
+
+.numbered .cards .cards-card-body p {
+  font-size: 18px;
+}
+
+@media (width >= 600px) {
+  .numbered .cards > ul > li {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .numbered .cards > ul > li:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  .numbered .cards .cards-card-image {
+    max-width: 400px;
+  }
+
+  .numbered .cards .cards-card-body {
+    max-width: 500px;
+    text-align: left;
+  }
+
+  .numbered .cards .cards-card-body::before {
+    font: 400px/400px Baskerville, serif;
+  }
+}
+
+@media (width >= 900px) {
+  main > .section.numbered > .cards-wrapper {
+    padding: 20px 90px;
+  }
+
+  .numbered .cards > ul > li {
+    gap: 80px;
+  }
+
+  .numbered .cards .cards-card-image {
+    max-width: 468px;
+  }
+
+  .numbered .cards .cards-card-body {
+    max-width: 600px;
+  }
+
+  .numbered .cards .cards-card-body h3 {
+    margin-top: 0;
+    font-size: 48px;
+  }
+}
+
+/* ---------- home: feature cards ---------- */
+.home .cards > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.home .cards > ul > li {
+  width: 100%;
+  margin: 0;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  background-color: #fff;
+}
+
+.home .cards .cards-card-image {
+  overflow: hidden;
+  border-radius: 10px 10px 0 0;
+}
+
+.home .cards .cards-card-image img {
+  max-height: 360px;
+  object-position: center;
+}
+
+.home .cards .cards-card-body {
+  margin: 30px 30px 34px;
+}
+
+.home .cards .cards-card-body p,
+.home .cards .cards-card-body p + p {
+  margin: 10px 0;
+}
+
+@media (width >= 900px) {
+  .home .cards > ul {
+    flex-direction: row;
+  }
+
+  .home .cards .cards-card-body {
+    margin: 30px 40px 34px;
+  }
+}
+
+/* ---------- card-tiles / background: product tiles ---------- */
+main > .section.card-tiles > .cards-wrapper,
+main > .section.card-tiles > .default-content-wrapper {
+  max-width: 1200px;
+}
+
+.card-tiles .default-content-wrapper h2 {
+  margin-top: 0;
+  padding-top: 20px;
+}
+
+.card-tiles .cards > ul,
+main > .section + .background .cards > ul {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-evenly;
+  gap: 20px;
+  margin: 40px 0 80px;
+}
+
+.card-tiles .cards > ul > li {
+  margin: 16px 0;
+  padding-top: 30px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  background-color: #fff;
+}
+
+.card-tiles .cards .cards-card-image,
+main > .section + .background .cards .cards-card-image {
+  min-width: 224px;
+}
+
+.card-tiles .cards .cards-card-image img {
+  max-height: 100px;
+  object-fit: contain;
+}
+
+.card-tiles .cards .cards-card-body :is(h5, h6) {
+  text-align: center;
+}
+
+main > .section + .background .cards > ul {
+  flex-flow: column nowrap;
+  gap: 50px;
+}
+
+main > .section + .background .cards > ul > li {
+  margin: 0;
+  padding-top: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgb(0 0 0 / 10%);
+  background-color: #fff;
+}
+
+main > .section + .background .cards .cards-card-image img {
+  max-height: 256px;
+  object-fit: contain;
+}
+
+@media (width >= 900px) {
+  .card-tiles .cards > ul > li {
+    width: 224px;
+  }
+
+  main > .section + .background .cards > ul {
+    flex-direction: row;
+  }
+
+  main > .section + .background .cards > ul > li {
+    width: 380px;
+    min-height: 410px;
+  }
 }

@@ -1,0 +1,221 @@
+{
+ "source": "http://localhost:3000/stardust/prototypes/contact-us-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Contact Us"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "We love hearing from our customers, so grab a cup and tell us what’s on your mind"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Customer Service"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "For general questions and concerns, contact us at"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "contact@frescopa.coffee",
+     "href": "mailto:contact@frescopa.coffee"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "We’re here to help and will get back to you as soon as possible."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Media Contacts"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "For media inquiries, email your detailed request along with your response deadline to:"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Email:"
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "press@frescopa.coffee",
+     "href": ""
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "For inquiries related to or , visit their respective websites."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Asia"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Canada"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Frescopa Stories & News"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "P.",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "FIND YOUR ANSWERS"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Your question might already be answered. Have a look in the Help Center; you just might find what you’re looking for, and more. Then, if you don’t, just reach out."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Visit the Help Center",
+     "href": "/"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Send us a message"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "First Name"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Last Name"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Email"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Phone Number (optional)"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Feedback Category"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "App Issues"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Website Issues"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Online Order"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Website Issues"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Payment Issues"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "How can we help you?"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Maximum 3500 characters."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Submit"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.contact-form__field",
+     "count": 8,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

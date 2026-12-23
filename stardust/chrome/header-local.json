@@ -1,0 +1,1067 @@
+{
+ "tool": "chrome-explore",
+ "url": "http://localhost:3001/",
+ "at": "2026-12-23T06:57:29.526Z",
+ "shots": "stardust/.work/chrome/header-local",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Open navigation",
+     "key": "open navigation",
+     "role": "toggle",
+     "kind": "drawer",
+     "sel": "#nav>button",
+     "expanded": "false",
+     "rect": [
+      24,
+      24,
+      20,
+      22
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Coffee",
+          "href": "http://localhost:3001/coffee"
+         },
+         {
+          "text": "Tea",
+          "href": "http://localhost:3001/en/tea"
+         },
+         {
+          "text": "Machines",
+          "href": "http://localhost:3001/machines"
+         },
+         {
+          "text": "Accessories",
+          "href": "http://localhost:3001/accessories"
+         },
+         {
+          "text": "Locations",
+          "href": "http://localhost:3001/locations"
+         },
+         {
+          "text": "Sustainability",
+          "href": "http://localhost:3001/sustainability"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         24,
+         70,
+         342,
+         227
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-001-Open-navigation-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Coffee",
+          "href": "http://localhost:3001/coffee"
+         },
+         {
+          "text": "Tea",
+          "href": "http://localhost:3001/en/tea"
+         },
+         {
+          "text": "Machines",
+          "href": "http://localhost:3001/machines"
+         },
+         {
+          "text": "Accessories",
+          "href": "http://localhost:3001/accessories"
+         },
+         {
+          "text": "Locations",
+          "href": "http://localhost:3001/locations"
+         },
+         {
+          "text": "Sustainability",
+          "href": "http://localhost:3001/sustainability"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         24,
+         70,
+         342,
+         227
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": true,
+       "motion": [],
+       "shot": "390-002-Open-navigation-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": null,
+      "toggle": true
+     },
+     "children": []
+    },
+    {
+     "name": "Home - Frescopa",
+     "key": "home frescopa",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>p>a",
+     "href": "http://localhost:3001/",
+     "expanded": null,
+     "rect": [
+      60,
+      16,
+      128,
+      38
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Cart",
+     "key": "cart",
+     "role": "toggle",
+     "kind": "cart",
+     "sel": "#nav>div:nth-of-type(3)>div:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      204,
+      15,
+      40,
+      40
+     ],
+     "actions": {
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#nav>div:nth-of-type(3)>div:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      260,
+      15,
+      40,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         70,
+         390,
+         78
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-003-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         70,
+         390,
+         78
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-004-Search-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search",
+       "expanded": null,
+       "rect": [
+        16,
+        86,
+        358,
+        46
+       ],
+       "actions": {},
+       "search": {
+        "probe": "search",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:3001/{q}?q={q}"
+       }
+      }
+     ]
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#nav>div:nth-of-type(3)>div:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      316,
+      15,
+      40,
+      40
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text",
+         "password"
+        ],
+        "buttons": [
+         "Click to show password",
+         "Forgot password?",
+         "Sign in"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         70,
+         390,
+         348
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-005-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text",
+         "password"
+        ],
+        "buttons": [
+         "Click to show password",
+         "Forgot password?",
+         "Sign in"
+        ],
+        "options": 0,
+        "rect": [
+         0,
+         70,
+         390,
+         348
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-006-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Email",
+       "key": "email",
+       "role": "input",
+       "kind": "input",
+       "sel": "#signin-email",
+       "expanded": null,
+       "rect": [
+        16,
+        134,
+        358,
+        56
+       ],
+       "actions": {},
+       "search": {
+        "probe": "search",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:3001/?email={q}&password="
+       }
+      },
+      {
+       "name": "Email *",
+       "key": "email",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(1)>label",
+       "expanded": null,
+       "rect": [
+        16,
+        152,
+        64,
+        20
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Password",
+       "key": "password",
+       "role": "input",
+       "kind": "input",
+       "sel": "#signin-password",
+       "expanded": null,
+       "rect": [
+        16,
+        214,
+        358,
+        56
+       ],
+       "actions": {},
+       "search": null,
+       "skipped": "typeahead-cap"
+      },
+      {
+       "name": "Password *",
+       "key": "password",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(2)>label",
+       "expanded": null,
+       "rect": [
+        16,
+        232,
+        125,
+        20
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Click to show password",
+       "key": "click to show password",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        333,
+        231,
+        24,
+        24
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Forgot password?",
+       "key": "forgot password",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(3)>button:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        121,
+        310,
+        148,
+        24
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Sign in",
+       "key": "sign in",
+       "role": "toggle",
+       "kind": "account",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(3)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        16,
+        354,
+        358,
+        40
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "http://localhost:3001/?email=&password="
+        },
+        "key": {
+         "opened": false,
+         "navigates": "http://localhost:3001/?email=&password="
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Sign in",
+     "key": "sign in",
+     "role": "link",
+     "kind": "account",
+     "sel": "#nav>div:nth-of-type(3)>a",
+     "href": "http://localhost:3001/login?redirect=%2F",
+     "expanded": null,
+     "rect": [
+      380,
+      25,
+      47,
+      20
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 70,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 70,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 70,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 70,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 6,
+   "truncated": null,
+   "loads": 1,
+   "requests": 47,
+   "maxRequests": 0,
+   "inputsSkipped": 1,
+   "watch": {
+    "status": "not-triggered"
+   }
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "Home - Frescopa",
+     "key": "home frescopa",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav>div:nth-of-type(1)>p>a",
+     "href": "http://localhost:3001/",
+     "expanded": null,
+     "rect": [
+      40,
+      54,
+      128,
+      38
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Coffee",
+     "key": "coffee",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-sections>ul>li:nth-of-type(1)>a",
+     "href": "http://localhost:3001/coffee",
+     "expanded": null,
+     "rect": [
+      204,
+      64,
+      49,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Tea",
+     "key": "tea",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-sections>ul>li:nth-of-type(2)>a",
+     "href": "http://localhost:3001/en/tea",
+     "expanded": null,
+     "rect": [
+      289,
+      64,
+      26,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Machines",
+     "key": "machines",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-sections>ul>li:nth-of-type(3)>a",
+     "href": "http://localhost:3001/machines",
+     "expanded": null,
+     "rect": [
+      351,
+      64,
+      70,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Accessories",
+     "key": "accessories",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-sections>ul>li:nth-of-type(4)>a",
+     "href": "http://localhost:3001/accessories",
+     "expanded": null,
+     "rect": [
+      457,
+      64,
+      89,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Locations",
+     "key": "locations",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-sections>ul>li:nth-of-type(5)>a",
+     "href": "http://localhost:3001/locations",
+     "expanded": null,
+     "rect": [
+      582,
+      64,
+      71,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Sustainability",
+     "key": "sustainability",
+     "role": "link",
+     "kind": "link",
+     "sel": "#nav-sections>ul>li:nth-of-type(6)>a",
+     "href": "http://localhost:3001/sustainability",
+     "expanded": null,
+     "rect": [
+      690,
+      64,
+      99,
+      18
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Cart",
+     "key": "cart",
+     "role": "toggle",
+     "kind": "cart",
+     "sel": "#nav>div:nth-of-type(3)>div:nth-of-type(1)>button",
+     "expanded": null,
+     "rect": [
+      1177,
+      53,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": null,
+      "key": null
+     }
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#nav>div:nth-of-type(3)>div:nth-of-type(2)>button",
+     "expanded": "false",
+     "rect": [
+      1233,
+      53,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         875,
+         111,
+         398,
+         78
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-001-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "search"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         875,
+         111,
+         398,
+         78
+        ]
+       },
+       "expanded": "true",
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-002-Search-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "input",
+       "kind": "search",
+       "sel": "#search",
+       "expanded": null,
+       "rect": [
+        891,
+        127,
+        366,
+        46
+       ],
+       "actions": {},
+       "search": {
+        "probe": "search",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:3001/{q}?q={q}"
+       }
+      }
+     ]
+    },
+    {
+     "name": "",
+     "key": "",
+     "role": "toggle",
+     "kind": "account",
+     "sel": "#nav>div:nth-of-type(3)>div:nth-of-type(3)>button",
+     "expanded": "false",
+     "rect": [
+      1289,
+      53,
+      40,
+      40
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text",
+         "password"
+        ],
+        "buttons": [
+         "Click to show password",
+         "Forgot password?",
+         "Sign in"
+        ],
+        "options": 0,
+        "rect": [
+         931,
+         111,
+         398,
+         348
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-003-toggle-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text",
+         "password"
+        ],
+        "buttons": [
+         "Click to show password",
+         "Forgot password?",
+         "Sign in"
+        ],
+        "options": 0,
+        "rect": [
+         931,
+         111,
+         398,
+         348
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "1440-004-toggle-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": true,
+      "focusReturn": true,
+      "outside": true,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "Email",
+       "key": "email",
+       "role": "input",
+       "kind": "input",
+       "sel": "#signin-email",
+       "expanded": null,
+       "rect": [
+        947,
+        175,
+        366,
+        56
+       ],
+       "actions": {},
+       "search": {
+        "probe": "search",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "http://localhost:3001/?email={q}&password="
+       }
+      },
+      {
+       "name": "Email *",
+       "key": "email",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(1)>label",
+       "expanded": null,
+       "rect": [
+        947,
+        193,
+        63,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Password",
+       "key": "password",
+       "role": "input",
+       "kind": "input",
+       "sel": "#signin-password",
+       "expanded": null,
+       "rect": [
+        947,
+        255,
+        366,
+        56
+       ],
+       "actions": {},
+       "search": null,
+       "skipped": "typeahead-cap"
+      },
+      {
+       "name": "Password *",
+       "key": "password",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(2)>label",
+       "expanded": null,
+       "rect": [
+        947,
+        273,
+        124,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Click to show password",
+       "key": "click to show password",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(2)>button",
+       "expanded": null,
+       "rect": [
+        1272,
+        272,
+        24,
+        24
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Forgot password?",
+       "key": "forgot password",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(3)>button:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        1056,
+        351,
+        148,
+        24
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Sign in",
+       "key": "sign in",
+       "role": "toggle",
+       "kind": "account",
+       "sel": "#nav-account-panel>div>form>div:nth-of-type(3)>button:nth-of-type(2)",
+       "expanded": null,
+       "rect": [
+        947,
+        395,
+        366,
+        40
+       ],
+       "actions": {
+        "hover": null,
+        "click": {
+         "opened": false,
+         "navigates": "http://localhost:3001/?email=&password="
+        },
+        "key": {
+         "opened": false,
+         "navigates": "http://localhost:3001/?email=&password="
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Sign in",
+     "key": "sign in",
+     "role": "link",
+     "kind": "account",
+     "sel": "#nav>div:nth-of-type(3)>a",
+     "href": "http://localhost:3001/login?redirect=%2F",
+     "expanded": null,
+     "rect": [
+      1353,
+      63,
+      47,
+      20
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 70,
+     "position": "static",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 70,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 70,
+     "position": "static",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 70,
+     "position": "static",
+     "inView": true
+    }
+   ],
+   "states": 4,
+   "truncated": null,
+   "loads": 1,
+   "requests": 47,
+   "maxRequests": 0,
+   "inputsSkipped": 1,
+   "watch": {
+    "status": "not-triggered"
+   }
+  }
+ },
+ "probe": "search"
+}

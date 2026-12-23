@@ -1,0 +1,95 @@
+{
+  "slug": "jp-contact-us",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-d00b398"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "c9b1e6e0c9cc",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "お問い合わせ",
+    "description": "一般的なご質問やご不明な点がございましたら、contact@frescopa.coffeeまで お問い合わせください。",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "お問い合わせ",
+    "description": "一般的なご質問やご不明な点がございましたら、contact@frescopa.coffeeまで お問い合わせください。",
+    "url": "https://frescopa.coffee/jp/contact-us"
+  },
+  "migratedAt": "2026-12-23T03:05:39Z",
+  "designSha": "c7c8a30b67cc",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9655db31d1f6",
+  "sourceProposedSha": "a5914c73578e",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-form/cd-jp-contact-us.txt); verbatim source cells + source form definition; 404 teaser image omission logged",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /jp/contact-us)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "media-omitted",
+      "source": "teaser background: link to delivery-p149891-e1546481.adobeaemcloud.com/.../holdingcup.png (404; the source renders a broken image)",
+      "target": "teaser without background image (yellow ground)",
+      "reason": "asset answers 404 at the source; omit, never ship a broken image"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2Fcontact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/contact-us/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "jp/contact-us/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,57 @@
+{
+ "url": "https://main--d83ff13f--aemcoder.aem.page/en/",
+ "at": "2026-12-23T05:13:16.866Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 1,
+  "textNodes": 70,
+  "controls": 23,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.reward.light",
+   "path": "div.reward-content > div.reward-copy > div.reward-title > h6#rewards-unclaimed-is-a-gift-missed",
+   "text": "rewards unclaimed is a gift missed!",
+   "cutMin": 73,
+   "cutMax": 73
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.reward.light",
+   "path": "div.reward-content > div.reward-copy > div.reward-detail > p",
+   "text": "surprise your loved ones with the ultimate coffee experience",
+   "cutMin": 63,
+   "cutMax": 63
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 1,
+   "textNodes": 70,
+   "controls": 23,
+   "total": 0
+  }
+ }
+}

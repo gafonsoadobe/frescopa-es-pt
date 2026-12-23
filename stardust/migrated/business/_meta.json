@@ -1,0 +1,88 @@
+{
+  "slug": "business",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "4a301799227e",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section (archetype /subscription encoder): a metadata-only section would deliver as an empty section with the shell margin"
+    },
+    {
+      "kind": "media-rehost",
+      "reason": "source pictures (frescopa.coffee media bus) and image-link cells (delivery-tier Dynamic Media URLs) rehosted to DA media/subscription/* and authored as <img> (DA media protocol)"
+    }
+  ],
+  "metadata": {
+    "title": "Business",
+    "description": "",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Business",
+    "description": "",
+    "url": "https://frescopa.coffee/business"
+  },
+  "migratedAt": "2026-12-23T03:24:45Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f87a8d9a0d35",
+  "sourceProposedSha": "025f295ae654",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim structural clone of capture via archetype /subscription encoder; content-diff capture vs render main root 0 drops (only teaser eyebrow ROLE SWAP classifier note: source div.eyebrow authored as eyebrow cell); chrome findings foundation-owned (stardust/.work/rollout/cluster-program/cdiff-business.txt)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /business)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fbusiness",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "business/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "business/_meta.json",
+  "driverVersion": "1"
+}

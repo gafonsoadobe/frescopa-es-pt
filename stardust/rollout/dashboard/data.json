@@ -1,0 +1,1057 @@
+{
+  "generatedAt": "2026-12-23T07:09:34.982Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://frescopa.coffee/",
+    "liveHost": "main--d83ff13f--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 98,
+    "prototyped": 98,
+    "deployed": 98,
+    "optimised": 3
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 95,
+    "optimised": 3
+  },
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "stage": "deployed",
+      "templateId": "index",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "stage": "deployed",
+      "templateId": "about-us",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "accessories",
+      "path": "/accessories",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "business",
+      "path": "/business",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "coffee",
+      "path": "/coffee",
+      "stage": "deployed",
+      "templateId": "coffee",
+      "isTemplate": true,
+      "openFindings": 1
+    },
+    {
+      "slug": "contact-us",
+      "path": "/contact-us",
+      "stage": "deployed",
+      "templateId": "contact-us",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "path": "/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-1-cup",
+      "path": "/content/dam/frescopa/en/quiz/1-cup",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-2-cups",
+      "path": "/content/dam/frescopa/en/quiz/2-cups",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+      "path": "/content/dam/frescopa/en/quiz/3-4-cups",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-5-cups",
+      "path": "/content/dam/frescopa/en/quiz/5-cups",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-beach",
+      "path": "/content/dam/frescopa/en/quiz/beach",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-cabin",
+      "path": "/content/dam/frescopa/en/quiz/cabin",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+      "path": "/content/dam/frescopa/en/quiz/coffee-profile",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-feel-type",
+      "path": "/content/dam/frescopa/en/quiz/feel-type",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+      "path": "/content/dam/frescopa/en/quiz/flavour-profile",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-type",
+      "path": "/content/dam/frescopa/en/quiz/flavour-type",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-roast-type",
+      "path": "/content/dam/frescopa/en/quiz/roast-type",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-taste-type",
+      "path": "/content/dam/frescopa/en/quiz/taste-type",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-forms-af-frescopa-enquire",
+      "path": "/content/forms/af/frescopa/enquire",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "content-frescopa-es",
+      "path": "/content/frescopa/es/",
+      "stage": "deployed",
+      "templateId": "landing",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en",
+      "path": "/en/",
+      "stage": "deployed",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "en-coffee",
+      "path": "/en/coffee",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "en-drafts-jalagari-machines",
+      "path": "/en/drafts/jalagari/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-drafts-jalagari-signup",
+      "path": "/en/drafts/jalagari/signup",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-drafts-jalagari-signup1",
+      "path": "/en/drafts/jalagari/signup1",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "en-locations",
+      "path": "/en/locations",
+      "stage": "deployed",
+      "templateId": "locations",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-locations-locationslist",
+      "path": "/en/locations/locationslist",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-machines",
+      "path": "/en/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "en-products",
+      "path": "/en/products",
+      "stage": "deployed",
+      "templateId": "en-products",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-subscription",
+      "path": "/en/subscription",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "en-tea",
+      "path": "/en/tea",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "es",
+      "path": "/es/",
+      "stage": "deployed",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-accessories",
+      "path": "/es/accessories",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "es-business",
+      "path": "/es/business",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-coffee",
+      "path": "/es/coffee",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "es-contact-us",
+      "path": "/es/contact-us",
+      "stage": "optimised",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-footer",
+      "path": "/es/footer",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-locations",
+      "path": "/es/locations",
+      "stage": "deployed",
+      "templateId": "locations",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-machines",
+      "path": "/es/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "es-nav",
+      "path": "/es/nav",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-placeholders",
+      "path": "/es/placeholders",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-products",
+      "path": "/es/products",
+      "stage": "deployed",
+      "templateId": "catalog",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-products-default-metadata",
+      "path": "/es/products/default/metadata",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-quiz",
+      "path": "/es/quiz",
+      "stage": "deployed",
+      "templateId": "quiz",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-search",
+      "path": "/es/search",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-signup",
+      "path": "/es/signup",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-subscription",
+      "path": "/es/subscription",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-sustainability",
+      "path": "/es/sustainability",
+      "stage": "deployed",
+      "templateId": "sustainability",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "es-tea",
+      "path": "/es/tea",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "experiments-value-prop-headline-test-challenger-1",
+      "path": "/experiments/value-prop-headline-test/challenger-1",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "footer",
+      "path": "/footer",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr",
+      "path": "/fr/",
+      "stage": "deployed",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-accessories",
+      "path": "/fr/accessories",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "fr-business",
+      "path": "/fr/business",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-coffee",
+      "path": "/fr/coffee",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "fr-contact-us",
+      "path": "/fr/contact-us",
+      "stage": "optimised",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-footer",
+      "path": "/fr/footer",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-locations",
+      "path": "/fr/locations",
+      "stage": "deployed",
+      "templateId": "locations",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-machines",
+      "path": "/fr/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "fr-nav",
+      "path": "/fr/nav",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-placeholders",
+      "path": "/fr/placeholders",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-products",
+      "path": "/fr/products",
+      "stage": "deployed",
+      "templateId": "catalog",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-quiz",
+      "path": "/fr/quiz",
+      "stage": "deployed",
+      "templateId": "quiz",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-search",
+      "path": "/fr/search",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-signup",
+      "path": "/fr/signup",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-subscription",
+      "path": "/fr/subscription",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-sustainability",
+      "path": "/fr/sustainability",
+      "stage": "deployed",
+      "templateId": "sustainability",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "fr-tea",
+      "path": "/fr/tea",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "jp",
+      "path": "/jp/",
+      "stage": "deployed",
+      "templateId": "landing",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-accessories",
+      "path": "/jp/accessories",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "jp-business",
+      "path": "/jp/business",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-coffee",
+      "path": "/jp/coffee",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "jp-contact-us",
+      "path": "/jp/contact-us",
+      "stage": "optimised",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-footer",
+      "path": "/jp/footer",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-locations",
+      "path": "/jp/locations",
+      "stage": "deployed",
+      "templateId": "locations",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-machines",
+      "path": "/jp/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "jp-nav",
+      "path": "/jp/nav",
+      "stage": "deployed",
+      "templateId": "chrome",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-placeholders",
+      "path": "/jp/placeholders",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-products",
+      "path": "/jp/products",
+      "stage": "deployed",
+      "templateId": "catalog",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-quiz",
+      "path": "/jp/quiz",
+      "stage": "deployed",
+      "templateId": "quiz",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-search",
+      "path": "/jp/search",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-signup",
+      "path": "/jp/signup",
+      "stage": "deployed",
+      "templateId": "form",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-subscription",
+      "path": "/jp/subscription",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-sustainability",
+      "path": "/jp/sustainability",
+      "stage": "deployed",
+      "templateId": "sustainability",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "jp-tea",
+      "path": "/jp/tea",
+      "stage": "deployed",
+      "templateId": "category",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "locations",
+      "path": "/locations",
+      "stage": "deployed",
+      "templateId": "locations",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "locations-locationlist",
+      "path": "/locations/locationlist",
+      "stage": "deployed",
+      "templateId": "empty",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "machines",
+      "path": "/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "nav",
+      "path": "/nav",
+      "stage": "deployed",
+      "templateId": "nav",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "quiz",
+      "path": "/quiz",
+      "stage": "deployed",
+      "templateId": "quiz",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "search",
+      "path": "/search",
+      "stage": "deployed",
+      "templateId": "search",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "subscription",
+      "path": "/subscription",
+      "stage": "deployed",
+      "templateId": "subscription",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "sustainability",
+      "path": "/sustainability",
+      "stage": "deployed",
+      "templateId": "sustainability",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "thanks-giving",
+      "path": "/thanks-giving",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "thanksgiving",
+      "path": "/thanksgiving",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "variations-machines",
+      "path": "/variations/machines",
+      "stage": "deployed",
+      "templateId": "machines",
+      "isTemplate": false,
+      "openFindings": 1
+    },
+    {
+      "slug": "variations-subscription-var1",
+      "path": "/variations/subscription-var1",
+      "stage": "deployed",
+      "templateId": "program",
+      "isTemplate": false,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "about-us",
+      "archetype": "about-us",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "catalog",
+      "archetype": "es-products",
+      "pageCount": 3,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 3,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "category",
+      "archetype": "accessories",
+      "pageCount": 12,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 12,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "chrome",
+      "archetype": "es-footer",
+      "pageCount": 7,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 7,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "coffee",
+      "archetype": "coffee",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "contact-us",
+      "archetype": "contact-us",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "empty",
+      "archetype": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "pageCount": 22,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 22,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "en-products",
+      "archetype": "en-products",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "form",
+      "archetype": "content-forms-af-frescopa-enquire",
+      "pageCount": 9,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 6,
+        "optimised": 3
+      }
+    },
+    {
+      "id": "index",
+      "archetype": "index",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "landing",
+      "archetype": "content-frescopa-es",
+      "pageCount": 5,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 5,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "locations",
+      "archetype": "locations",
+      "pageCount": 5,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 5,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "machines",
+      "archetype": "machines",
+      "pageCount": 7,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 7,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "nav",
+      "archetype": "nav",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "program",
+      "archetype": "business",
+      "pageCount": 12,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 12,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "quiz",
+      "archetype": "quiz",
+      "pageCount": 4,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 4,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "search",
+      "archetype": "search",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "subscription",
+      "archetype": "subscription",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 1,
+        "optimised": 0
+      }
+    },
+    {
+      "id": "sustainability",
+      "archetype": "sustainability",
+      "pageCount": 4,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 4,
+        "optimised": 0
+      }
+    }
+  ],
+  "blocks": {
+    "total": 11,
+    "converted": 0
+  },
+  "quality": {
+    "overall": 91,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 74
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 1,
+      "P3": 4
+    },
+    "history": [
+      58,
+      90,
+      90,
+      58,
+      90,
+      90,
+      91,
+      91
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 216,
+      "design-pass": 5
+    },
+    "byAutofix": {
+      "pending": 1
+    }
+  }
+}

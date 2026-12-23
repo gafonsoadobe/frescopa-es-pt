@@ -1,0 +1,471 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-22T22:44:31.588Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "experiments-value-prop-headline-test-challenger-1",
+  "url": "https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-22T22:44:31.588Z",
+  "finalUrl": "https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1",
+  "title": "Subscription",
+  "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+  "og": {
+    "title": "Subscription",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "image": "https://frescopa.coffee/experiments/value-prop-headline-test/media_1efe62438abbb898dcb78acef9ff93c2bb907f380.png?width=1200&format=pjpg&optimize=medium",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "The world's finest coffees delivered right to your door."
+    },
+    {
+      "tag": "h3",
+      "text": "Uncover your flavor profile."
+    },
+    {
+      "tag": "h3",
+      "text": "Your first order. So exciting!"
+    },
+    {
+      "tag": "h3",
+      "text": "Well, what did you think?"
+    },
+    {
+      "tag": "h6",
+      "text": "Fréscopa Coffee & Tea"
+    },
+    {
+      "tag": "h6",
+      "text": "Machines"
+    },
+    {
+      "tag": "h6",
+      "text": "Coffee"
+    },
+    {
+      "tag": "h6",
+      "text": "Tea"
+    },
+    {
+      "tag": "h6",
+      "text": "Accessories"
+    },
+    {
+      "tag": "h6",
+      "text": "About Fréscopa"
+    }
+  ],
+  "body": [
+    "Get fresh coffee delivered right to your door every month with a MyBarista subscription. We’ll curate a selection of flavors and blends we think you’ll really love, based on your flavor profile and preferences. The more you try, the closer you get to discovering that perfect cup.",
+    "Uncover your flavor profile. Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you embark on your coffee journey.",
+    "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you embark on your coffee journey.",
+    "Your first order. So exciting! After you complete your quiz and enroll in the MyBarista subscription program, we’ll ship your first curation to you within seven days. We can send it anywhere you’d like.",
+    "After you complete your quiz and enroll in the MyBarista subscription program, we’ll ship your first curation to you within seven days. We can send it anywhere you’d like.",
+    "Well, what did you think? After trying the first coffees we send, rate them on your MyBarista Profile. This will help us fine-tune your flavor profile so we can serve up only the stuff that will blow your mind. The more you help us dial it in, the better that cup will be for you.",
+    "After trying the first coffees we send, rate them on your MyBarista Profile. This will help us fine-tune your flavor profile so we can serve up only the stuff that will blow your mind. The more you help us dial it in, the better that cup will be for you."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/coffee"
+    },
+    {
+      "label": "Tea",
+      "href": "/tea"
+    },
+    {
+      "label": "Machines",
+      "href": "/machines"
+    },
+    {
+      "label": "Accessories",
+      "href": "/accessories"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Sustainability",
+      "href": "/sustainability"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Sign in",
+      "href": "/login?redirect=%2Fexperiments%2Fvalue-prop-headline-test%2Fchallenger-1"
+    },
+    {
+      "label": "Subscribe to MyBarista",
+      "href": "#"
+    },
+    {
+      "label": "info@frescopa.coffee",
+      "href": "mailto:info@frescopa.coffee"
+    },
+    {
+      "label": "Bagged Coffee",
+      "href": "/coffee"
+    },
+    {
+      "label": "Coffee Pods",
+      "href": "/coffee"
+    },
+    {
+      "label": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "label": "Find a Retailer",
+      "href": "/locations"
+    },
+    {
+      "label": "Fréscopa Enterprise",
+      "href": "/business.html"
+    },
+    {
+      "label": "Sustainability",
+      "href": "/sustainability"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    }
+  ],
+  "links": [
+    "https://frescopa.coffee/",
+    "https://frescopa.coffee/coffee",
+    "https://frescopa.coffee/tea",
+    "https://frescopa.coffee/machines",
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/locations",
+    "https://frescopa.coffee/sustainability",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fexperiments%2Fvalue-prop-headline-test%2Fchallenger-1",
+    "https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1#",
+    "mailto:info@frescopa.coffee",
+    "https://frescopa.coffee/about-us",
+    "https://frescopa.coffee/business.html",
+    "https://frescopa.coffee/blog"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://frescopa.coffee/icons/frescopa_logo.svg",
+        "alt": "",
+        "w": 1391,
+        "h": 378
+      },
+      {
+        "src": "https://frescopa.coffee/experiments/value-prop-headline-test/media_1e5f3758518e2910fa837c9b8178ca4c1b136ee43.png?width=2000&format=webply&optimize=medium",
+        "alt": "",
+        "w": 1360,
+        "h": 480
+      },
+      {
+        "src": "https://frescopa.coffee/experiments/value-prop-headline-test/media_16fa7d817129768acbadec4516d9525d0b452b33e.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 500
+      },
+      {
+        "src": "https://frescopa.coffee/experiments/value-prop-headline-test/media_156701709609aa778c5d5860c4e1ab4eaeb098768.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 548
+      },
+      {
+        "src": "https://frescopa.coffee/experiments/value-prop-headline-test/media_10cce9a193f7b1a2cadb756f3f398d23fac634f89.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 500
+      },
+      {
+        "src": "https://frescopa.coffee/icons/frescopa_logo.svg",
+        "alt": "",
+        "w": 1391,
+        "h": 378
+      }
+    ],
+    "allImgCount": 6,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--color-brand-300": "#6d6d6d",
+    "--color-brand-500": "#454545",
+    "--color-brand-600": "#383838",
+    "--color-brand-700": "#2b2b2b",
+    "--color-neutral-50": "#fff",
+    "--color-neutral-100": "#fafafa",
+    "--color-neutral-200": "#f5f5f5",
+    "--color-neutral-300": "#e8e8e8",
+    "--color-neutral-400": "#d6d6d6",
+    "--color-neutral-500": "#b8b8b8",
+    "--color-neutral-600": "#8f8f8f",
+    "--color-neutral-700": "#666",
+    "--color-neutral-800": "#3d3d3d",
+    "--color-neutral-900": "#292929",
+    "--color-positive-200": "#eff5ef",
+    "--color-positive-500": "#7fb078",
+    "--color-positive-800": "#53824c",
+    "--color-informational-200": "#eeeffb",
+    "--color-informational-500": "#6978d9",
+    "--color-informational-800": "#5d6dd6",
+    "--color-warning-200": "#fdf3e9",
+    "--color-warning-500": "#e79f5c",
+    "--color-warning-800": "#cc7a2e",
+    "--color-alert-200": "#ffebeb",
+    "--color-alert-500": "#db7070",
+    "--color-alert-800": "#c35050",
+    "--color-button-active": "#2b2b2b",
+    "--color-button-focus": "#d6d6d6",
+    "--color-button-hover": "#383838",
+    "--color-action-button-active": "#fff",
+    "--color-action-button-hover": "#e8e8e8",
+    "--color-opacity-16": "rgb(255 255 255 / 16%)",
+    "--color-opacity-24": "rgb(255 255 255 / 24%)",
+    "--grid-1-columns": "4",
+    "--grid-1-margins": "0",
+    "--grid-1-gutters": "16px",
+    "--grid-2-columns": "12",
+    "--grid-2-margins": "0",
+    "--grid-2-gutters": "16px",
+    "--grid-3-columns": "12",
+    "--grid-3-margins": "0",
+    "--grid-3-gutters": "24px",
+    "--grid-4-columns": "12",
+    "--grid-4-margins": "0",
+    "--grid-4-gutters": "24px",
+    "--grid-5-columns": "12",
+    "--grid-5-margins": "0",
+    "--grid-5-gutters": "24px",
+    "--shape-border-radius-1": "3px",
+    "--shape-border-radius-2": "8px",
+    "--shape-border-radius-3": "24px",
+    "--shape-border-width-1": "1px",
+    "--shape-border-width-2": "1.5px",
+    "--shape-border-width-3": "2px",
+    "--shape-border-width-4": "4px",
+    "--shape-shadow-1": "0 0 16px 0 rgb(0 0 0 / 16%)",
+    "--shape-shadow-2": "0 2px 16px 0 rgb(0 0 0 / 16%)",
+    "--shape-shadow-3": "0 2px 3px 0 rgb(0 0 0 / 16%)",
+    "--shape-icon-stroke-1": "1px",
+    "--shape-icon-stroke-2": "1.5px",
+    "--shape-icon-stroke-3": "2px",
+    "--shape-icon-stroke-4": "4px",
+    "--spacing-xxsmall": "4px",
+    "--spacing-xsmall": "8px",
+    "--spacing-small": "16px",
+    "--spacing-medium": "24px",
+    "--spacing-big": "32px",
+    "--spacing-xbig": "40px",
+    "--spacing-xxbig": "48px",
+    "--spacing-large": "64px",
+    "--spacing-xlarge": "72px",
+    "--spacing-xxlarge": "96px",
+    "--spacing-huge": "120px",
+    "--spacing-xhuge": "144px",
+    "--spacing-xxhuge": "192px",
+    "--type-base-font-family": "roboto, roboto-fallback",
+    "--type-condensed-font-family": "roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-display-1-font": "normal normal 300 6.0rem/7.2rem roboto, roboto-fallback",
+    "--type-display-1-letter-spacing": "0.04em",
+    "--type-display-2-font": "normal normal 300 4.8rem/5.6rem\n    roboto, roboto-fallback",
+    "--type-display-2-letter-spacing": "0.04em",
+    "--type-display-3-font": "normal normal 300 3.4rem/4rem\n    roboto, roboto-fallback",
+    "--type-display-3-letter-spacing": "0.04em",
+    "--type-headline-1-font": "normal normal 400 2.4rem/3.2rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-1-letter-spacing": "0.04em",
+    "--type-headline-2-default-font": "normal normal 300 2.0rem/2.4rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-2-default-letter-spacing": "0.04em",
+    "--type-headline-2-strong-font": "normal normal 400 2.0rem/2.4rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-2-strong-letter-spacing": "0.04em",
+    "--type-body-1-default-font": "normal normal 300 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-default-letter-spacing": "0.04em",
+    "--type-body-1-strong-font": "normal normal 400 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-strong-letter-spacing": "0.04em",
+    "--type-body-1-emphasized-font": "normal normal 700 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-emphasized-letter-spacing": "0.04em",
+    "--type-body-2-default-font": "normal normal 300 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-default-letter-spacing": "0.04em",
+    "--type-body-2-strong-font": "normal normal 400 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-strong-letter-spacing": "0.04em",
+    "--type-body-2-emphasized-font": "normal normal 700 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-emphasized-letter-spacing": "0.04em",
+    "--type-button-1-font": "normal normal 400 2rem/2.6rem\n    roboto, roboto-fallback",
+    "--type-button-1-letter-spacing": "0.08em",
+    "--type-button-2-font": "normal normal 400 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-button-2-letter-spacing": "0.08em",
+    "--type-details-caption-1-font": "normal normal 400 1.2rem/1.6rem\n    roboto, roboto-fallback",
+    "--type-details-caption-1-letter-spacing": "0.08em",
+    "--type-details-caption-2-font": "normal normal 300 1.2rem/1.6rem\n    roboto, roboto-fallback",
+    "--type-details-caption-2-letter-spacing": "0.08em",
+    "--type-details-overline-font": "normal normal 400 1.2rem/2rem\n    roboto, roboto-fallback",
+    "--type-details-overline-letter-spacing": "0.16em",
+    "--type-fixed-font-family": "'Roboto Mono', menlo, consolas, 'Liberation Mono',\n    monospace",
+    "--background-color": "#fff",
+    "--nav-height": "70px",
+    "--site-width": "1360px",
+    "--frescopa-color-background": "#F4E9DC",
+    "--frescopa-color-brand": "#A33532",
+    "--frescopa-color-primary": "#00647D",
+    "--frescopa-color-secondary": "#DC6E52",
+    "--frescopa-color-tertiary": "#EBA439",
+    "--frescopa-color-text": "#58181D",
+    "--frescopa-color-black": "#2C2C2C"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 10,
+    "mainTextLen": 1070,
+    "realImageCount": 6,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 2286
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/config.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 520,
+        "hits": 1,
+        "example": "https://frescopa.coffee/config.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.aemshop.net",
+        "path": "/graphql",
+        "query": [
+          "query"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 330,
+        "hits": 2,
+        "example": "https://www.aemshop.net/graphql",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 722,
+        "hits": 1,
+        "example": "https://frescopa.coffee/footer.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 315,
+        "hits": 1,
+        "example": "https://frescopa.coffee/nav.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/mini-cart.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": 1260,
+        "hits": 1,
+        "example": "https://frescopa.coffee/mini-cart.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/auth/me",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": 1260,
+        "hits": 1,
+        "example": "https://frescopa.coffee/auth/me",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 1,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/experiments-value-prop-headline-test-challenger-1.png",
+  "renderedHtml": "pages/experiments-value-prop-headline-test-challenger-1.html",
+  "slots": {
+    "pageType": "program",
+    "headline": "The world's finest coffees delivered right to your door.",
+    "summary": "Get fresh coffee delivered right to your door every month with a MyBarista subscription. We’ll curate a selection of flavors and blends we think you’ll really love, based on your flavor profile and preferences. The more you try, the closer you get to discovering that perfect cup.",
+    "leadImage": {
+      "src": "./media_1e5f3758518e2910fa837c9b8178ca4c1b136ee43.png?width=750&format=png&optimize=medium",
+      "alt": ""
+    },
+    "modules": [
+      "teaser",
+      "cards"
+    ],
+    "ctas": [
+      {
+        "label": "Subscribe to MyBarista",
+        "href": "#"
+      }
+    ],
+    "forms": 0
+  }
+}

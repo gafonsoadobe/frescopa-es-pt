@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/feel-type",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/content-dam-frescopa-en-quiz-feel-type",
+    "capturedAt": "2026-12-23T05:35:57.014Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/content-dam-frescopa-en-quiz-feel-type/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:36:19.702Z"
+}

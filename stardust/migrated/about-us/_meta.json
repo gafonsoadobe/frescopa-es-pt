@@ -1,0 +1,84 @@
+{
+  "slug": "about-us",
+  "type": "static",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "c7ee8bed7235",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "About Us",
+    "description": "At Frescopa, we believe coffee is more than just a drink — it’s a moment of pause, a spark of inspiration, and a daily ritual ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "About Us",
+    "description": "At Frescopa, we believe coffee is more than just a drink — it’s a moment of pause, a spark of inspiration, and a daily ritual ...",
+    "url": "https://frescopa.coffee/about-us"
+  },
+  "migratedAt": "2026-12-23T01:54:49Z",
+  "designSha": "1be9366dafbe",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "70509d688c8d",
+  "sourceProposedSha": "8b37f0bd95ee",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "pixel-gate-1440",
+    "pixel-gate-360"
+  ],
+  "gateEvidence": {
+    "pixel-gate-1440": "0.00% (0 px, threshold 10%), height delta 0px, round pub1 @1440 (c0-about-us-1440.log) [published regime]",
+    "pixel-gate-360": "0.00% (0 px, threshold 10%), height delta 0px, round pub1 @360 (c0-about-us-360.log) [published regime]",
+    "content-count": "OPEN: content-diff: 3 (1 structural 🔴) — looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2 (c0-about-us-360.log)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /about-us)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fabout-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "about-us/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "about-us/_meta.json",
+  "driverVersion": "1"
+}

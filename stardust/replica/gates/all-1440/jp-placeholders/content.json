@@ -1,0 +1,2087 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-23T05:04:50.631Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-1440/jp-placeholders/live-snapshot.json",
+   "capturedAt": "2026-12-23T04:09:58.802Z",
+   "contentHash": "sha256:0292c6909d1b2397a459c70c3ae12095e41fd2baeff3077ab08669a75110c944"
+  }
+ },
+ "origin": {
+  "url": "https://frescopa.coffee/jp/placeholders",
+  "at": "2026-12-23T04:09:58.802Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 900,
+  "root": "main",
+  "items": [
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-announcements > div.default-content-wrapper > p",
+    "x": 40,
+    "y": 0,
+    "w": 391,
+    "h": 38,
+    "n": 8,
+    "text": "$ 35から送料無料&コードFrescopaで無料のコーヒーサンプル。"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-announcements > div.default-content-wrapper > p",
+    "x": 1335,
+    "y": 0,
+    "w": 65,
+    "h": 38,
+    "n": 9,
+    "text": "今すぐ購入"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 40,
+    "y": 72,
+    "w": 128,
+    "h": 21,
+    "n": 17,
+    "text": "home - frescopa",
+    "href": "/jp/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 40,
+    "y": 54,
+    "w": 128,
+    "h": 35,
+    "n": 19,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 204,
+    "y": 64,
+    "w": 63,
+    "h": 18,
+    "n": 24,
+    "text": "コーヒー",
+    "href": "/jp/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 303,
+    "y": 64,
+    "w": 16,
+    "h": 18,
+    "n": 26,
+    "text": "茶",
+    "href": "/jp/tea"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 355,
+    "y": 64,
+    "w": 48,
+    "h": 18,
+    "n": 28,
+    "text": "マシン",
+    "href": "/jp/machines"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 439,
+    "y": 64,
+    "w": 95,
+    "h": 18,
+    "n": 30,
+    "text": "アクセサリー",
+    "href": "/jp/accessories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 570,
+    "y": 64,
+    "w": 31,
+    "h": 18,
+    "n": 32,
+    "text": "場所",
+    "href": "/jp/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 637,
+    "y": 64,
+    "w": 128,
+    "h": 18,
+    "n": 34,
+    "text": "サステナビリティ",
+    "href": "/jp/sustainability"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.minicart-wrapper.nav-tools-wrapper > button.nav-cart-button",
+    "x": 1177,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "n": 37,
+    "text": "cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.search-wrapper.nav-tools-wrapper > button.nav-search-button",
+    "x": 1233,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "n": 40,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.dropdown-wrapper.nav-tools-wrapper > button.nav-dropdown-button",
+    "x": 1289,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "n": 46,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.dropdown-wrapper.nav-tools-wrapper > button.nav-dropdown-button",
+    "x": 1289,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "n": 46,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.cug-user-wrapper.nav-tools-wrapper > a.cug-sign-in",
+    "x": 1353,
+    "y": 63,
+    "w": 47,
+    "h": 20,
+    "n": 86,
+    "text": "sign in",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p.button-container > a.button",
+    "x": 40,
+    "y": 623,
+    "w": 200,
+    "h": 15,
+    "n": 95,
+    "text": "home - frescopa",
+    "href": "/jp/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.button > span.icon.icon-frescopa_logo > img",
+    "x": 40,
+    "y": 581,
+    "w": 200,
+    "h": 54,
+    "n": 97,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.columns-container > div.default-content-wrapper > h6#フレスコパ-コーヒーティー",
+    "x": 40,
+    "y": 643,
+    "w": 264,
+    "h": 24,
+    "n": 98,
+    "level": 6,
+    "text": "フレスコパ コーヒー&ティー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > em",
+    "x": 40,
+    "y": 675,
+    "w": 171,
+    "h": 15,
+    "n": 100,
+    "text": "一杯ずつ笑顔を浮かべます。"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.columns-container > div.default-content-wrapper > p",
+    "x": 40,
+    "y": 705,
+    "w": 264,
+    "h": 72,
+    "n": 101,
+    "text": "3900アドビウェイ、リーハイ、ユタ州84043 (385) 345-0000"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 40,
+    "y": 733,
+    "w": 150,
+    "h": 15,
+    "n": 103,
+    "text": "info@frescopa.コーヒー",
+    "href": "info@frescopa.coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#マシン",
+    "x": 323,
+    "y": 593,
+    "w": 206,
+    "h": 24,
+    "n": 109,
+    "level": 6,
+    "text": "マシン"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 323,
+    "y": 624,
+    "w": 206,
+    "h": 20,
+    "n": 111,
+    "text": "エスプレッソマシン"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 323,
+    "y": 654,
+    "w": 206,
+    "h": 20,
+    "n": 112,
+    "text": "フレスコパ・メジャー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 323,
+    "y": 684,
+    "w": 206,
+    "h": 20,
+    "n": 113,
+    "text": "フレスコパ・マイナー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 323,
+    "y": 714,
+    "w": 206,
+    "h": 20,
+    "n": 114,
+    "text": "オートドリップコーヒーメーカー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 323,
+    "y": 744,
+    "w": 206,
+    "h": 20,
+    "n": 115,
+    "text": "コーヒーグラインダー"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#コーヒー",
+    "x": 610,
+    "y": 593,
+    "w": 155,
+    "h": 24,
+    "n": 117,
+    "level": 6,
+    "text": "コーヒー"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 610,
+    "y": 626,
+    "w": 96,
+    "h": 15,
+    "n": 120,
+    "text": "袋入りコーヒー",
+    "href": "/jp/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 610,
+    "y": 656,
+    "w": 96,
+    "h": 15,
+    "n": 122,
+    "text": "コーヒーポッド",
+    "href": "/jp/coffee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 610,
+    "y": 684,
+    "w": 155,
+    "h": 20,
+    "n": 123,
+    "text": "販売店を探す"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 610,
+    "y": 714,
+    "w": 155,
+    "h": 20,
+    "n": 124,
+    "text": "Fréscopaアフィリエイト"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#茶",
+    "x": 845,
+    "y": 593,
+    "w": 83,
+    "h": 24,
+    "n": 126,
+    "level": 6,
+    "text": "茶"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 845,
+    "y": 624,
+    "w": 83,
+    "h": 20,
+    "n": 128,
+    "text": "ルーズリーフ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 845,
+    "y": 654,
+    "w": 83,
+    "h": 20,
+    "n": 129,
+    "text": "ポッド"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 845,
+    "y": 684,
+    "w": 83,
+    "h": 20,
+    "n": 130,
+    "text": "バンドル"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#小物",
+    "x": 1008,
+    "y": 593,
+    "w": 120,
+    "h": 24,
+    "n": 132,
+    "level": 6,
+    "text": "小物"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1008,
+    "y": 624,
+    "w": 120,
+    "h": 20,
+    "n": 134,
+    "text": "交換部品"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1008,
+    "y": 654,
+    "w": 120,
+    "h": 20,
+    "n": 135,
+    "text": "カップ&マグカップ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1008,
+    "y": 684,
+    "w": 120,
+    "h": 20,
+    "n": 136,
+    "text": "トラベルマグ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1008,
+    "y": 714,
+    "w": 120,
+    "h": 20,
+    "n": 137,
+    "text": "ケトル&カラフ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1008,
+    "y": 744,
+    "w": 120,
+    "h": 20,
+    "n": 138,
+    "text": "カラフ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#フレスコパについて",
+    "x": 1207,
+    "y": 593,
+    "w": 193,
+    "h": 24,
+    "n": 140,
+    "level": 6,
+    "text": "フレスコパについて"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1207,
+    "y": 624,
+    "w": 193,
+    "h": 20,
+    "n": 142,
+    "text": "我々について"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1207,
+    "y": 654,
+    "w": 193,
+    "h": 20,
+    "n": 143,
+    "text": "支える"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 686,
+    "w": 82,
+    "h": 15,
+    "n": 145,
+    "text": "販売店を探す",
+    "href": "/jp/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 716,
+    "w": 193,
+    "h": 15,
+    "n": 147,
+    "text": "フレスコパ・エンタープライズ",
+    "href": "/business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 746,
+    "w": 111,
+    "h": 15,
+    "n": 149,
+    "text": "サステナビリティ",
+    "href": "/jp/sustainability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 1207,
+    "y": 774,
+    "w": 193,
+    "h": 20,
+    "n": 150,
+    "text": "キャリア"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section > div.default-content-wrapper > p",
+    "x": 40,
+    "y": 856,
+    "w": 223,
+    "h": 24,
+    "n": 153,
+    "text": "© Fréscopa, Inc. (英語)全著作権所有。"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section > div.default-content-wrapper > p",
+    "x": 684,
+    "y": 856,
+    "w": 716,
+    "h": 24,
+    "n": 154,
+    "text": "利用規約 | プライバシーポリシー | Cookieに関する通知 |ダイバーシティ&インクルージョン | 社会的責任 | サイトマップ"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 44,
+    "controls": 18,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d83ff13f--aemcoder.aem.page/jp/placeholders",
+  "at": "2026-12-23T05:04:50.574Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 900,
+  "root": "main",
+  "items": [
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.announce > div.announce-inner > p",
+    "x": 40,
+    "y": 0,
+    "w": 391,
+    "h": 38,
+    "text": "$ 35から送料無料&コードFrescopaで無料のコーヒーサンプル。"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.announce > div.announce-inner > p",
+    "x": 1335,
+    "y": 0,
+    "w": 65,
+    "h": 38,
+    "text": "今すぐ購入"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a",
+    "x": 40,
+    "y": 54,
+    "w": 128,
+    "h": 38,
+    "text": "home - frescopa",
+    "href": "/jp/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 40,
+    "y": 54,
+    "w": 128,
+    "h": 35,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 204,
+    "y": 64,
+    "w": 63,
+    "h": 18,
+    "text": "コーヒー",
+    "href": "/jp/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 303,
+    "y": 64,
+    "w": 16,
+    "h": 18,
+    "text": "茶",
+    "href": "/jp/tea"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 355,
+    "y": 64,
+    "w": 48,
+    "h": 18,
+    "text": "マシン",
+    "href": "/jp/machines"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 439,
+    "y": 64,
+    "w": 95,
+    "h": 18,
+    "text": "アクセサリー",
+    "href": "/jp/accessories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 570,
+    "y": 64,
+    "w": 31,
+    "h": 18,
+    "text": "場所",
+    "href": "/jp/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 637,
+    "y": 64,
+    "w": 128,
+    "h": 18,
+    "text": "サステナビリティ",
+    "href": "/jp/sustainability"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-cart",
+    "x": 1177,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "text": "cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-search",
+    "x": 1233,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-search",
+    "x": 1233,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-account",
+    "x": 1289,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-account",
+    "x": 1289,
+    "y": 53,
+    "w": 40,
+    "h": 40,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav#nav > div.nav-tools > a.nav-signin",
+    "x": 1353,
+    "y": 63,
+    "w": 47,
+    "h": 20,
+    "text": "sign in",
+    "href": "/login"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 40,
+    "y": 581,
+    "w": 200,
+    "h": 62,
+    "text": "home - frescopa",
+    "href": "/jp/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 40,
+    "y": 581,
+    "w": 200,
+    "h": 54,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-brand > h6#フレスコパ-コーヒーティー",
+    "x": 40,
+    "y": 643,
+    "w": 264,
+    "h": 24,
+    "level": 6,
+    "text": "フレスコパ コーヒー&ティー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-brand > p > em",
+    "x": 40,
+    "y": 675,
+    "w": 171,
+    "h": 15,
+    "text": "一杯ずつ笑顔を浮かべます。"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-brand > p",
+    "x": 40,
+    "y": 705,
+    "w": 264,
+    "h": 72,
+    "text": "3900アドビウェイ、リーハイ、ユタ州84043 (385) 345-0000"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-brand > p > a",
+    "x": 40,
+    "y": 733,
+    "w": 150,
+    "h": 15,
+    "text": "info@frescopa.コーヒー",
+    "href": "info@frescopa.coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#マシン",
+    "x": 323,
+    "y": 593,
+    "w": 206,
+    "h": 24,
+    "level": 6,
+    "text": "マシン"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 323,
+    "y": 624,
+    "w": 206,
+    "h": 20,
+    "text": "エスプレッソマシン"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 323,
+    "y": 654,
+    "w": 206,
+    "h": 20,
+    "text": "フレスコパ・メジャー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 323,
+    "y": 684,
+    "w": 206,
+    "h": 20,
+    "text": "フレスコパ・マイナー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 323,
+    "y": 714,
+    "w": 206,
+    "h": 20,
+    "text": "オートドリップコーヒーメーカー"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 323,
+    "y": 744,
+    "w": 206,
+    "h": 20,
+    "text": "コーヒーグラインダー"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#コーヒー",
+    "x": 610,
+    "y": 593,
+    "w": 155,
+    "h": 24,
+    "level": 6,
+    "text": "コーヒー"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 610,
+    "y": 626,
+    "w": 96,
+    "h": 15,
+    "text": "袋入りコーヒー",
+    "href": "/jp/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 610,
+    "y": 656,
+    "w": 96,
+    "h": 15,
+    "text": "コーヒーポッド",
+    "href": "/jp/coffee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 610,
+    "y": 684,
+    "w": 155,
+    "h": 20,
+    "text": "販売店を探す"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 610,
+    "y": 714,
+    "w": 155,
+    "h": 20,
+    "text": "Fréscopaアフィリエイト"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#茶",
+    "x": 845,
+    "y": 593,
+    "w": 83,
+    "h": 24,
+    "level": 6,
+    "text": "茶"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 845,
+    "y": 624,
+    "w": 83,
+    "h": 20,
+    "text": "ルーズリーフ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 845,
+    "y": 654,
+    "w": 83,
+    "h": 20,
+    "text": "ポッド"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 845,
+    "y": 684,
+    "w": 83,
+    "h": 20,
+    "text": "バンドル"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#小物",
+    "x": 1008,
+    "y": 593,
+    "w": 120,
+    "h": 24,
+    "level": 6,
+    "text": "小物"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1008,
+    "y": 624,
+    "w": 120,
+    "h": 20,
+    "text": "交換部品"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1008,
+    "y": 654,
+    "w": 120,
+    "h": 20,
+    "text": "カップ&マグカップ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1008,
+    "y": 684,
+    "w": 120,
+    "h": 20,
+    "text": "トラベルマグ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1008,
+    "y": 714,
+    "w": 120,
+    "h": 20,
+    "text": "ケトル&カラフ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1008,
+    "y": 744,
+    "w": 120,
+    "h": 20,
+    "text": "カラフ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#フレスコパについて",
+    "x": 1207,
+    "y": 593,
+    "w": 193,
+    "h": 24,
+    "level": 6,
+    "text": "フレスコパについて"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1207,
+    "y": 624,
+    "w": 193,
+    "h": 20,
+    "text": "我々について"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1207,
+    "y": 654,
+    "w": 193,
+    "h": 20,
+    "text": "支える"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 686,
+    "w": 82,
+    "h": 15,
+    "text": "販売店を探す",
+    "href": "/jp/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 716,
+    "w": 193,
+    "h": 15,
+    "text": "フレスコパ・エンタープライズ",
+    "href": "/business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1207,
+    "y": 746,
+    "w": 111,
+    "h": 15,
+    "text": "サステナビリティ",
+    "href": "/jp/sustainability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 1207,
+    "y": 774,
+    "w": 193,
+    "h": 20,
+    "text": "キャリア"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-bottom > div.site-footer-bottom-row > p",
+    "x": 40,
+    "y": 856,
+    "w": 223,
+    "h": 24,
+    "text": "© Fréscopa, Inc. (英語)全著作権所有。"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-bottom > div.site-footer-bottom-row > p",
+    "x": 684,
+    "y": 856,
+    "w": 716,
+    "h": 24,
+    "text": "利用規約 | プライバシーポリシー | Cookieに関する通知 |ダイバーシティ&インクルージョン | 社会的責任 | サイトマップ"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 44,
+    "controls": 18,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": 12,
+    "w": 391,
+    "h": 14
+   },
+   {
+    "x": 1335,
+    "y": 12,
+    "w": 65,
+    "h": 14
+   },
+   {
+    "x": 204,
+    "y": 64,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 303,
+    "y": 64,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 355,
+    "y": 64,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 439,
+    "y": 64,
+    "w": 95,
+    "h": 18
+   },
+   {
+    "x": 570,
+    "y": 64,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 637,
+    "y": 64,
+    "w": 128,
+    "h": 18
+   },
+   {
+    "x": 1353,
+    "y": 65,
+    "w": 47,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 646,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 675,
+    "w": 171,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 709,
+    "w": 264,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 733,
+    "w": 150,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 757,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 596,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 323,
+    "y": 626,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 656,
+    "w": 138,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 686,
+    "w": 138,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 716,
+    "w": 206,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 746,
+    "w": 138,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 596,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 610,
+    "y": 626,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 656,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 686,
+    "w": 82,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 716,
+    "w": 155,
+    "h": 15
+   },
+   {
+    "x": 845,
+    "y": 596,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 845,
+    "y": 626,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 845,
+    "y": 656,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 845,
+    "y": 686,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 596,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 626,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 656,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 686,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 716,
+    "w": 92,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 746,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 596,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 1207,
+    "y": 626,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 656,
+    "w": 41,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 686,
+    "w": 82,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 716,
+    "w": 193,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 746,
+    "w": 111,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 776,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 860,
+    "w": 223,
+    "h": 15
+   },
+   {
+    "x": 684,
+    "y": 860,
+    "w": 716,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 40,
+    "y": 12,
+    "w": 391,
+    "h": 14
+   },
+   {
+    "x": 1335,
+    "y": 12,
+    "w": 65,
+    "h": 14
+   },
+   {
+    "x": 204,
+    "y": 64,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 303,
+    "y": 64,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 355,
+    "y": 64,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 439,
+    "y": 64,
+    "w": 95,
+    "h": 18
+   },
+   {
+    "x": 570,
+    "y": 64,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 637,
+    "y": 64,
+    "w": 128,
+    "h": 18
+   },
+   {
+    "x": 1353,
+    "y": 65,
+    "w": 47,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 646,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 675,
+    "w": 171,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 709,
+    "w": 264,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 733,
+    "w": 150,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 757,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 596,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 323,
+    "y": 626,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 656,
+    "w": 138,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 686,
+    "w": 138,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 716,
+    "w": 206,
+    "h": 15
+   },
+   {
+    "x": 323,
+    "y": 746,
+    "w": 138,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 596,
+    "w": 63,
+    "h": 18
+   },
+   {
+    "x": 610,
+    "y": 626,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 656,
+    "w": 96,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 686,
+    "w": 82,
+    "h": 15
+   },
+   {
+    "x": 610,
+    "y": 716,
+    "w": 155,
+    "h": 15
+   },
+   {
+    "x": 845,
+    "y": 596,
+    "w": 16,
+    "h": 18
+   },
+   {
+    "x": 845,
+    "y": 626,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 845,
+    "y": 656,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 845,
+    "y": 686,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 596,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1008,
+    "y": 626,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 656,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 686,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 716,
+    "w": 92,
+    "h": 15
+   },
+   {
+    "x": 1008,
+    "y": 746,
+    "w": 42,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 596,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 1207,
+    "y": 626,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 656,
+    "w": 41,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 686,
+    "w": 82,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 716,
+    "w": 193,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 746,
+    "w": 111,
+    "h": 15
+   },
+   {
+    "x": 1207,
+    "y": 776,
+    "w": 55,
+    "h": 15
+   },
+   {
+    "x": 40,
+    "y": 860,
+    "w": 223,
+    "h": 15
+   },
+   {
+    "x": 684,
+    "y": 860,
+    "w": 716,
+    "h": 15
+   }
+  ]
+ }
+}

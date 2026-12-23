@@ -1,0 +1,23 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-aa7debd",
+  "title": "product-list-page-custom",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    },
+    {
+      "name": "items",
+      "type": "text"
+    }
+  ]
+}

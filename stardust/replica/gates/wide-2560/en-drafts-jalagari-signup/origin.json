@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/en/drafts/jalagari/signup",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/en-drafts-jalagari-signup",
+    "capturedAt": "2026-12-23T05:41:58.899Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/en-drafts-jalagari-signup/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:42:22.434Z"
+}

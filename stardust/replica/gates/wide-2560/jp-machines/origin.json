@@ -1,0 +1,23 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/jp/machines",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/jp-machines",
+    "capturedAt": "2026-12-23T06:16:19.168Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/jp-machines/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-condensed-fallback",
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal",
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T06:16:46.778Z"
+}

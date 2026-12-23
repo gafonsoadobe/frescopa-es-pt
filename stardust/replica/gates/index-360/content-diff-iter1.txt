@@ -1,0 +1,58 @@
+
+Content diff @ 360px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-22T23:40:34.146Z) — no live navigation
+root "main"
+  source: 35 text nodes — 12 headings, 2 eyebrows, 8 CTAs, 13 body; 19 img
+  build: 35 text nodes — 12 headings, 2 eyebrows, 8 CTAs, 13 body; 19 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 10
+  attributes (placeholder/aria-label/title): source 22 / build 20; icons: source 1 / build 1
+root "header"
+  source: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  build: 10 text nodes — 0 headings, 1 eyebrows, 7 CTAs, 2 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 3
+  attributes (placeholder/aria-label/title): source 16 / build 5; icons: source 5 / build 2
+root "footer"
+  source: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  build: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 15 / build 15
+  attributes (placeholder/aria-label/title): source 9 / build 1; icons: source 0 / build 0
+
+Findings: 37 (8 structural 🔴)
+Tiers: looks-same 🔴 8 · nothing-lost 🟡 2 · accepted 🟢 0 (owner 0, auto 0) · advisory 27
+  🔴 ROLE SWAP [header]: "Sign in" is a body in the source but a cta in build — Same text rendered under a different role (e.g. label vs body) — check the component field mapping.
+  🔴 MISSING CTA [header]: source cta "My Account" → /customer/account has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [header]: source cta "Sign in" → /login?redirect=%2F has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING PLACEHOLDER [header]: source <input> placeholder="Search" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING PLACEHOLDER [header]: source <input> placeholder="Email" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING PLACEHOLDER [header]: source <input> placeholder="Password" has no build <input> with that placeholder. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "password" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🔴 MISSING ICON [header]: source inline svg 0 0 24 24 / 1 shape(s) (0×0) at "click to show password" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING TITLE [main]: source <a> title="Take our Coffee Quiz" has no build <a> with that title (build <a> titles: "Open this area in Google Maps (opens a n", "Report errors in the road map or imagery"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Learn More" has no build <a> with that title (build <a> titles: "Open this area in Google Maps (opens a n", "Report errors in the road map or imagery"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [main]: source <a> title="Subscribe" has no build <a> with that title (build <a> titles: "Open this area in Google Maps (opens a n", "Report errors in the road map or imagery"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [main]: build <input> aria-label="Post Code" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING BODY [header]: source body "Email *"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [header]: source body "Password *"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [header]: source body "Forgot password?"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [header]: source body "Sign in"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [header]: source body "Logout"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EDITABLE COUNT [header]: build has 3 outermost editable element(s) vs 4 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 MISSING TITLE [header]: source <a> title="Coffee" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Tea" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Machines" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Accessories" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Locations" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <a> title="Sustainability" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [header]: source <input> aria-label="Password" has no build <input> with that aria-label. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING ARIA-LABEL [header]: source <button> aria-label="Click to show password" has no build <button> with that aria-label (build <button> aria-labels: "Open navigation", "Cart"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [header]: source <button> title="Click to show password" has no build <button> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING ICON [header]: source inline svg 0 0 24 24 / 3 shape(s) (0×0) at "password *" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING TITLE [footer]: source <a> title="info@frescopa.coffee" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Bagged Coffee" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Coffee Pods" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="About Us" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Find a Retailer" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Fréscopa Enterprise" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Sustainability" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Blog" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

@@ -1,0 +1,11 @@
+/* dm-scene7-template — values from the gated coffee prototype (.promo) and the source
+   dm-scene7-template.css. */
+.dm-scene7-template {
+  display: block;
+}
+
+.dm-scene7-template img {
+  display: block;
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "jp-subscription",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-c8d3756"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "3a0120de34bf",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section (archetype /subscription encoder): a metadata-only section would deliver as an empty section with the shell margin"
+    },
+    {
+      "kind": "media-rehost",
+      "reason": "source pictures (frescopa.coffee media bus) and image-link cells (delivery-tier Dynamic Media URLs) rehosted to DA media/subscription/* and authored as <img> (DA media protocol)"
+    }
+  ],
+  "metadata": {
+    "title": "予約",
+    "description": "あなたの好みに基づいていくつかの質問に答え、あなたのフレーバープロファイルを特定するだけです。そうすることで、コーヒーの旅に出る際に何をおすすめすべきかを知ることができます。",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "予約",
+    "description": "あなたの好みに基づいていくつかの質問に答え、あなたのフレーバープロファイルを特定するだけです。そうすることで、コーヒーの旅に出る際に何をおすすめすべきかを知ることができます。",
+    "url": "https://frescopa.coffee/jp/subscription"
+  },
+  "migratedAt": "2026-12-23T03:30:05Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "13fa22674905",
+  "sourceProposedSha": "9cad11e07b6d",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim structural clone of capture via archetype /subscription encoder; content-diff capture vs render main root 0 drops (only teaser eyebrow ROLE SWAP classifier note: source div.eyebrow authored as eyebrow cell); chrome findings foundation-owned (stardust/.work/rollout/cluster-program/cdiff-jp-subscription.txt)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /jp/subscription)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "role-classification",
+      "source": "teaser eyebrow row: bare text cell \"MyBarista Subscription\" (content-diff classifies it body)",
+      "target": "teaser-eyebrow wrapper, same text, uppercase via CSS as on the source teaser",
+      "reason": "classifier role swap only: text, position and rendering identical (the archetype prototype slots the same row as the eyebrow); nothing lost"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2Fsubscription",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/subscription/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "jp/subscription/_meta.json",
+  "driverVersion": "1"
+}

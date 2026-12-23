@@ -1,0 +1,81 @@
+{
+  "slug": "jp-quiz",
+  "type": "quiz",
+  "renderBranch": "A'",
+  "template": "quiz",
+  "modules": [
+    "candidate-d501d3e"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "e9293c767794",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "コーヒークイズ",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "コーヒークイズ",
+    "url": "https://frescopa.coffee/jp/quiz"
+  },
+  "migratedAt": "2026-12-23T02:31:02Z",
+  "designSha": "eb727c395615",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "485963191064",
+  "sourceProposedSha": "6751370fd159",
+  "fidelityTier": "sibling",
+  "archetypeSource": "quiz",
+  "archetypeSha": "bc756baf664d",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff.mjs https://frescopa.coffee/jp/quiz vs migrated render (main): Findings none, 0 red / 0 nothing-lost (stardust/.work/replica/bg/quiz-cd-jp.log); deployed .plain.html 200, 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2Fquiz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/quiz/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "jp/quiz/_meta.json",
+  "driverVersion": "1"
+}

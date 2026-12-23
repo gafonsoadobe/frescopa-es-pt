@@ -1,0 +1,3558 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-23T01:55:53.427Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://frescopa.coffee/",
+   "https://frescopa.coffee/en/coffee",
+   "https://frescopa.coffee/en/machines",
+   "https://frescopa.coffee/en/products",
+   "https://frescopa.coffee/en/subscription",
+   "https://frescopa.coffee/en/locations",
+   "https://frescopa.coffee/en/locations/locationslist",
+   "https://frescopa.coffee/en/drafts/jalagari/signup",
+   "https://frescopa.coffee/fr/footer",
+   "https://frescopa.coffee/fr/quiz",
+   "https://frescopa.coffee/fr/sustainability",
+   "https://frescopa.coffee/about-us"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/": {
+   "url": "https://frescopa.coffee/",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Frescopa - Coffee, Tea & Accessories",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 1,
+   "media": [],
+   "iframes": [
+    {
+     "src": null,
+     "title": null,
+     "w": 880,
+     "h": 320
+    }
+   ],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2F",
+    "http://g.co/dev/maps-no-account"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1274,
+   "domAddedAfterLoad": 174,
+   "hosts": {
+    "frescopa.coffee": 128,
+    "www.aemshop.net": 2,
+    "publish-p149891-e1546481.adobeaemcloud.com": 1,
+    "maps.googleapis.com": 24,
+    "maps.gstatic.com": 3,
+    "fonts.googleapis.com": 2,
+    "fonts.gstatic.com": 1,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "publish-p149891-e1546481.adobeaemcloud.com",
+    "maps.googleapis.com",
+    "maps.gstatic.com",
+    "fonts.googleapis.com",
+    "fonts.gstatic.com",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/plugins/experimentation/src/index.js",
+    "https://frescopa.coffee/plugins/experimentation/src/ued.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/teaser/teaser.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/blocks/offer/offer.js",
+    "https://frescopa.coffee/scripts/endpointconfig.js",
+    "https://frescopa.coffee/blocks/store-locator/store-locator.js",
+    "https://frescopa.coffee/blocks/cards/cards.js",
+    "https://frescopa.coffee/blocks/reward/reward.js",
+    "https://frescopa.coffee/blocks/header/header.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql",
+    "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/",
+    "GET maps.googleapis.com/maps/api/mapsjs/gen_204",
+    "POST maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo"
+   ],
+   "postBodies": [
+    {
+     "url": "https://maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo",
+     "body": "[[[36.1165923680004,-115.18422744468046],[36.12518950972094,-115.15566274799608]],17,null,\"en-US\",0,\"m@807000000\",0,0,null,null,null,1,\"https://frescopa.coffee/\",1,null,null,\"F6827BB9-B96A-49FE-B4EB-645937E1E4ED\"]"
+    }
+   ],
+   "textAtLoad": 1046,
+   "mainEmptyAtLoad": false
+  },
+  "/en/coffee": {
+   "url": "https://frescopa.coffee/en/coffee",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Frescopa Coffee",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fcoffee"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 7
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "17",
+     "18",
+     "19",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "ul",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "ol",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    },
+    {
+     "cls": "ul",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "ol",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1057,
+   "domAddedAfterLoad": 43,
+   "hosts": {
+    "frescopa.coffee": 118,
+    "www.aemshop.net": 2,
+    "catalog-service-sandbox.adobe.io": 3,
+    "delivery-p149891-e1546482.adobeaemcloud.com": 1,
+    "delivery-p149891-e1546481.adobeaemcloud.com": 3,
+    "publish-p149891-e1546481.adobeaemcloud.com": 1,
+    "commerce.adobedc.net": 9
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "catalog-service-sandbox.adobe.io",
+    "delivery-p149891-e1546482.adobeaemcloud.com",
+    "delivery-p149891-e1546481.adobeaemcloud.com",
+    "publish-p149891-e1546481.adobeaemcloud.com",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/product-list-page-custom.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/htm.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/FacetList.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/ProductList.js",
+    "https://frescopa.coffee/blocks/teaser/teaser.js",
+    "https://frescopa.coffee/blocks/article/article.js",
+    "https://frescopa.coffee/scripts/endpointconfig.js",
+    "https://frescopa.coffee/blocks/store-locator/store-locator.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql",
+    "GET catalog-service-sandbox.adobe.io/graphql",
+    "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/artic"
+   ],
+   "postBodies": [],
+   "textAtLoad": 190,
+   "mainEmptyAtLoad": true
+  },
+  "/en/machines": {
+   "url": "https://frescopa.coffee/en/machines",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Machines",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 11,
+     "signature": [
+      "text:firstName",
+      "text:middleName",
+      "text:lastName",
+      "email:emailAddress",
+      "text:phoneNumber",
+      "select:preferredCoffeeMachine",
+      "select:preferredPaymentMethod",
+      "number:quantityRequired",
+      "number:budgetRange",
+      "textarea:purpose",
+      "checkbox:termsAndConditions"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fmachines"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 4
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [
+    {
+     "cls": "ul",
+     "cards": 4,
+     "sameSite": 4,
+     "hasDate": false
+    },
+    {
+     "cls": "ol",
+     "cards": 3,
+     "sameSite": 3,
+     "hasDate": false
+    }
+   ],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1371,
+   "domAddedAfterLoad": 31,
+   "hosts": {
+    "frescopa.coffee": 138,
+    "catalog-service-sandbox.adobe.io": 2,
+    "www.aemshop.net": 2,
+    "delivery-p154720-e1630809.adobeaemcloud.com": 1,
+    "delivery-p149891-e1546481.adobeaemcloud.com": 2,
+    "forms.adobe.com": 1,
+    "commerce.adobedc.net": 6
+   },
+   "thirdPartyHosts": [
+    "catalog-service-sandbox.adobe.io",
+    "www.aemshop.net",
+    "delivery-p154720-e1630809.adobeaemcloud.com",
+    "delivery-p149891-e1546481.adobeaemcloud.com",
+    "forms.adobe.com",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/product-list-page-custom.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/ProductList.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/htm.js",
+    "https://frescopa.coffee/blocks/product-list-page-custom/FacetList.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/blocks/teaser/teaser.js",
+    "https://frescopa.coffee/blocks/form/form.js",
+    "https://frescopa.coffee/blocks/form/integrations/recaptcha.js",
+    "https://frescopa.coffee/blocks/form/constant.js",
+    "https://frescopa.coffee/blocks/form/util.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET catalog-service-sandbox.adobe.io/graphql",
+    "GET www.aemshop.net/graphql",
+    "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vbWFjaGluZXMvamNyOmNvbnRlbnQvcm9"
+   ],
+   "postBodies": [],
+   "textAtLoad": 10061,
+   "mainEmptyAtLoad": false
+  },
+  "/en/products": {
+   "url": "https://frescopa.coffee/en/products",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Products",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fproducts"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 41,
+   "domAddedAfterLoad": 20,
+   "hosts": {
+    "frescopa.coffee": 106,
+    "www.aemshop.net": 2,
+    "catalog-service-sandbox.adobe.io": 2,
+    "commerce.adobedc.net": 5
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "catalog-service-sandbox.adobe.io",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/blocks/product-list-page/product-list-page.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/scripts/widgets/search.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql",
+    "POST catalog-service-sandbox.adobe.io/graphql"
+   ],
+   "postBodies": [
+    {
+     "url": "https://catalog-service-sandbox.adobe.io/graphql",
+     "body": "{\"query\":\"\\n    query attributeMetadata {\\n        attributeMetadata {\\n        sortable {\\n            label\\n            attribute\\n            numeric\\n        }\\n        filterableInSearch {\\n            label\\n            attribute\\n            numeric\\n        }\\n        }\\n    }\\n\"}"
+    },
+    {
+     "url": "https://catalog-service-sandbox.adobe.io/graphql",
+     "body": "{\"query\":\" query categoryQuery( $categoryId: String! $phrase: String! $pageSize: Int $currentPage: Int = 1 $filter: [SearchClauseInput!] $sort: [ProductSearchSortInput!] $context: QueryContextInput ) { categories(ids: [$categoryId]) { name urlKey urlPath } ...PRODUCT_SEARCH } fragment Product on ProductSearchItem { product { __typename sku description { html } short_description{ html } name canoni"
+    }
+   ],
+   "textAtLoad": 37,
+   "mainEmptyAtLoad": false
+  },
+  "/en/subscription": {
+   "url": "https://frescopa.coffee/en/subscription",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Subscription",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fsubscription"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1054,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "frescopa.coffee": 112,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/blocks/teaser/teaser.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/blocks/cards/cards.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 1084,
+   "mainEmptyAtLoad": false
+  },
+  "/en/locations": {
+   "url": "https://frescopa.coffee/en/locations",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Locations",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Flocations"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 13,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "frescopa.coffee": 105,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/store-locator/store-locator.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js",
+    "https://frescopa.coffee/scripts/constants.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 13,
+   "mainEmptyAtLoad": false
+  },
+  "/en/locations/locationslist": {
+   "url": "https://frescopa.coffee/en/locations/locationslist",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Flocations%2Flocationslist"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 761,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "frescopa.coffee": 103,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/containers/SignIn.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/render.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 0,
+   "mainEmptyAtLoad": true
+  },
+  "/en/drafts/jalagari/signup": {
+   "url": "https://frescopa.coffee/en/drafts/jalagari/signup",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "signup",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    },
+    {
+     "name": "",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 5,
+     "signature": [
+      "text:firstName",
+      "text:lastName",
+      "email:login",
+      "text:password",
+      "checkbox:terms_conditions"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fdrafts%2Fjalagari%2Fsignup"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 181,
+   "domAddedAfterLoad": 12,
+   "hosts": {
+    "frescopa.coffee": 130,
+    "forms.adobe.com": 1,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "forms.adobe.com",
+    "www.aemshop.net",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/blocks/form/form.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/form/transform.js",
+    "https://frescopa.coffee/blocks/form/components/repeat/repeat.js",
+    "https://frescopa.coffee/blocks/form/constant.js",
+    "https://frescopa.coffee/blocks/form/submit.js",
+    "https://frescopa.coffee/blocks/form/integrations/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/blocks/form/mappings.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/blocks/form/util.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/blocks/form/rules/index.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/en/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/en/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cC9",
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 5676,
+   "mainEmptyAtLoad": false
+  },
+  "/fr/footer": {
+   "url": "https://frescopa.coffee/fr/footer",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Pied de page",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories.html",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Ffr%2Ffooter"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 714,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "frescopa.coffee": 104,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/blocks/columns/columns.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/containers/AuthCombine.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/fr/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/fr/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/fr/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/fr/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 712,
+   "mainEmptyAtLoad": false
+  },
+  "/fr/quiz": {
+   "url": "https://frescopa.coffee/fr/quiz",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Quiz sur le café",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories.html",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Ffr%2Fquiz"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 247,
+   "domAddedAfterLoad": 24,
+   "hosts": {
+    "frescopa.coffee": 112,
+    "publish-p149891-e1546481.adobeaemcloud.com": 1,
+    "www.aemshop.net": 2,
+    "s7d1.scene7.com": 4,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "publish-p149891-e1546481.adobeaemcloud.com",
+    "www.aemshop.net",
+    "s7d1.scene7.com",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/teaser/teaser.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/blocks/quiz/quiz.js",
+    "https://frescopa.coffee/blocks/quiz/quiz-module.js",
+    "https://frescopa.coffee/scripts/htm.js",
+    "https://frescopa.coffee/scripts/endpointconfig.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/fr/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/fr/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/fr/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/fr/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/cof",
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 118,
+   "mainEmptyAtLoad": false
+  },
+  "/fr/sustainability": {
+   "url": "https://frescopa.coffee/fr/sustainability",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "Durabilité",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 137,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "p",
+     "heading": "",
+     "textLen": 23,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "document",
+     "heading": "",
+     "textLen": 114,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "dialog",
+     "heading": "",
+     "textLen": 603,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "p",
+     "heading": "",
+     "textLen": 68,
+     "hasForm": false,
+     "hasIframe": false,
+     "hasVideo": false
+    },
+    {
+     "role": "document",
+     "heading": "",
+     "textLen": 496,
+     "hasForm": true,
+     "hasIframe": false,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 6,
+   "media": [
+    {
+     "tag": "video",
+     "src": "blob:https://frescopa.coffee/bf41e7a2-d50d-4652-bedd-9caf476d35ec",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories.html",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Ffr%2Fsustainability"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "videojs"
+   ],
+   "clientRendered": [
+    {
+     "cls": "video-js vjs-paused vjs-fill",
+     "attrs": [],
+     "text": "Video Player is loading.Play VideoPlaySkip BackwardSkip Forw"
+    },
+    {
+     "cls": "vjs-loading-spinner",
+     "attrs": [],
+     "text": "Video Player is loading."
+    },
+    {
+     "cls": "vjs-control-bar",
+     "attrs": [],
+     "text": "PlaySkip BackwardSkip ForwardMuteCurrent Time 0:00/Duration "
+    },
+    {
+     "cls": "vjs-seek-to-live-control vjs-control",
+     "attrs": [],
+     "text": "Seek to live, currently behind liveLIVE"
+    },
+    {
+     "cls": "vjs-descriptions-button vjs-menu-button vjs-menu-button-popup",
+     "attrs": [],
+     "text": "Descriptionsdescriptions off, selected"
+    },
+    {
+     "cls": "vjs-menu",
+     "attrs": [],
+     "text": "descriptions off, selected"
+    },
+    {
+     "cls": "vjs-menu-content",
+     "attrs": [],
+     "text": "descriptions off, selected"
+    },
+    {
+     "cls": "vjs-menu-item vjs-selected",
+     "attrs": [],
+     "text": "descriptions off, selected"
+    },
+    {
+     "cls": "vjs-subs-caps-button vjs-menu-button vjs-menu-button-popup",
+     "attrs": [],
+     "text": "Captionscaptions settings, opens captions settings dialogcap"
+    },
+    {
+     "cls": "vjs-menu",
+     "attrs": [],
+     "text": "captions settings, opens captions settings dialogcaptions of"
+    },
+    {
+     "cls": "vjs-menu-content",
+     "attrs": [],
+     "text": "captions settings, opens captions settings dialogcaptions of"
+    },
+    {
+     "cls": "vjs-menu-item vjs-texttrack-settings",
+     "attrs": [],
+     "text": "captions settings, opens captions settings dialog"
+    }
+   ],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 164,
+   "domAddedAfterLoad": 32,
+   "hosts": {
+    "frescopa.coffee": 111,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2,
+    "delivery-p149891-e1546481.adobeaemcloud.com": 1
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "commerce.adobedc.net",
+    "delivery-p149891-e1546481.adobeaemcloud.com"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/blocks/teaser/teaser.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/blocks/video/video.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/fr/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/fr/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/fr/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/fr/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql",
+    "GET delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:b373646a-af94-445a-91f5-154f53d90b0b/manifest.mpd"
+   ],
+   "postBodies": [],
+   "textAtLoad": 145,
+   "mainEmptyAtLoad": false
+  },
+  "/about-us": {
+   "url": "https://frescopa.coffee/about-us",
+   "status": 200,
+   "host": "frescopa.coffee",
+   "title": "About Us",
+   "forms": [
+    {
+     "name": "",
+     "action": "https://frescopa.coffee/search",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "search:q"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "signIn_form",
+     "action": null,
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "text:email",
+      "password:password"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": null
+    }
+   ],
+   "dialogs": [],
+   "dialogCount": 0,
+   "media": [],
+   "iframes": [],
+   "mounts": [],
+   "auth": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fabout-us"
+   ],
+   "commerce": {
+    "cart": true,
+    "prices": 1
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "adobeDataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "version",
+     "push",
+     "getState",
+     "addEventListener",
+     "removeEventListener"
+    ]
+   },
+   "framework": null,
+   "globals": [],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 2,
+   "inlineFetch": false,
+   "mainText": 1239,
+   "domAddedAfterLoad": 0,
+   "hosts": {
+    "frescopa.coffee": 104,
+    "www.aemshop.net": 2,
+    "commerce.adobedc.net": 2
+   },
+   "thirdPartyHosts": [
+    "www.aemshop.net",
+    "commerce.adobedc.net"
+   ],
+   "scripts": [
+    "https://frescopa.coffee/scripts/configs.js",
+    "https://frescopa.coffee/scripts/experiment-loader.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/api.js",
+    "https://frescopa.coffee/scripts/initializers/cart.js",
+    "https://frescopa.coffee/scripts/initializers/auth.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/event-bus.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-hooks.js",
+    "https://frescopa.coffee/scripts/initializers/index.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-compat.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/fetch-graphql.js",
+    "https://frescopa.coffee/scripts/scripts.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/components.js",
+    "https://frescopa.coffee/scripts/commerce.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact.js",
+    "https://frescopa.coffee/scripts/aem.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/lib.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/requestPasswordResetEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getStoreConfig.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resetPassword.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/getCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/revokeCustomerToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/signals.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/confirmEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/createCustomerAddress.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/preact-jsx-runtime.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/image-params-keymap.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/i18n.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/setReCaptchaToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/recaptcha.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/fragments.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/network-error.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/resendConfirmationEmail.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/transform-attributes-form.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/initializer.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/chunks/verifyToken.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/deviceUtils.js",
+    "https://frescopa.coffee/scripts/__dropins__/tools/chunks/icons/Add.js",
+    "https://frescopa.coffee/blocks/footer/footer.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/api.js",
+    "https://frescopa.coffee/scripts/acdl/adobe-client-data-layer.min.js",
+    "https://frescopa.coffee/blocks/header/header.js",
+    "https://frescopa.coffee/blocks/fragment/fragment.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/acdl.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/updateProductsFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/persisted-data.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimateShipping.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/resetCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/refreshCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/setGiftOptionsOnCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/removeGiftCardFromCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/applyCouponsToCart.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/fragments.js",
+    "https://frescopa.coffee/blocks/header/renderAuthDropdown.js",
+    "https://frescopa.coffee/blocks/header/renderCugUser.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-cart/chunks/getEstimatedTotals.js",
+    "https://frescopa.coffee/blocks/header/renderAuthCombine.js",
+    "https://frescopa.coffee/scripts/__dropins__/storefront-auth/render.js",
+    "https://frescopa.coffee/scripts/constants.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/config.json",
+     "query": [],
+     "status": 200,
+     "contentType": "application/json",
+     "example": "https://frescopa.coffee/config.json"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/footer.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/footer.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/nav.plain.html",
+     "query": [],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/nav.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/mini-cart.plain.html",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/mini-cart.plain.html"
+    },
+    {
+     "method": "GET",
+     "host": "frescopa.coffee",
+     "path": "/auth/me",
+     "query": [],
+     "status": 404,
+     "contentType": "text/html",
+     "example": "https://frescopa.coffee/auth/me"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET www.aemshop.net/graphql"
+   ],
+   "postBodies": [],
+   "textAtLoad": 1239,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-www-aemshop-net",
+   "class": "A",
+   "feature": "unknown third-party host www.aemshop.net",
+   "hint": "inspect",
+   "evidence": [
+    "www.aemshop.net"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-adobedatalayer",
+   "class": "A",
+   "feature": "CMS / app settings object adobeDataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-publish-p149891-e1546481-adobeaem",
+   "class": "A",
+   "feature": "unknown third-party host publish-p149891-e1546481.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "publish-p149891-e1546481.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/fr/quiz"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-catalog-service-sandbox-adobe-io",
+   "class": "A",
+   "feature": "unknown third-party host catalog-service-sandbox.adobe.io",
+   "hint": "inspect",
+   "evidence": [
+    "catalog-service-sandbox.adobe.io"
+   ],
+   "pages": [
+    "/en/coffee",
+    "/en/machines",
+    "/en/products"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-forms-adobe-com",
+   "class": "A",
+   "feature": "unknown third-party host forms.adobe.com",
+   "hint": "inspect",
+   "evidence": [
+    "forms.adobe.com"
+   ],
+   "pages": [
+    "/en/machines",
+    "/en/drafts/jalagari/signup"
+   ]
+  },
+  {
+   "id": "a-unknown-third-party-host-delivery-p149891-e1546481-adobeae",
+   "class": "A",
+   "feature": "unknown third-party host delivery-p149891-e1546481.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "delivery-p149891-e1546481.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-main-empty-at-load-filled-after-client-rendered-page",
+   "class": "CR",
+   "feature": "main empty at load, filled after (client-rendered page)",
+   "hint": "client-rendered-page",
+   "evidence": [
+    "text at load 190 → settled 1057",
+    "text at load 0 → settled 761"
+   ],
+   "pages": [
+    "/en/coffee",
+    "/en/locations/locationslist"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-video-js-vjs-paused-vjs-fill",
+   "class": "CR",
+   "feature": "client-rendered slot video-js vjs-paused vjs-fill",
+   "hint": "client-rendered",
+   "evidence": [
+    "Video Player is loading.Play VideoPlaySkip BackwardSkip Forw"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-loading-spinner",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-loading-spinner",
+   "hint": "client-rendered",
+   "evidence": [
+    "Video Player is loading."
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-control-bar",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-control-bar",
+   "hint": "client-rendered",
+   "evidence": [
+    "PlaySkip BackwardSkip ForwardMuteCurrent Time 0:00/Duration "
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-seek-to-live-control-vjs-control",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-seek-to-live-control vjs-control",
+   "hint": "client-rendered",
+   "evidence": [
+    "Seek to live, currently behind liveLIVE"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-descriptions-button-vjs-menu-but",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-descriptions-button vjs-menu-button vjs-menu-button-popup",
+   "hint": "client-rendered",
+   "evidence": [
+    "Descriptionsdescriptions off, selected"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-menu",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-menu",
+   "hint": "client-rendered",
+   "evidence": [
+    "descriptions off, selected",
+    "captions settings, opens captions settings dialogcaptions of"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-menu-content",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-menu-content",
+   "hint": "client-rendered",
+   "evidence": [
+    "descriptions off, selected",
+    "captions settings, opens captions settings dialogcaptions of"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-menu-item-vjs-selected",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-menu-item vjs-selected",
+   "hint": "client-rendered",
+   "evidence": [
+    "descriptions off, selected"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-subs-caps-button-vjs-menu-button",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-subs-caps-button vjs-menu-button vjs-menu-button-popup",
+   "hint": "client-rendered",
+   "evidence": [
+    "Captionscaptions settings, opens captions settings dialogcap"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "cr-client-rendered-slot-vjs-menu-item-vjs-texttrack-settings",
+   "class": "CR",
+   "feature": "client-rendered slot vjs-menu-item vjs-texttrack-settings",
+   "hint": "client-rendered",
+   "evidence": [
+    "captions settings, opens captions settings dialog"
+   ],
+   "pages": [
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "d-first-party-data-file-get-config-json",
+   "class": "D",
+   "feature": "first-party data file GET /config.json",
+   "api": {
+    "method": "GET",
+    "path": "/config.json"
+   },
+   "hint": "data",
+   "evidence": [
+    "GET /config.json → 200"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ],
+   "reach": {
+    "pages": 98,
+    "of": 98
+   }
+  },
+  {
+   "id": "f-form-signin-form-no-action-js-wired-2-fields",
+   "class": "F",
+   "feature": "form \"signIn_form\" → no action (JS-wired) (2 fields)",
+   "signature": [
+    "text:email",
+    "password:password"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:email,password:password"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ]
+  },
+  {
+   "id": "f-form-text-firstname-text-middlename-no-action-js-wired-11-",
+   "class": "F",
+   "feature": "form \"text:firstName+text:middleName\" → no action (JS-wired) (11 fields)",
+   "signature": [
+    "text:firstName",
+    "text:middleName",
+    "text:lastName",
+    "email:emailAddress",
+    "text:phoneNumber",
+    "select:preferredCoffeeMachine",
+    "select:preferredPaymentMethod",
+    "number:quantityRequired",
+    "number:budgetRange",
+    "textarea:purpose",
+    "checkbox:termsAndConditions"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:firstName,text:middleName,text:lastName,email:emailAddress,text:phoneNumber,select:preferredCoffeeMachine,select:preferredPaymentMethod,number:quantityRequired,number:budgetRange,textarea:purpose,checkbox:termsAndConditions"
+   ],
+   "pages": [
+    "/en/machines"
+   ]
+  },
+  {
+   "id": "f-form-text-firstname-text-lastname-no-action-js-wired-5-fie",
+   "class": "F",
+   "feature": "form \"text:firstName+text:lastName\" → no action (JS-wired) (5 fields)",
+   "signature": [
+    "text:firstName",
+    "text:lastName",
+    "email:login",
+    "text:password",
+    "checkbox:terms_conditions"
+   ],
+   "hint": "client-compute?",
+   "evidence": [
+    "text:firstName,text:lastName,email:login,text:password,checkbox:terms_conditions"
+   ],
+   "pages": [
+    "/en/drafts/jalagari/signup"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-target-outside-dom",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → target outside DOM at capture",
+   "hint": "chrome-interaction",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ],
+   "reach": {
+    "pages": 98,
+    "of": 98
+   }
+  },
+  {
+   "id": "s-site-search-form-search",
+   "class": "S",
+   "feature": "site search form → /search",
+   "hint": "search",
+   "evidence": [
+    "search:q"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ],
+   "reach": {
+    "pages": 0,
+    "of": 98
+   }
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "role": "analytics: Adobe Analytics / Experience Cloud ID",
+   "hint": "tags",
+   "evidence": [
+    "commerce.adobedc.net"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-delivery-p149891-e1546481-adobeae",
+   "class": "T",
+   "feature": "unknown third-party host delivery-p149891-e1546481.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "delivery-p149891-e1546481.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/en/coffee",
+    "/en/machines"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-delivery-p149891-e1546482-adobeae",
+   "class": "T",
+   "feature": "unknown third-party host delivery-p149891-e1546482.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "delivery-p149891-e1546482.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/en/coffee"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-delivery-p154720-e1630809-adobeae",
+   "class": "T",
+   "feature": "unknown third-party host delivery-p154720-e1630809.adobeaemcloud.com",
+   "hint": "inspect",
+   "evidence": [
+    "delivery-p154720-e1630809.adobeaemcloud.com"
+   ],
+   "pages": [
+    "/en/machines"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-s7d1-scene7-com",
+   "class": "T",
+   "feature": "unknown third-party host s7d1.scene7.com",
+   "hint": "inspect",
+   "evidence": [
+    "s7d1.scene7.com"
+   ],
+   "pages": [
+    "/fr/quiz"
+   ]
+  },
+  {
+   "id": "v-maps-embedded-map-service",
+   "class": "V",
+   "feature": "maps: embedded map service",
+   "role": "maps: embedded map service",
+   "hint": "media",
+   "evidence": [
+    "maps.googleapis.com",
+    "maps.gstatic.com"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "880×320"
+   ],
+   "pages": [
+    "/"
+   ]
+  },
+  {
+   "id": "x-sign-in-account-links",
+   "class": "X",
+   "feature": "sign-in / account links",
+   "hint": "decided-out",
+   "evidence": [
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2F",
+    "http://g.co/dev/maps-no-account",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fcoffee",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fmachines",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fproducts",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fsubscription",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Flocations",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Flocations%2Flocationslist",
+    "https://frescopa.coffee/login?redirect=%2Fen%2Fdrafts%2Fjalagari%2Fsignup",
+    "https://frescopa.coffee/accessories.html"
+   ],
+   "pages": [
+    "/",
+    "/en/coffee",
+    "/en/machines",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability",
+    "/about-us"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-1",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 1)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/",
+    "/en/products",
+    "/en/subscription",
+    "/en/locations",
+    "/en/locations/locationslist",
+    "/en/drafts/jalagari/signup",
+    "/about-us"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-0",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 0)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/fr/footer",
+    "/fr/quiz",
+    "/fr/sustainability"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-7",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 7)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/en/coffee"
+   ]
+  },
+  {
+   "id": "x-commerce-signals-cart-true-prices-4",
+   "class": "X",
+   "feature": "commerce signals (cart: true, prices: 4)",
+   "hint": "decided-out",
+   "evidence": [],
+   "pages": [
+    "/en/machines"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 98,
+  "of": 98,
+  "endpoints": {
+   "GET frescopa.coffee/config.json": 98,
+   "GET frescopa.coffee/footer.plain.html": 46,
+   "GET www.aemshop.net/graphql": 98,
+   "GET frescopa.coffee/nav.plain.html": 46,
+   "GET frescopa.coffee/auth/me": 98,
+   "GET frescopa.coffee/mini-cart.plain.html": 87,
+   "GET catalog-service-sandbox.adobe.io/graphql": 20,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=438.93479183055706": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZm9ybXMvYWYvZnJlc2NvcGEvZW5xdWlyZQ==": 2,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=134.52149276348635": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=41.312974236791256": 1,
+   "GET frescopa.coffee/en/mini-cart.plain.html": 11,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL21hY2hpbmVzL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8xNjk1OTE0NDAxL2Zvcm0=": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cC9qY3I6Y29udGVudC9yb290L3NlY3Rpb24vZm9ybQ==": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vZHJhZnRzL2phbGFnYXJpL3NpZ251cDEvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzI2MDMxMjk2MC9mb3Jt": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZW4vbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt": 1,
+   "POST catalog-service-sandbox.adobe.io/graphql": 4,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=279.1387942018413": 1,
+   "GET frescopa.coffee/es/footer.plain.html": 18,
+   "GET frescopa.coffee/es/nav.plain.html": 18,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=938.5408670497987": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=242.80500173480246": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZXMvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==": 1,
+   "GET delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:{uuid}/manifest.mpd": 3,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=355.04227411055314": 1,
+   "GET maps.googleapis.com/maps/api/mapsjs/gen_204": 5,
+   "POST maps.googleapis.com/$rpc/google.internal.maps.mapsjs.v1.MapsJsInternalService/GetViewportInfo": 5,
+   "GET frescopa.coffee/fr/footer.plain.html": 17,
+   "GET frescopa.coffee/fr/nav.plain.html": 17,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=344.2317901071259": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=5.346023326330496": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvZnIvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/fr/offers/fall-in-love-my-barista-subscription;variation=main;ts=323.9305124213109": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription;variation=main;ts=603.2026598343759": 1,
+   "GET frescopa.coffee/jp/footer.plain.html": 17,
+   "GET frescopa.coffee/jp/nav.plain.html": 17,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=3.5315889086992014": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvY29udGFjdC11cy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fNDI3MzQ3MzI1L2Zvcm1fMTc1MDk0NjQ0MTQ3NQ==": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=145.37097958716683": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvanAvc2lnbnVwL2pjcjpjb250ZW50L3Jvb3Qvc2VjdGlvbl8yNjAzMTI5NjAvZm9ybQ==": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/OfferByPath;path=/content/dam/frescopa/ja/offers/fall-in-love-my-barista-subscription;variation=main;ts=539.2774451023313": 1,
+   "GET frescopa.coffee/content/forms/af/frescopa/enquire.plain.html": 1,
+   "GET publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/QuizByPath;path=/content/dam/frescopa/en/quiz/coffee-profile;ts=555.8062195781943": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/metadata": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Standard": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Widescreen": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/VerticalFeed": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:{uuid}/manifest.mpd": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Vertical": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Square": 1,
+   "GET delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:{uuid}/manifest_2init.mp4": 1,
+   "GET forms.adobe.com/adobe/forms/af/data/L2NvbnRlbnQvZnJlc2NvcGEvdmFyaWF0aW9ucy9tYWNoaW5lcy9qY3I6Y29udGVudC9yb290L3NlY3Rpb25fMTgzNDcyMzI5L2Zvcm0=": 1
+  },
+  "searchFormPages": 0,
+  "formPages": 17,
+  "triggerPages": {
+   "aria-haspopup": 98,
+   "vjs-menu-button-popup": 15
+  }
+ }
+}

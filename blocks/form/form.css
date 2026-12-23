@@ -1,0 +1,398 @@
+/*
+ * form — values from the gated machines (enquiry) and contact-us prototypes and
+ * the source form.css. The source form block ships a global border-box reset that
+ * reaches the whole page (header and footer included) wherever a form is mounted;
+ * it rides this block's CSS so it applies exactly on the pages that carry a form.
+ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.form pre {
+  display: none;
+}
+
+.form form {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 20px 40px;
+}
+
+.form .field-wrapper {
+  position: relative;
+  grid-column: span 12;
+  margin: 5px 5px 15px;
+  color: var(--c-text);
+}
+
+.form fieldset.panel-wrapper {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 20px 40px;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form fieldset.panel-wrapper legend {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--c-text);
+}
+
+.form label {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--c-text);
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  max-width: unset;
+  height: 42px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  padding: 7.5px 9px;
+  border: 2px solid #ffbb63;
+  border-radius: 20px;
+  background-color: #fff;
+  color: var(--c-text);
+  font-size: 15px;
+}
+
+.form select {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.form textarea {
+  min-height: 100px;
+}
+
+.form input:hover,
+.form select:hover {
+  border-color: rgb(90 92 96);
+}
+
+.form .field-description {
+  font-size: 16px;
+  color: var(--c-text);
+}
+
+.form form p {
+  margin: 0 0 9px;
+  font-size: 18px;
+  font-style: normal;
+  color: var(--c-text);
+}
+
+.form .checkbox-wrapper,
+.form .radio-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+.form .checkbox-wrapper.field-wrapper {
+  margin: 0 0 15px 5px;
+}
+
+.form fieldset > .checkbox-wrapper,
+.form fieldset > .radio-wrapper {
+  margin-left: 5px;
+}
+
+/* checkbox / radio groups (source form.css) */
+.form fieldset.checkbox-group-wrapper,
+.form fieldset.radio-group-wrapper {
+  width: 100%;
+  margin-left: 0;
+  padding-left: 0;
+  border: 0;
+}
+
+.form fieldset fieldset {
+  padding: 0;
+}
+
+.form fieldset.checkbox-group-wrapper legend,
+.form fieldset.radio-group-wrapper legend {
+  padding-left: 0;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--c-text);
+}
+
+.form fieldset.horizontal {
+  display: flex;
+  flex-flow: row wrap;
+  gap: inherit;
+}
+
+.form fieldset.horizontal .field-description {
+  width: 100%;
+  order: 1;
+  margin-top: 5px;
+}
+
+.form .checkbox-wrapper input[type='checkbox'],
+.form .radio-wrapper input[type='radio'] {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  border: 2px solid #ffbb63;
+  border-radius: 4px;
+  appearance: none;
+  cursor: pointer;
+}
+
+.form .checkbox-wrapper input[type='checkbox']:checked {
+  position: relative;
+  background-color: #ffbb63;
+}
+
+.form .checkbox-wrapper input[type='checkbox']:checked::after {
+  content: '✓';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 16px;
+}
+
+.form .checkbox-wrapper label,
+.form .radio-wrapper label {
+  flex-basis: calc(100% - 34px);
+}
+
+.form .submit-wrapper {
+  width: 100%;
+}
+
+.form form button.button {
+  width: 100%;
+  height: auto;
+  margin: 16px 0;
+  padding: 15px 40px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  background: var(--c-primary);
+  color: #fff;
+  font-size: 18px;
+}
+
+.form form button.button:hover {
+  border: 3px solid #fff;
+  color: #fff;
+  background-color: #666;
+}
+
+.form form [data-visible='false'] {
+  display: none !important;
+}
+
+/* narrow: the source caps some enquiry forms at 700px, centred */
+.form.narrow form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* wizard panels (source form.css) */
+.form fieldset.wizard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: unset;
+  padding: 20px 0;
+  background-color: #fff;
+}
+
+.form fieldset.wizard > legend {
+  width: 100%;
+}
+
+.form fieldset.wizard > fieldset > legend,
+.form .wizard-menu-items,
+.form fieldset.wizard > fieldset:not(.current-wizard-step) {
+  display: none;
+}
+
+.form .wizard-button-wrapper {
+  display: flex;
+  justify-content: end;
+  gap: 50px;
+  width: 100%;
+  margin: 0;
+  grid-column: span 12;
+}
+
+.form fieldset.wizard > .current-wizard-step:first-of-type ~ .wizard-button-wrapper > .wizard-button-prev,
+.form fieldset.wizard > .current-wizard-step:last-of-type ~ .wizard-button-wrapper > .wizard-button-next {
+  display: none;
+}
+
+.form .field-wrapper.col-6 {
+  grid-column: span 6;
+}
+
+.form .field-wrapper.col-4 {
+  grid-column: span 4;
+}
+
+.form .field-wrapper.col-3 {
+  grid-column: span 3;
+}
+
+.form-message {
+  margin: 0 0 20px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.form-message.success-message {
+  background-color: #eff5ef;
+  color: #53824c;
+}
+
+.form-message.error-message {
+  background-color: #fff5f5;
+  color: var(--c-brand);
+}
+
+@media (width <= 599px) {
+  .form form,
+  .form fieldset.panel-wrapper {
+    column-gap: 10px;
+  }
+}
+
+@media (width >= 600px) {
+  .form form button.button {
+    width: unset;
+  }
+}
+
+@media (width >= 1200px) {
+  .form fieldset.panel-wrapper {
+    gap: 10px 15px;
+  }
+}
+
+/*
+ * Section style `columns`: the section layout lives in styles/styles.css (C-final
+ * foundation request); the hero beside the form keeps the source hero.css look here
+ * (the foundation hero is the boilerplate one).
+ */
+
+/* the source hero.css zeroes a hero section's margins (left-aligned, not centred) */
+main > .section.columns.hero-container {
+  margin: 0;
+}
+
+main > .section.columns .hero-wrapper {
+  max-width: unset;
+  margin: 0 0 40px;
+  padding: 0 0 40px;
+}
+
+main > .section.columns .hero {
+  --hero-image-bleed: 150px;
+
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: clamp(560px, 72vh, 760px);
+  padding: 0;
+  overflow: hidden;
+  border-radius: 0;
+  background-color: #2f2318;
+  color: #f5ede0;
+}
+
+main > .section.columns .hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(
+      90deg,
+      rgb(20 13 8 / 88%) 0%,
+      rgb(24 16 10 / 72%) 30%,
+      rgb(29 20 12 / 40%) 54%,
+      rgb(29 20 12 / 0%) 72%
+    ),
+    linear-gradient(180deg, rgb(30 21 13 / 8%) 0%, rgb(30 21 13 / 36%) 100%);
+}
+
+main > .section.columns .hero > div {
+  width: 100%;
+  max-width: 1360px;
+  margin: auto;
+  padding: 0 32px;
+}
+
+main > .section.columns .hero > div > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+main > .section.columns .hero > div > div > p {
+  position: relative;
+  z-index: 2;
+  max-width: 43ch;
+  margin: 0;
+  color: rgb(247 237 224 / 90%);
+  text-shadow: 0 4px 22px rgb(0 0 0 / 22%);
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+main > .section.columns .hero > div > div > p:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  max-width: none;
+  pointer-events: none;
+}
+
+main > .section.columns .hero picture {
+  position: absolute;
+  inset: 0 calc(var(--hero-image-bleed) * -1);
+  z-index: 0;
+}
+
+main > .section.columns .hero picture img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+  filter: saturate(86%) contrast(102%);
+}
+
+@media (width < 900px) {
+  main > .section.columns .hero > div {
+    padding: 0 24px;
+  }
+}

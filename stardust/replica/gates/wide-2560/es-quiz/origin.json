@@ -1,0 +1,5 @@
+{
+  "instrument": "none",
+  "error": "reference-unstable: the captures' dead font faces differ (none vs roboto-fallback) after priming; not frozen (stardust/replica/gates/wide-2560/es-quiz/reference-unstable.json)",
+  "at": "2026-12-23T05:55:34.818Z"
+}

@@ -1,0 +1,29 @@
+{
+  "/es/sustainability": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:04:13.674Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/sustainability": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:04:19.671Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/sustainability": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:04:25.753Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

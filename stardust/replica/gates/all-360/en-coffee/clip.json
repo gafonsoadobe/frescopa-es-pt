@@ -1,0 +1,77 @@
+{
+ "url": "https://main--d83ff13f--aemcoder.aem.page/en/coffee",
+ "at": "2026-12-23T05:13:27.874Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 1,
+  "textNodes": 64,
+  "controls": 37,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.section.product-list-page-custom-container",
+   "path": "div.article.block > div.article-content > div > h4#the-magic-of-espresso",
+   "text": "the magic of espresso",
+   "cutMin": 28,
+   "cutMax": 28
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.section.product-list-page-custom-container",
+   "path": "div.article.block > div.article-content > div > p.detail",
+   "text": "espresso is the foundation of many popular coffee drinks! th",
+   "cutMin": 26,
+   "cutMax": 26
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "li.plp-product",
+   "path": "li.plp-product > div.plp-name > p > a",
+   "text": "afternoon delight",
+   "cutMin": 6,
+   "cutMax": 6
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a",
+   "path": "li.plp-product > div.plp-name > p > a",
+   "text": "afternoon delight",
+   "cutMin": 6,
+   "cutMax": 6
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 1,
+   "textNodes": 64,
+   "controls": 37,
+   "total": 0
+  }
+ }
+}

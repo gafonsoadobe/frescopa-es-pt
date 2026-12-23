@@ -1,0 +1,100 @@
+{
+  "slug": "en",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-98362e3",
+    "candidate-c8d3756",
+    "candidate-a4402e7"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "589be1ac420f",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frescopa - Coffee, Tea & Accessories",
+    "description": "Experience the bright, citrusy notes and smooth finish of Morning Muse Light Roast. A perfect start to any day.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa - Coffee, Tea & Accessories",
+    "description": "Experience the bright, citrusy notes and smooth finish of Morning Muse Light Roast. A perfect start to any day.",
+    "url": "https://frescopa.coffee/en/"
+  },
+  "migratedAt": "2026-12-23T03:59:34Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8a2dceca8b8b",
+  "sourceProposedSha": "e9bd9c23824c",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "cards-background"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (source CSS mirror) vs render (stardust/.work/rollout/cluster-landing/cd-en.txt): main 0 red / 0 nothing-lost; header/footer reds are canon chrome (frozen foundation) + the known hidden sign-in icon residual"
+  },
+  "contentDeviations": [
+    {
+      "kind": "block-to-default-content",
+      "source": "store-locator block with 1 text row (the source block throws on < 4 rows and leaves the row as plain text, no panel, no map)",
+      "target": "default-content <p> in its own section (cluster-form precedent, foundation-requests store-locator line)",
+      "reason": "same visible text and height class as the source render; the shared store-locator block (owned by locations) would build a panel + map from one row"
+    }
+  ],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fen%2F",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/signup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/index.html",
+  "outputPathDefault": null,
+  "sidecar": "en/_meta.json",
+  "driverVersion": "1"
+}

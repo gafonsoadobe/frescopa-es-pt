@@ -1,0 +1,211 @@
+/*
+ * Contact us (form) modules — half-height brand-blue teaser with description,
+ * default-content contacts, full-height image teaser with CTA, contact form.
+ * Values lifted from the source block CSS (teaser, form, styles.css) and
+ * stardust/replica/spec/contact-us-*.json. Shared layers: canon.css.
+ * Teaser and form rules follow machines.css / subscription.css (not imported:
+ * those are other archetypes' page layers — canon back-port note).
+ */
+
+/* The live page's form block ships a global `* { box-sizing: border-box }` that
+   also reaches the header and footer on this template (as on machines). */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* styles.css: `input, textarea, select, button { font: inherit }` */
+select,
+textarea { font: inherit; }
+
+/* No Roboto Light on this template: the live page resolves weight 300 to the regular
+   face (same as coffee/machines/subscription — canon back-port note). */
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('assets/fonts/roboto-regular.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* styles.css paragraph rhythm (.5em / 1.5625em; p + p: 0 / 1em) at every width —
+   default content and block content alike */
+.section--contacts .section__inner > p,
+.teaser__desc p {
+  margin: 0.5em 0 1.5625em;
+}
+
+.section--contacts .section__inner > p + p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+/* ---------- teaser ---------- */
+.teaser {
+  position: relative;
+  height: 490px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+
+.teaser--half { height: 200px; }
+.teaser--blue { background-color: var(--c-primary); }
+.teaser--yellow { background-color: #eba439; }
+
+.teaser__media {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.teaser__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.teaser__content {
+  position: relative;
+  display: flex;
+  max-width: 540px;
+  padding: 70px 40px;
+}
+
+.teaser__title {
+  margin: 0;
+  font: 400 54px/50px var(--font-display);
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.teaser__desc { color: #fff; }
+.teaser__desc p { color: inherit; }
+
+.teaser .btn {
+  border: 0;
+  color: #fff;
+}
+
+/* R-05 (inconsistency register): below 900px the source pads the half-height teaser's
+   title + description past its 200px box (overflow: hidden) and clips the description.
+   The text column scrolls inside the same box instead — nothing moves at rest. */
+@media (width < 900px) {
+  .teaser--half .teaser__content {
+    height: 100%;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .teaser--half .teaser__content::-webkit-scrollbar { display: none; }
+}
+
+@media (width >= 900px) {
+  .teaser__content {
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 10px 87px;
+  }
+
+  .teaser__title {
+    font: 400 56px/56px var(--font-display);
+  }
+}
+
+/* ---------- contact form (form block) ---------- */
+.section--form { background-color: #fff; }
+
+.contact-form form {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 20px 40px;
+}
+
+.contact-form__field {
+  position: relative;
+  grid-column: span 12;
+  margin: 5px 5px 15px;
+  color: var(--c-text);
+}
+
+.contact-form__para {
+  margin: 0 0 9px;
+  font-size: 18px;
+  color: var(--c-text);
+}
+
+.contact-form label {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--c-text);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  max-width: unset;
+  height: 42px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  padding: 7.5px 9px;
+  border: 2px solid #ffbb63;
+  border-radius: 20px;
+  background-color: #fff;
+  color: var(--c-text);
+  font-size: 15px;
+}
+
+.contact-form select {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.contact-form textarea { min-height: 100px; }
+
+.contact-form input:hover,
+.contact-form select:hover {
+  border-color: rgb(90 92 96);
+}
+
+.contact-form__desc {
+  font-size: 16px;
+  color: var(--c-text);
+}
+
+.contact-form__desc p {
+  margin: 0 0 9px;
+  font-size: 18px;
+  color: var(--c-text);
+}
+
+.contact-form__submit { width: 100%; }
+
+.contact-form__submit .btn {
+  width: 100%;
+  margin: 16px 0;
+  padding: 15px 40px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  background: var(--c-primary);
+  color: #fff;
+  font-size: 18px;
+}
+
+.contact-form__submit .btn:hover {
+  border: 3px solid #fff;
+  color: #fff;
+  background-color: #666;
+}
+
+@media (width <= 599px) {
+  .contact-form form { column-gap: 10px; }
+}
+
+@media (width >= 600px) {
+  .contact-form__submit .btn { width: unset; }
+}

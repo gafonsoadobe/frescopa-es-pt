@@ -1,0 +1,381 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-23T00:28:56.390Z",
+  "url": "https://frescopa.coffee/locations",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frescopa.coffee/locations",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 930,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "roboto, roboto-fallback",
+    "n": 31
+   },
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 12
+   },
+   {
+    "stack": "roboto, sans-serif",
+    "n": 6
+   },
+   {
+    "stack": "Roboto, Arial, sans-serif",
+    "n": 3
+   },
+   {
+    "stack": "Baskerville, serif",
+    "n": 2
+   }
+  ],
+  "loadedFaces": [
+   "Roboto 300 normal",
+   "roboto 700 normal",
+   "roboto 500 normal",
+   "roboto 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "13/20 300 roboto",
+    "fontSize": 13,
+    "lineHeight": 20,
+    "fontWeight": "300",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 23,
+    "roles": {
+     "li": 16,
+     "link": 7
+    },
+    "sample": "Espresso Machines"
+   },
+   {
+    "key": "15/24 500 roboto",
+    "fontSize": 15,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "link": 6,
+     "h6": 6
+    },
+    "sample": "Coffee"
+   },
+   {
+    "key": "13/24 400 Roboto",
+    "fontSize": 13,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 4,
+     "link": 1
+    },
+    "sample": "Smiles one cup at a time."
+   },
+   {
+    "key": "10/14 400 Roboto",
+    "fontSize": 10,
+    "lineHeight": 14,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "span": 1,
+     "link": 2
+    },
+    "sample": "Map data ©2026 Google"
+   },
+   {
+    "key": "12/24 500 Roboto uppercase",
+    "fontSize": 12,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Roboto",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "FREE SHIPPING FROM $35 & FREE COFFEE SAMPLES with code Frescopa."
+   },
+   {
+    "key": "36/42 400 Baskerville",
+    "fontSize": 36,
+    "lineHeight": 42,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Our Locations"
+   },
+   {
+    "key": "32/36 400 Baskerville",
+    "fontSize": 32,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Try a new roast at a Fréscopa near you!"
+   },
+   {
+    "key": "16/21 700 Roboto",
+    "fontSize": 16,
+    "lineHeight": 21,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   },
+   {
+    "key": "15/20 400 Roboto",
+    "fontSize": 15,
+    "lineHeight": 20,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "Post Code"
+   },
+   {
+    "key": "14/20 500 roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Sign in"
+   },
+   {
+    "key": "14/20 500 Roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "This page can't load Google Maps correctly."
+   },
+   {
+    "key": "14/24 500 Roboto",
+    "fontSize": 14,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "OK"
+   },
+   {
+    "key": "12/16 700 Roboto uppercase",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Find A Location"
+   },
+   {
+    "key": "12/16 500 Roboto",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "500",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Do you own this website?"
+   },
+   {
+    "key": "0/24 400 roboto",
+    "fontSize": 0,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(88, 24, 29)",
+    "n": 42
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 5
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 3
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 2
+   },
+   {
+    "color": "rgb(26, 115, 232)",
+    "n": 1
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.54)",
+    "n": 1
+   },
+   {
+    "color": "rgba(0, 0, 0, 0.87)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 40,
+   "right": 40,
+   "content": 1360,
+   "leftCommon": {
+    "x": 120,
+    "n": 3
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":70,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.header-wrapper","firstText":"FREE SHIPPING FROM $35 & FREE COFFEE SAMPLES with code Fres…"},
+  {"i":1,"region":"main","y":140,"h":371,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.store-locator-container","firstText":"Our Locations"},
+  {"i":2,"region":"footer","y":571,"h":359,"background":"rgb(244, 233, 220)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer-wrapper","firstText":"Fréscopa Coffee & Tea"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"text","tag":"p","role":null,"text":"FREE SHIPPING FROM $35 & FREE COFFEE SAMPLES with code Frescopa.","x":40,"y":0,"w":482,"h":38,"fontFamily":"Roboto","fontSize":12,"lineHeight":24,"fontWeight":"500","letterSpacing":0.96,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"text","tag":"p","role":null,"text":"SHOP NOW","x":1330,"y":0,"w":70,"h":38,"fontFamily":"Roboto","fontSize":12,"lineHeight":24,"fontWeight":"500","letterSpacing":0.96,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"","x":40,"y":54,"w":128,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Coffee","x":204,"y":64,"w":49,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Tea","x":289,"y":64,"w":26,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/tea","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Machines","x":351,"y":64,"w":70,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/machines","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Accessories","x":457,"y":64,"w":89,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/accessories","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Locations","x":582,"y":64,"w":71,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/locations","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Sustainability","x":690,"y":64,"w":99,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/sustainability","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"Cart","x":1177,"y":53,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/cart.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"","x":1233,"y":53,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/search.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1233,"y":53,"w":40,"h":40,"fontFamily":"roboto","fontSize":0,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":0,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"My Account","x":1297,"y":61,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Sign in","x":1353,"y":63,"w":47,"h":20,"fontFamily":"roboto","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":1,"href":"/login?redirect=%2Flocations","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Our Locations","x":40,"y":140,"w":1360,"h":42,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"div","role":null,"text":"","x":40,"y":191,"w":1360,"h":320,"bg":true,"fit":"auto","src":"%23clip-path"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Try a new roast at a Fréscopa near you!","x":120,"y":264,"w":265,"h":72,"fontFamily":"Baskerville","fontSize":32,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Find A Location","x":120,"y":361,"w":400,"h":16,"fontFamily":"Roboto","fontSize":12,"lineHeight":16,"fontWeight":"700","letterSpacing":0.96,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"Post Code","x":120,"y":382,"w":206,"h":56,"fontFamily":"Roboto","fontSize":15,"lineHeight":20,"fontWeight":"400","letterSpacing":-0.01,"textTransform":"none","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"Search","x":222,"y":385,"w":100,"h":50,"fontFamily":"Roboto","fontSize":16,"lineHeight":21,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":990,"y":196,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23604!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":990,"y":-60,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23604!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":734,"y":-60,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23603!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":734,"y":196,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23603!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1246,"y":-60,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23605!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":478,"y":-60,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23602!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":478,"y":196,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23602!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1246,"y":452,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23605!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":1246,"y":196,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23605!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":478,"y":452,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23602!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":990,"y":452,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23604!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":734,"y":452,"w":256,"h":256,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[256,256],"src":"https://maps.googleapis.com/maps/vt?pb=!1m5!1m4!1i17!2i23603!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!1…"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Google","x":525,"y":485,"w":66,"h":26,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[300,126],"src":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20fill%3D%22none%22%20viewBox%3D%220%200%2069%2029%22%3E%3Cg%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221…","href":"https://maps.google.com/maps?ll=36.121,-115.17&z=17&t=m&hl=en-US&gl=US&mapclient=apiv3"},
+  {"section":1,"region":"main","kind":"text","tag":"span","role":null,"text":"Map data ©2026 Google","x":1140,"y":498,"w":109,"h":11,"fontFamily":"Roboto","fontSize":10,"lineHeight":14,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"right","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Terms","x":1261,"y":498,"w":30,"h":11,"fontFamily":"Roboto","fontSize":10,"lineHeight":14,"fontWeight":"400","letterSpacing":0.4,"textTransform":"none","textAlign":"right","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.google.com/intl/en-US_US/help/terms_maps.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Report a map error","x":1303,"y":498,"w":91,"h":11,"fontFamily":"Roboto","fontSize":10,"lineHeight":14,"fontWeight":"400","letterSpacing":0.4,"textTransform":"none","textAlign":"right","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.google.com/maps/@36.121,-115.17,17z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":799,"y":217,"w":52,"h":17,"fit":"fill","shape":{"pos":"50% 50%","r":"12px","by":[1360,320]},"natural":[300,98],"src":"https://maps.gstatic.com/mapfiles/api-3/images/google_gray.svg"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"This page can't load Google Maps correctly.","x":799,"y":251,"w":323,"h":21,"fontFamily":"Roboto","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.87)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Do you own this website?","x":802,"y":302,"w":147,"h":14,"fontFamily":"Roboto","fontSize":12,"lineHeight":16,"fontWeight":"500","letterSpacing":0.48,"textTransform":"none","textAlign":"start","color":"rgba(0, 0, 0, 0.54)","lines":1,"href":"http://g.co/dev/maps-no-account"},
+  {"section":1,"region":"main","kind":"control","tag":"button","role":"button","text":"OK","x":1050,"y":290,"w":69,"h":36,"fontFamily":"Roboto","fontSize":14,"lineHeight":24,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(26, 115, 232)","lines":1},
+  {"section":2,"region":"footer","kind":"image","tag":"img","role":"link","text":"","x":40,"y":611,"w":200,"h":54,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/"},
+  {"section":2,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Fréscopa Coffee & Tea","x":40,"y":673,"w":200,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"Smiles one cup at a time.","x":40,"y":701,"w":200,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"3900 Adobe Way, Lehi, UT 84043 info@frescopa.coffee (385) 345-0000","x":40,"y":735,"w":200,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"info@frescopa.coffee","x":40,"y":763,"w":136,"h":15,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"mailto:info@frescopa.coffee"},
+  {"section":2,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Machines","x":514,"y":623,"w":147,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Espresso Machines","x":514,"y":654,"w":147,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Major","x":514,"y":684,"w":147,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Minor","x":514,"y":714,"w":147,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Autodrip Coffee Makers","x":514,"y":744,"w":147,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Coffee Grinders","x":514,"y":774,"w":147,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Coffee","x":740,"y":623,"w":110,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Bagged Coffee","x":740,"y":656,"w":91,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coffee Pods","x":740,"y":686,"w":76,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Find a Retailer","x":740,"y":714,"w":110,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Affiliate","x":740,"y":744,"w":110,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Tea","x":930,"y":623,"w":68,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Loose Leaf","x":930,"y":654,"w":68,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Pods","x":930,"y":684,"w":68,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Bundles","x":930,"y":714,"w":68,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Accessories","x":1078,"y":623,"w":118,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Replacement Parts","x":1078,"y":654,"w":118,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Cups & Mugs","x":1078,"y":684,"w":118,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Travel Mugs","x":1078,"y":714,"w":118,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Kettles & Carafs","x":1078,"y":744,"w":118,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Carafs","x":1078,"y":774,"w":118,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"About Fréscopa","x":1276,"y":623,"w":124,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":1276,"y":656,"w":56,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/about-us"},
+  {"section":2,"region":"footer","kind":"text","tag":"li","role":null,"text":"Support","x":1276,"y":684,"w":124,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Find a Retailer","x":1276,"y":716,"w":89,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/locations"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fréscopa Enterprise","x":1276,"y":746,"w":124,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/business.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainability","x":1276,"y":776,"w":83,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/sustainability"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":1276,"y":806,"w":27,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/blog"},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"© Fréscopa, Inc. All rights reserved.","x":40,"y":886,"w":204,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social …","x":799,"y":886,"w":601,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1}
+ ]
+}

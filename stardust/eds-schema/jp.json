@@ -1,0 +1,363 @@
+{
+ "source": "http://127.0.0.1:8795/migrated/jp/index.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "MyBaristaコーヒークイズ"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "4つの質問に答えるだけで、理想の一杯に出会えます。"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "コーヒークイズに挑戦",
+     "href": "../jp/quiz/index.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "毎日を、コーヒーに恋する時間に。"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "MyBarista のサブスクリプションなら、厳選したコーヒーを毎月ご自宅までお届けします。"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "もっと詳しく知る",
+     "href": "../jp/subscription/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "3",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "お近くの Fréscopa で、新しい焙煎コーヒーをぜひお試しください！"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "ほかの店舗を探す"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "検索"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Keyboard shortcuts"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Map Data"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Map data ©2026 Google"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Map data ©2026 Google"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "50 m"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Click to toggle between metric and imperial units"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Terms",
+     "href": "https://www.google.com/intl/en-US_US/help/terms_maps.html"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Report a map error",
+     "href": "https://www.google.com/maps/@36.121,-115.17,17z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "This page can't load Google Maps correctly."
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Do you own this website?",
+     "href": "http://g.co/dev/maps-no-account"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "OK"
+    }
+   ],
+   "imgCount": 17,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 2,
+      "imgs": 16,
+      "textRuns": 8
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "4",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Fréscopa の人気商品"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "House Blend – Medium Roast"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "14.99ドル"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "今すぐ購入",
+     "href": "../jp/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Fréscopa Smart Machine"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "249.99ドル"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "今すぐ購入",
+     "href": "../jp/machines/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Insulated Travel Bottle"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "39.99ドル"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "今すぐ購入",
+     "href": "../jp/accessories/index.html"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.seller",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "5",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "すべての Fréscopa 製品を見る"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "コーヒーマシン"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "袋入りコーヒー"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "コーヒーポッド"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "バンドル"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "アクセサリー"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.tile",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "6",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "いつもの一杯を、ワンランク上へ。"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "爽やかな柑橘の香りと、なめらかな後味。Morning Muse Light Roast で、一日のはじまりを心地よく。"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "詳しく見る",
+     "href": "../jp/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "お気に入りのコーヒーを、ご自宅まで。"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "なら、厳選したコーヒーを毎月お届けします。試した一杯を評価いただくほど、お好みに合わせて次の一杯をご提案します。"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "MyBarista のサブスクリプション"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "今すぐ始める",
+     "href": "../jp/subscription/index.html"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.feature",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "7",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "まだ受け取っていない特典、ありませんか？"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "大切な人に、究極のコーヒー体験をプレゼントしませんか？最高級のコーヒーマシンで淹れたての一杯の喜びを、ギフトカードで分かち合いましょう。"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "特典を受け取る",
+     "href": "../jp/signup/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

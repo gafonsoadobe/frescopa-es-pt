@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T00:19:23.382Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T00:32:34.806Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "only failing item is the invisible-only content-diff red (MISSING ICON, 0x0 source icon box at 'password' in the hidden header account panel) — the canon-header lock-icon pairing accepted on index/coffee/machines; pixel 0.00%, Δh 0, Clipped 0, overflow ok, cap-probe PASS (evidence content-diff-iter2.txt, verdict-iter2.json)",
+          "at": "2026-12-23T00:33:01.156Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T02-44-04-269Z",
+          "at": "2026-12-23T02:44:43.746Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T05-09-24-382Z",
+          "at": "2026-12-23T05:14:44.608Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

@@ -1,0 +1,15 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://frescopa.coffee/nav (live side from the live snapshot stardust/replica/gates/nav-360/live-snapshot.json, frozen 2026-12-23T01:49:55.053Z — no live navigation)
+  build: http://localhost:8791/nav-proposed.html
+
+■ header: 1 delta(s) — 1 paired of 1/2 texts, 2/2 icons
+  region live:  header.header-wrapper — outermost <header>, box 0,0 360×70; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 360×70; selector body > header
+  EXTRA        "Sign in"  build <a> "Sign in" has no live source
+  advisory     NAMES: 1 carried by another channel (hidden text ↔ visible text)
+
+■ footer: ✓ parity — 34 paired of 34/34 texts, 1/1 icons
+  region live:  footer.footer-wrapper — outermost <footer>, box 0,656 360×1423; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,656 360×1423; selector body > footer
+
+✗ 1 delta(s), 1 advisory group(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

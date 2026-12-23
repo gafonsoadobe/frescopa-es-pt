@@ -1,0 +1,98 @@
+{
+  "slug": "fr",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-98362e3",
+    "candidate-73b2cc0",
+    "candidate-c8d3756",
+    "candidate-a4402e7"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "d166b799f8a3",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frescopa - Café, thé et accessoires",
+    "description": "Découvrez les notes vives et citronnées et la finale onctueuse de Morning Muse Light Roast. Un début de journée parfait.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa - Café, thé et accessoires",
+    "description": "Découvrez les notes vives et citronnées et la finale onctueuse de Morning Muse Light Roast. Un début de journée parfait.",
+    "url": "https://frescopa.coffee/fr/"
+  },
+  "migratedAt": "2026-12-23T03:59:34Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "6b520c4f72db",
+  "sourceProposedSha": "d96aff2bafaa",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "cards-background"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (source CSS mirror) vs render (stardust/.work/rollout/cluster-landing/cd-fr.txt): main 0 red / 0 nothing-lost; header/footer reds are canon chrome (frozen foundation) + the known hidden sign-in icon residual"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Ffr%2F",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/signup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "fr/index.html",
+  "outputPathDefault": null,
+  "sidecar": "fr/_meta.json",
+  "driverVersion": "1"
+}

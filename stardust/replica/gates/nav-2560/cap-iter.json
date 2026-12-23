@@ -1,0 +1,217 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-23T01:50:55.713Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/nav",
+      "http://localhost:8791/nav-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frescopa.coffee/nav",
+    "http://localhost:8791/nav-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.appear > main",
+      "isBody": false,
+      "leaves": 8,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1318,
+        "via": "fixed",
+        "selector": "div.default-content-wrapper > p.button-container > a.button > span.icon.icon-frescopa_logo",
+        "tier": 5,
+        "share": 0,
+        "section": 1,
+        "w1": 1318,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0.75,
+        "section": 2,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.appear > main > div.section",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section > div.default-content-wrapper"
+      },
+      {
+        "index": 1,
+        "selector": "body.appear > main > div.section",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section > div.default-content-wrapper"
+      },
+      {
+        "index": 2,
+        "selector": "body.appear > main > div.section",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section > div.default-content-wrapper"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 41
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 8,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--nav-doc > div.section__inner",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--nav-doc > div.section__inner",
+        "tier": 2,
+        "share": 0,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1318,
+        "via": "fixed",
+        "selector": "div.section__inner > p.button-container > a.nav-doc__logo-btn > span.icon.icon-frescopa_logo",
+        "tier": 5,
+        "share": 0,
+        "section": 1,
+        "w1": 1318,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--nav-doc > div.section__inner",
+        "tier": 2,
+        "share": 0.75,
+        "section": 2,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > section.section.section--nav-doc",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--nav-doc > div.section__inner"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section.section.section--nav-doc",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--nav-doc > div.section__inner"
+      },
+      {
+        "index": 2,
+        "selector": "body > main > section.section.section--nav-doc",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--nav-doc > div.section__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 36
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1424px = build 1424px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/3",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/3",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/3",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/nav-2560/cap-iter.json"
+}

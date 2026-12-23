@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T01:26:11.453Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T01:31:27.146Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "only red is the invisible sign-in lock-icon pairing (content-diff-iter2.txt: MISSING ICON [header] 0x0 empty icon box in the hidden account panel), as on every earlier archetype; pixel 0.00% (33 px), dh 0, Clipped 0, overflow ok, chrome-parity within tolerance, cap-probe PASS at 2560 (about-us-2560/cap-iter.json)",
+          "at": "2026-12-23T01:32:11.551Z",
+          "counted": 2
+        }
+      ]
+    },
+    "published": {
+      "rounds": [
+        {
+          "label": "c0pre",
+          "at": "2026-12-23T02:10:39.184Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "pub1",
+          "at": "2026-12-23T02:15:34.836Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T04-19-54-748Z",
+          "at": "2026-12-23T04:20:32.487Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T04-47-45-819Z",
+          "at": "2026-12-23T04:48:25.002Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

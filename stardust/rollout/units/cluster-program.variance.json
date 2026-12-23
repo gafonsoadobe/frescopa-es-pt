@@ -1,0 +1,863 @@
+{
+  "archetype": "https://frescopa.coffee/subscription",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "teaser": ".teaser",
+    "cards": ".cards"
+  },
+  "archetypeRaw": {
+    "sections": [
+      {
+        "label": "numbered.teaser-container",
+        "h": 490
+      },
+      {
+        "label": "numbered.cards-container",
+        "h": 1237
+      }
+    ],
+    "probes": {
+      "teaser": {
+        "sel": ".teaser",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1360,
+            "h": 490
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(88, 24, 29)",
+          "padding": "0px 0px 0px 0px",
+          "font": "roboto 18px/24px 400",
+          "borderRadius": "12px",
+          "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+          "image": {
+            "w": 1360,
+            "h": 490
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "MYBARISTA SUBSCRIPTION Open the door to a world of flavors. "
+      },
+      "cards": {
+        "sel": ".cards",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1180,
+            "h": 1197
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(88, 24, 29)",
+          "padding": "0px 0px 0px 0px",
+          "font": "roboto 18px/24px 400",
+          "borderRadius": "0px",
+          "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+          "image": {
+            "w": 468,
+            "h": 351
+          },
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": "Uncover your flavor profile. Simply answer a few questions b"
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://frescopa.coffee/en/subscription",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "MYBARISTA SUBSCRIPTION exploration, indulgence, and convenie"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Uncover your flavor profile. Simply answer a few questions b"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/fr/business",
+      "findings": [
+        {
+          "kind": "SECTIONS",
+          "msg": "2 vs 1 top-level sections (archetype: numbered.teaser-container > numbered.cards-container; sibling: teaser-container) — a different template family or an extra/missing section"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "cards",
+          "msg": "\".cards\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "teaser-container",
+            "h": 490
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Frescopa pour les entreprises"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/fr/subscription",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "MYBARISTA SUBSCRIPTION Exploration, plaisir et commodité Get"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Découvrez votre profil de saveur. Il vous suffit de répondre"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/business",
+      "findings": [
+        {
+          "kind": "SECTIONS",
+          "msg": "2 vs 1 top-level sections (archetype: numbered.teaser-container > numbered.cards-container; sibling: teaser-container) — a different template family or an extra/missing section"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "cards",
+          "msg": "\".cards\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "teaser-container",
+            "h": 490
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Frescopa for Business"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/thanksgiving",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "teaser",
+          "msg": "heading h3 baskerville 56px/56px 400 rgb(255, 255, 255) → null"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": null,
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Uncover your flavor profile. Simply answer a few questions b"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/thanks-giving",
+      "findings": [
+        {
+          "kind": "PROBE",
+          "probe": "teaser",
+          "msg": "heading h3 baskerville 56px/56px 400 rgb(255, 255, 255) → null"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": null,
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Uncover your flavor profile. Simply answer a few questions b"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/es/business",
+      "findings": [
+        {
+          "kind": "SECTIONS",
+          "msg": "2 vs 1 top-level sections (archetype: numbered.teaser-container > numbered.cards-container; sibling: teaser-container) — a different template family or an extra/missing section"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "cards",
+          "msg": "\".cards\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "teaser-container",
+            "h": 490
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Frescopa para empresas"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/es/subscription",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "MYBARISTA SUBSCRIPTION Abre la puerta a un mundo de sabores."
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Descubre tu perfil de sabor. Simplemente responda algunas pr"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/jp/business",
+      "findings": [
+        {
+          "kind": "SECTIONS",
+          "msg": "2 vs 1 top-level sections (archetype: numbered.teaser-container > numbered.cards-container; sibling: teaser-container) — a different template family or an extra/missing section"
+        },
+        {
+          "kind": "MISSING",
+          "probe": "cards",
+          "msg": "\".cards\" matches 1 on the archetype, 0 on the sibling"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "teaser-container",
+            "h": 490
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "ビジネス向けFrescopa"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/jp/subscription",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "MYBARISTA SUBSCRIPTION 探検、贅沢、そして便利さ Get fresh coffee deliver"
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "あなたのフレーバープロファイルを明らかにします。 あなたの好みに基づいていくつかの質問に答え、あなたのフレーバープロファ"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/variations/subscription-var1",
+      "findings": [
+        {
+          "kind": "SECTION HEIGHTS",
+          "msg": "numbered.cards-container 1237→925"
+        },
+        {
+          "kind": "PROBE",
+          "probe": "cards",
+          "msg": "rect{h 1197 → 885}"
+        }
+      ],
+      "raw": {
+        "sections": [
+          {
+            "label": "teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 925
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "MYBARISTA SUBSCRIPTION The world's finest coffees delivered "
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 885
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Uncover your flavor profile. Simply answer a few questions b"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "numbered.teaser-container",
+            "h": 490
+          },
+          {
+            "label": "numbered.cards-container",
+            "h": 1237
+          }
+        ],
+        "probes": {
+          "teaser": {
+            "sel": ".teaser",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1360,
+                "h": 490
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "12px",
+              "heading": "h3 baskerville 56px/56px 400 rgb(255, 255, 255)",
+              "image": {
+                "w": 1360,
+                "h": 490
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "MYBARISTA SUBSCRIPTION The world's finest coffees delivered "
+          },
+          "cards": {
+            "sel": ".cards",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1180,
+                "h": 1197
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": "h3 baskerville 48px/42px 400 rgb(88, 24, 29)",
+              "image": {
+                "w": 468,
+                "h": 351
+              },
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": "Uncover your flavor profile. Simply answer a few questions b"
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 12,
+    "varying": 7,
+    "probesVarying": [
+      "SECTIONS",
+      "cards",
+      "teaser",
+      "SECTION HEIGHTS"
+    ]
+  }
+}

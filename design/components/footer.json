@@ -1,0 +1,74 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "footer",
+  "title": "Footer",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Beige band: brand column and five link columns on one row from 900px, stacked below; legal row at the bottom."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "brand",
+      "selector": ".site-footer-brand",
+      "description": "Logo, company name (h6), tagline and address from the first /footer section's default content."
+    },
+    {
+      "part": "logo",
+      "selector": ".site-footer-logo",
+      "description": "The first paragraph when it is a lone link (the logo)."
+    },
+    {
+      "part": "columns",
+      "selector": ".site-footer-col",
+      "repeats": true,
+      "description": "One column per cell of the authored columns block (h6 + list)."
+    },
+    {
+      "part": "legal",
+      "selector": ".site-footer-bottom-row",
+      "description": "Second /footer section: copyright and the legal links line."
+    }
+  ],
+  "properties": [
+    {
+      "name": "logo",
+      "type": "link",
+      "part": "logo",
+      "description": "A link to the locale home wrapping the :frescopa_logo: icon."
+    },
+    {
+      "name": "brand",
+      "type": "richtext",
+      "part": "brand",
+      "description": "Company name (h6), tagline (italic) and address paragraph."
+    },
+    {
+      "name": "columns",
+      "type": "list",
+      "of": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": true,
+          "description": "Column title (h6)."
+        },
+        {
+          "name": "items",
+          "type": "richtext",
+          "description": "Bulleted list of items or links."
+        }
+      ],
+      "required": true,
+      "part": "columns",
+      "description": "A columns block, one cell per column: an h6 heading and a bulleted list of items or links."
+    },
+    {
+      "name": "legal",
+      "type": "richtext",
+      "part": "legal",
+      "description": "Section 2: the copyright paragraph and the legal links paragraph."
+    }
+  ]
+}

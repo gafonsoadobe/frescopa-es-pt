@@ -1,0 +1,2429 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-23T05:17:46.881Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/es-quiz/live-snapshot.json",
+   "capturedAt": "2026-12-23T02:43:47.758Z",
+   "contentHash": "sha256:0f4f3ac0cab738498d71d9a76dad8cba0c4d201e4e16c9216cf033b249a7dda6"
+  }
+ },
+ "origin": {
+  "url": "https://frescopa.coffee/es/quiz",
+  "at": "2026-12-23T02:43:47.758Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 3893,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav#nav > div.nav-hamburger > button",
+    "x": 24,
+    "y": 24,
+    "w": 20,
+    "h": 22,
+    "n": 12,
+    "text": "open navigation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 60,
+    "y": 34,
+    "w": 96,
+    "h": 21,
+    "n": 17,
+    "text": "home - frescopa",
+    "href": "/es/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 60,
+    "y": 16,
+    "w": 128,
+    "h": 35,
+    "n": 19,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.minicart-wrapper.nav-tools-wrapper > button.nav-cart-button",
+    "x": 204,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 37,
+    "text": "cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.search-wrapper.nav-tools-wrapper > button.nav-search-button",
+    "x": 260,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 40,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.dropdown-wrapper.nav-tools-wrapper > button.nav-dropdown-button",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 46,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.dropdown-wrapper.nav-tools-wrapper > button.nav-dropdown-button",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 46,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.background > picture > img",
+    "x": 24,
+    "y": 100,
+    "w": 312,
+    "h": 490,
+    "n": 96,
+    "text": "",
+    "file": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.foreground > div.text > div.eyebrow",
+    "x": 64,
+    "y": 170,
+    "w": 232,
+    "h": 16,
+    "n": 99,
+    "text": "MYBARISTA COFFEE QUIZ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div.title > h3#danos-el-flaco-o-el-breve-en-tu-café",
+    "x": 64,
+    "y": 186,
+    "w": 232,
+    "h": 200,
+    "n": 101,
+    "level": 3,
+    "text": "danos el flaco (o el breve) en tu café."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.quiz-inner-container.step-0 > h2",
+    "x": 38,
+    "y": 677,
+    "w": 283,
+    "h": 208,
+    "n": 108,
+    "level": 2,
+    "text": "where would you choose to enjoy your favourite coffee???"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button",
+    "x": 38,
+    "y": 958,
+    "w": 283,
+    "h": 276,
+    "n": 110,
+    "text": "with your toes in the sand...."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 974,
+    "w": 267,
+    "h": 200,
+    "n": 112,
+    "text": "with your toes in the sand....",
+    "file": "AdobeStock_301744771"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button",
+    "x": 38,
+    "y": 1288,
+    "w": 283,
+    "h": 276,
+    "n": 114,
+    "text": "watching the sunrise."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 1304,
+    "w": 267,
+    "h": 200,
+    "n": 116,
+    "text": "watching the sunrise.",
+    "file": "AdobeStock_269475201"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button",
+    "x": 38,
+    "y": 1619,
+    "w": 283,
+    "h": 276,
+    "n": 118,
+    "text": "in a rustic villa abroad."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 1635,
+    "w": 267,
+    "h": 200,
+    "n": 120,
+    "text": "in a rustic villa abroad.",
+    "file": "AdobeStock_229550022"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button",
+    "x": 38,
+    "y": 1949,
+    "w": 283,
+    "h": 276,
+    "n": 122,
+    "text": "cozied up in a cabin."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 1965,
+    "w": 267,
+    "h": 200,
+    "n": 124,
+    "text": "cozied up in a cabin.",
+    "file": "AdobeStock_249790077"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.quiz-inner-container.step-0 > div.quiz-progress",
+    "x": 122,
+    "y": 2340,
+    "w": 117,
+    "h": 24,
+    "n": 126,
+    "text": "Question 1 of 4"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p.button-container > a.button",
+    "x": 24,
+    "y": 2491,
+    "w": 150,
+    "h": 15,
+    "n": 133,
+    "text": "home - frescopa",
+    "href": "/es/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.button > span.icon.icon-frescopa_logo > img",
+    "x": 24,
+    "y": 2462,
+    "w": 150,
+    "h": 41,
+    "n": 135,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.columns-container > div.default-content-wrapper > h6#fréscopa-café--té",
+    "x": 24,
+    "y": 2511,
+    "w": 312,
+    "h": 24,
+    "n": 136,
+    "level": 6,
+    "text": "fréscopa café & té"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > em",
+    "x": 24,
+    "y": 2543,
+    "w": 139,
+    "h": 15,
+    "n": 138,
+    "text": "Sonríe una taza a la vez."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.columns-container > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 2573,
+    "w": 312,
+    "h": 72,
+    "n": 139,
+    "text": "3900 Adobe Way, Lehi, UT 84043 (385) 345-0000"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 24,
+    "y": 2601,
+    "w": 123,
+    "h": 15,
+    "n": 141,
+    "text": "info@frescopa.café",
+    "href": "info@frescopa.coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#máquinas",
+    "x": 24,
+    "y": 2667,
+    "w": 312,
+    "h": 24,
+    "n": 147,
+    "level": 6,
+    "text": "máquinas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 2698,
+    "w": 312,
+    "h": 20,
+    "n": 149,
+    "text": "Máquinas de espresso"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 2728,
+    "w": 312,
+    "h": 20,
+    "n": 150,
+    "text": "Fréscopa Mayor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 2758,
+    "w": 312,
+    "h": 20,
+    "n": 151,
+    "text": "Fréscopa Menor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 2788,
+    "w": 312,
+    "h": 20,
+    "n": 152,
+    "text": "Cafeteras Autodrip"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 2818,
+    "w": 312,
+    "h": 20,
+    "n": 153,
+    "text": "Molinillos de café"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#café",
+    "x": 24,
+    "y": 2892,
+    "w": 312,
+    "h": 24,
+    "n": 155,
+    "level": 6,
+    "text": "café"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2925,
+    "w": 93,
+    "h": 15,
+    "n": 158,
+    "text": "café en bolsas",
+    "href": "/es/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2955,
+    "w": 108,
+    "h": 15,
+    "n": 160,
+    "text": "cápsulas de café",
+    "href": "/es/coffee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 2983,
+    "w": 312,
+    "h": 20,
+    "n": 161,
+    "text": "Buscar un minorista"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3013,
+    "w": 312,
+    "h": 20,
+    "n": 162,
+    "text": "Afiliado de Fréscopa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#té",
+    "x": 24,
+    "y": 3087,
+    "w": 312,
+    "h": 24,
+    "n": 164,
+    "level": 6,
+    "text": "té"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3118,
+    "w": 312,
+    "h": 20,
+    "n": 166,
+    "text": "Hoja suelta"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3148,
+    "w": 312,
+    "h": 20,
+    "n": 167,
+    "text": "Vainas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3178,
+    "w": 312,
+    "h": 20,
+    "n": 168,
+    "text": "Paquetes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#accesorios",
+    "x": 24,
+    "y": 3252,
+    "w": 312,
+    "h": 24,
+    "n": 170,
+    "level": 6,
+    "text": "accesorios"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3283,
+    "w": 312,
+    "h": 20,
+    "n": 172,
+    "text": "Piezas de repuesto"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3313,
+    "w": 312,
+    "h": 20,
+    "n": 173,
+    "text": "Tazas y tazas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3343,
+    "w": 312,
+    "h": 20,
+    "n": 174,
+    "text": "Tazas de viaje"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3373,
+    "w": 312,
+    "h": 20,
+    "n": 175,
+    "text": "Hervidores y jarras"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3403,
+    "w": 312,
+    "h": 20,
+    "n": 176,
+    "text": "Carrafas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#sobre-fréscopa",
+    "x": 24,
+    "y": 3476,
+    "w": 312,
+    "h": 24,
+    "n": 178,
+    "level": 6,
+    "text": "sobre fréscopa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3509,
+    "w": 95,
+    "h": 15,
+    "n": 181,
+    "text": "sobre nosotros",
+    "href": "/es/about-us.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 3537,
+    "w": 312,
+    "h": 20,
+    "n": 182,
+    "text": "Apoyo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3569,
+    "w": 126,
+    "h": 15,
+    "n": 184,
+    "text": "buscar un minorista",
+    "href": "/es/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3599,
+    "w": 116,
+    "h": 15,
+    "n": 186,
+    "text": "empresa fréscopa",
+    "href": "/business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3629,
+    "w": 89,
+    "h": 15,
+    "n": 188,
+    "text": "sostenibilidad",
+    "href": "/es/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3659,
+    "w": 28,
+    "h": 15,
+    "n": 190,
+    "text": "blog",
+    "href": "/es/blog.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 3739,
+    "w": 86,
+    "h": 120,
+    "n": 193,
+    "text": "© Fréscopa, Inc. Todos los derechos reservados."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section > div.default-content-wrapper > p",
+    "x": 110,
+    "y": 3739,
+    "w": 226,
+    "h": 120,
+    "n": 194,
+    "text": "Términos de uso | Política de privacidad | Aviso de cookies | Diversidad e inclu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 44,
+    "controls": 19,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--d83ff13f--aemcoder.aem.page/es/quiz",
+  "at": "2026-12-23T05:17:46.820Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3893,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav#nav > button.nav-hamburger",
+    "x": 24,
+    "y": 24,
+    "w": 20,
+    "h": 22,
+    "text": "open navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav#nav > button.nav-hamburger",
+    "x": 24,
+    "y": 24,
+    "w": 20,
+    "h": 22,
+    "label": "open navigation",
+    "value": "open navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a",
+    "x": 60,
+    "y": 16,
+    "w": 128,
+    "h": 38,
+    "text": "home - frescopa",
+    "href": "/es/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 60,
+    "y": 16,
+    "w": 128,
+    "h": 35,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-cart",
+    "x": 204,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "text": "cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-search",
+    "x": 260,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-search",
+    "x": 260,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-account",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-account",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-media > picture > img",
+    "x": 24,
+    "y": 100,
+    "w": 312,
+    "h": 490,
+    "text": "",
+    "file": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > div.teaser-eyebrow > p",
+    "x": 64,
+    "y": 170,
+    "w": 232,
+    "h": 16,
+    "text": "MYBARISTA COFFEE QUIZ"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > div.teaser-title > h3#danos-el-flaco-o-el-breve-en-tu-café",
+    "x": 64,
+    "y": 186,
+    "w": 232,
+    "h": 200,
+    "level": 3,
+    "text": "danos el flaco (o el breve) en tu café."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz.block > div.quiz-inner-container.step-0 > h2",
+    "x": 38,
+    "y": 677,
+    "w": 283,
+    "h": 208,
+    "level": 2,
+    "text": "where would you choose to enjoy your favourite coffee???"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button.quiz-option",
+    "x": 38,
+    "y": 958,
+    "w": 283,
+    "h": 276,
+    "text": "with your toes in the sand...."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button.quiz-option > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 974,
+    "w": 267,
+    "h": 200,
+    "text": "with your toes in the sand....",
+    "file": "AdobeStock_301744771"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button.quiz-option",
+    "x": 38,
+    "y": 1288,
+    "w": 283,
+    "h": 276,
+    "text": "watching the sunrise."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button.quiz-option > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 1304,
+    "w": 267,
+    "h": 200,
+    "text": "watching the sunrise.",
+    "file": "AdobeStock_269475201"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button.quiz-option",
+    "x": 38,
+    "y": 1619,
+    "w": 283,
+    "h": 276,
+    "text": "in a rustic villa abroad."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button.quiz-option > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 1635,
+    "w": 267,
+    "h": 200,
+    "text": "in a rustic villa abroad.",
+    "file": "AdobeStock_229550022"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz-inner-container.step-0 > div.quiz-options > button.quiz-option",
+    "x": 38,
+    "y": 1949,
+    "w": 283,
+    "h": 276,
+    "text": "cozied up in a cabin."
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "button.quiz-option > div.quiz-option-img-wrapper-cover > img",
+    "x": 46,
+    "y": 1965,
+    "w": 267,
+    "h": 200,
+    "text": "cozied up in a cabin.",
+    "file": "AdobeStock_249790077"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.quiz.block > div.quiz-inner-container.step-0 > div.quiz-progress",
+    "x": 122,
+    "y": 2340,
+    "w": 117,
+    "h": 24,
+    "text": "Question 1 of 4"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 2462,
+    "w": 150,
+    "h": 49,
+    "text": "home - frescopa",
+    "href": "/es/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 24,
+    "y": 2462,
+    "w": 150,
+    "h": 41,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-brand > h6#fréscopa-café--té",
+    "x": 24,
+    "y": 2511,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "fréscopa café & té"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-brand > p > em",
+    "x": 24,
+    "y": 2543,
+    "w": 139,
+    "h": 15,
+    "text": "Sonríe una taza a la vez."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-brand > p",
+    "x": 24,
+    "y": 2573,
+    "w": 312,
+    "h": 72,
+    "text": "3900 Adobe Way, Lehi, UT 84043 (385) 345-0000"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-brand > p > a",
+    "x": 24,
+    "y": 2601,
+    "w": 123,
+    "h": 15,
+    "text": "info@frescopa.café",
+    "href": "info@frescopa.coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#máquinas",
+    "x": 24,
+    "y": 2667,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "máquinas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 2698,
+    "w": 312,
+    "h": 20,
+    "text": "Máquinas de espresso"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 2728,
+    "w": 312,
+    "h": 20,
+    "text": "Fréscopa Mayor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 2758,
+    "w": 312,
+    "h": 20,
+    "text": "Fréscopa Menor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 2788,
+    "w": 312,
+    "h": 20,
+    "text": "Cafeteras Autodrip"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 2818,
+    "w": 312,
+    "h": 20,
+    "text": "Molinillos de café"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#café",
+    "x": 24,
+    "y": 2892,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "café"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2925,
+    "w": 93,
+    "h": 15,
+    "text": "café en bolsas",
+    "href": "/es/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 2955,
+    "w": 108,
+    "h": 15,
+    "text": "cápsulas de café",
+    "href": "/es/coffee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 2983,
+    "w": 312,
+    "h": 20,
+    "text": "Buscar un minorista"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3013,
+    "w": 312,
+    "h": 20,
+    "text": "Afiliado de Fréscopa"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#té",
+    "x": 24,
+    "y": 3087,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "té"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3118,
+    "w": 312,
+    "h": 20,
+    "text": "Hoja suelta"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3148,
+    "w": 312,
+    "h": 20,
+    "text": "Vainas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3178,
+    "w": 312,
+    "h": 20,
+    "text": "Paquetes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#accesorios",
+    "x": 24,
+    "y": 3252,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "accesorios"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3283,
+    "w": 312,
+    "h": 20,
+    "text": "Piezas de repuesto"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3313,
+    "w": 312,
+    "h": 20,
+    "text": "Tazas y tazas"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3343,
+    "w": 312,
+    "h": 20,
+    "text": "Tazas de viaje"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3373,
+    "w": 312,
+    "h": 20,
+    "text": "Hervidores y jarras"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3403,
+    "w": 312,
+    "h": 20,
+    "text": "Carrafas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#sobre-fréscopa",
+    "x": 24,
+    "y": 3476,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "sobre fréscopa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3509,
+    "w": 95,
+    "h": 15,
+    "text": "sobre nosotros",
+    "href": "/es/about-us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 3537,
+    "w": 312,
+    "h": 20,
+    "text": "Apoyo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3569,
+    "w": 126,
+    "h": 15,
+    "text": "buscar un minorista",
+    "href": "/es/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3599,
+    "w": 116,
+    "h": 15,
+    "text": "empresa fréscopa",
+    "href": "/business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3629,
+    "w": 89,
+    "h": 15,
+    "text": "sostenibilidad",
+    "href": "/es/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 3659,
+    "w": 28,
+    "h": 15,
+    "text": "blog",
+    "href": "/es/blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-bottom > div.site-footer-bottom-row > p",
+    "x": 24,
+    "y": 3739,
+    "w": 86,
+    "h": 120,
+    "text": "© Fréscopa, Inc. Todos los derechos reservados."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-bottom > div.site-footer-bottom-row > p",
+    "x": 110,
+    "y": 3739,
+    "w": 226,
+    "h": 120,
+    "text": "Términos de uso | Política de privacidad | Aviso de cookies | Diversidad e inclu"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 44,
+    "controls": 19,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "danos el flaco (o el breve) en tu café.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "where would you choose to enjoy your favourite coffee???",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 4,
+    "text": 1,
+    "image": 4
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 4,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 64,
+    "y": 171,
+    "w": 163,
+    "h": 14
+   },
+   {
+    "x": 64,
+    "y": 181,
+    "w": 190,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 231,
+    "w": 219,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 281,
+    "w": 202,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 331,
+    "w": 159,
+    "h": 60
+   },
+   {
+    "x": 40,
+    "y": 683,
+    "w": 280,
+    "h": 40
+   },
+   {
+    "x": 56,
+    "y": 735,
+    "w": 248,
+    "h": 40
+   },
+   {
+    "x": 67,
+    "y": 787,
+    "w": 225,
+    "h": 40
+   },
+   {
+    "x": 105,
+    "y": 839,
+    "w": 150,
+    "h": 40
+   },
+   {
+    "x": 123,
+    "y": 1200,
+    "w": 115,
+    "h": 11
+   },
+   {
+    "x": 137,
+    "y": 1531,
+    "w": 86,
+    "h": 11
+   },
+   {
+    "x": 134,
+    "y": 1861,
+    "w": 92,
+    "h": 11
+   },
+   {
+    "x": 138,
+    "y": 2191,
+    "w": 85,
+    "h": 11
+   },
+   {
+    "x": 122,
+    "y": 2342,
+    "w": 117,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2514,
+    "w": 141,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2543,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2577,
+    "w": 188,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2601,
+    "w": 123,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2625,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2670,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2700,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2730,
+    "w": 101,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2760,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2790,
+    "w": 118,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2820,
+    "w": 112,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2895,
+    "w": 34,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2925,
+    "w": 93,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2955,
+    "w": 108,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2985,
+    "w": 126,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3015,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3090,
+    "w": 18,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3120,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3150,
+    "w": 43,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3180,
+    "w": 59,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3255,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3285,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3315,
+    "w": 86,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3345,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3375,
+    "w": 118,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3405,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3479,
+    "w": 113,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3509,
+    "w": 95,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3539,
+    "w": 39,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3569,
+    "w": 126,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3599,
+    "w": 116,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3629,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3659,
+    "w": 28,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3743,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3767,
+    "w": 80,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3791,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3815,
+    "w": 67,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3743,
+    "w": 176,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3767,
+    "w": 180,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3791,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3815,
+    "w": 207,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3839,
+    "w": 25,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 64,
+    "y": 171,
+    "w": 163,
+    "h": 14
+   },
+   {
+    "x": 64,
+    "y": 181,
+    "w": 190,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 231,
+    "w": 219,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 281,
+    "w": 202,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 331,
+    "w": 159,
+    "h": 60
+   },
+   {
+    "x": 40,
+    "y": 683,
+    "w": 280,
+    "h": 40
+   },
+   {
+    "x": 56,
+    "y": 735,
+    "w": 248,
+    "h": 40
+   },
+   {
+    "x": 67,
+    "y": 787,
+    "w": 225,
+    "h": 40
+   },
+   {
+    "x": 105,
+    "y": 839,
+    "w": 150,
+    "h": 40
+   },
+   {
+    "x": 123,
+    "y": 1200,
+    "w": 115,
+    "h": 11
+   },
+   {
+    "x": 137,
+    "y": 1531,
+    "w": 86,
+    "h": 11
+   },
+   {
+    "x": 134,
+    "y": 1861,
+    "w": 92,
+    "h": 11
+   },
+   {
+    "x": 138,
+    "y": 2191,
+    "w": 85,
+    "h": 11
+   },
+   {
+    "x": 122,
+    "y": 2342,
+    "w": 117,
+    "h": 19
+   },
+   {
+    "x": 24,
+    "y": 2514,
+    "w": 141,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2543,
+    "w": 139,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2577,
+    "w": 188,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2601,
+    "w": 123,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2625,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2670,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2700,
+    "w": 142,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2730,
+    "w": 101,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2760,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2790,
+    "w": 118,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2820,
+    "w": 112,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2895,
+    "w": 34,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2925,
+    "w": 93,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2955,
+    "w": 108,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 2985,
+    "w": 126,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3015,
+    "w": 130,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3090,
+    "w": 18,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3120,
+    "w": 71,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3150,
+    "w": 43,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3180,
+    "w": 59,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3255,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3285,
+    "w": 120,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3315,
+    "w": 86,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3345,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3375,
+    "w": 118,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3405,
+    "w": 54,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3479,
+    "w": 113,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3509,
+    "w": 95,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3539,
+    "w": 39,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3569,
+    "w": 126,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3599,
+    "w": 116,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3629,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3659,
+    "w": 28,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3743,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3767,
+    "w": 80,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3791,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 3815,
+    "w": 67,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3743,
+    "w": 176,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3767,
+    "w": 180,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3791,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3815,
+    "w": 207,
+    "h": 15
+   },
+   {
+    "x": 110,
+    "y": 3839,
+    "w": 25,
+    "h": 15
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "es-signup",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-d00b398"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "06b657037bfe",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frescopa - Café, Té y Accesorios",
+    "description": "",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa - Café, Té y Accesorios",
+    "description": "",
+    "url": "https://frescopa.coffee/es/signup"
+  },
+  "migratedAt": "2026-12-23T03:05:39Z",
+  "designSha": "c7c8a30b67cc",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "33266d6c9d6e",
+  "sourceProposedSha": "9d4f3ca66c94",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-form/cd-es-signup.txt); verbatim source cells + source form definition; store-locator text as default content logged",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /es/signup)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "block-to-default-content",
+      "source": "store-locator block with one text row (source block throws reading 4 <p>s; text left as authored)",
+      "target": "default-content <p> with the same text",
+      "reason": "the shared store-locator block (locations unit) builds its panel+map from any text row; foundation request filed to leave a <4-row block as authored"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fes%2Fsignup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es/signup/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "es/signup/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,293 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-12-23T01:55:39.223Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-23T01:55:42.994Z",
+  "blocks": [
+    {
+      "id": "candidate-05608fa",
+      "label": "candidate-05608fa",
+      "kind": "module",
+      "signature": "module:candidate-05608fa",
+      "source": null,
+      "usedByTemplates": [
+        "machines"
+      ],
+      "usedByPages": [
+        "en-drafts-jalagari-machines",
+        "en-machines",
+        "es-machines",
+        "fr-machines",
+        "jp-machines",
+        "machines",
+        "variations-machines"
+      ],
+      "instanceCount": 7,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "sticky-cta",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-73b2cc0",
+      "label": "candidate-73b2cc0",
+      "kind": "module",
+      "signature": "module:candidate-73b2cc0",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "locations"
+      ],
+      "usedByPages": [
+        "en-locations",
+        "es-locations",
+        "fr-locations",
+        "index",
+        "jp-locations",
+        "locations"
+      ],
+      "instanceCount": 6,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "store-locator",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-98362e3",
+      "label": "candidate-98362e3",
+      "kind": "module",
+      "signature": "module:candidate-98362e3",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "offer",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-a4402e7",
+      "label": "candidate-a4402e7",
+      "kind": "module",
+      "signature": "module:candidate-a4402e7",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "reward",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-aa7debd",
+      "label": "candidate-aa7debd",
+      "kind": "module",
+      "signature": "module:candidate-aa7debd",
+      "source": null,
+      "usedByTemplates": [
+        "coffee",
+        "machines"
+      ],
+      "usedByPages": [
+        "coffee",
+        "en-drafts-jalagari-machines",
+        "en-machines",
+        "es-machines",
+        "fr-machines",
+        "jp-machines",
+        "machines",
+        "variations-machines"
+      ],
+      "instanceCount": 8,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "product-list-page-custom",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-c2b4fe1",
+      "label": "candidate-c2b4fe1",
+      "kind": "module",
+      "signature": "module:candidate-c2b4fe1",
+      "source": null,
+      "usedByTemplates": [
+        "coffee",
+        "contact-us",
+        "index",
+        "machines",
+        "subscription",
+        "sustainability"
+      ],
+      "usedByPages": [
+        "coffee",
+        "contact-us",
+        "en-drafts-jalagari-machines",
+        "en-machines",
+        "es-machines",
+        "es-sustainability",
+        "fr-machines",
+        "fr-sustainability",
+        "index",
+        "jp-machines",
+        "jp-sustainability",
+        "machines",
+        "subscription",
+        "sustainability",
+        "variations-machines"
+      ],
+      "instanceCount": 15,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "teaser",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-c7f7f02",
+      "label": "candidate-c7f7f02",
+      "kind": "module",
+      "signature": "module:candidate-c7f7f02",
+      "source": null,
+      "usedByTemplates": [
+        "en-products"
+      ],
+      "usedByPages": [
+        "en-products"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "product-list-page",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-c8d3756",
+      "label": "candidate-c8d3756",
+      "kind": "module",
+      "signature": "module:candidate-c8d3756",
+      "source": null,
+      "usedByTemplates": [
+        "index",
+        "subscription",
+        "sustainability"
+      ],
+      "usedByPages": [
+        "es-sustainability",
+        "fr-sustainability",
+        "index",
+        "jp-sustainability",
+        "subscription",
+        "sustainability"
+      ],
+      "instanceCount": 6,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-d00b398",
+      "label": "candidate-d00b398",
+      "kind": "module",
+      "signature": "module:candidate-d00b398",
+      "source": null,
+      "usedByTemplates": [
+        "contact-us",
+        "machines"
+      ],
+      "usedByPages": [
+        "contact-us",
+        "en-drafts-jalagari-machines",
+        "en-machines",
+        "es-machines",
+        "fr-machines",
+        "jp-machines",
+        "machines",
+        "variations-machines"
+      ],
+      "instanceCount": 8,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "form",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-d501d3e",
+      "label": "candidate-d501d3e",
+      "kind": "module",
+      "signature": "module:candidate-d501d3e",
+      "source": null,
+      "usedByTemplates": [
+        "quiz"
+      ],
+      "usedByPages": [
+        "es-quiz",
+        "fr-quiz",
+        "jp-quiz",
+        "quiz"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "quiz",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "candidate-ffbaf58",
+      "label": "candidate-ffbaf58",
+      "kind": "module",
+      "signature": "module:candidate-ffbaf58",
+      "source": null,
+      "usedByTemplates": [
+        "sustainability"
+      ],
+      "usedByPages": [
+        "es-sustainability",
+        "fr-sustainability",
+        "jp-sustainability",
+        "sustainability"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": "video",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

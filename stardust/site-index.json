@@ -1,0 +1,1978 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-23T06:50:21.476Z"
+  },
+  "pages": [
+    {
+      "path": "/about-us",
+      "slug": "about-us",
+      "file": "content/about-us.html",
+      "blocks": []
+    },
+    {
+      "path": "/accessories",
+      "slug": "accessories",
+      "file": "content/accessories.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-black",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/business",
+      "slug": "business",
+      "file": "content/business.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/coffee",
+      "slug": "coffee",
+      "file": "content/coffee.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-red",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "dm-scene7-template",
+          "variants": []
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "article",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/contact-us",
+      "slug": "contact-us",
+      "file": "content/contact-us.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+      "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "file": "content/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/1-cup",
+      "slug": "content-dam-frescopa-en-quiz-1-cup",
+      "file": "content/content/dam/frescopa/en/quiz/1-cup.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/2-cups",
+      "slug": "content-dam-frescopa-en-quiz-2-cups",
+      "file": "content/content/dam/frescopa/en/quiz/2-cups.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/3-4-cups",
+      "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+      "file": "content/content/dam/frescopa/en/quiz/3-4-cups.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/5-cups",
+      "slug": "content-dam-frescopa-en-quiz-5-cups",
+      "file": "content/content/dam/frescopa/en/quiz/5-cups.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/beach",
+      "slug": "content-dam-frescopa-en-quiz-beach",
+      "file": "content/content/dam/frescopa/en/quiz/beach.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/cabin",
+      "slug": "content-dam-frescopa-en-quiz-cabin",
+      "file": "content/content/dam/frescopa/en/quiz/cabin.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/coffee-profile",
+      "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+      "file": "content/content/dam/frescopa/en/quiz/coffee-profile.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/feel-type",
+      "slug": "content-dam-frescopa-en-quiz-feel-type",
+      "file": "content/content/dam/frescopa/en/quiz/feel-type.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/flavour-profile",
+      "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+      "file": "content/content/dam/frescopa/en/quiz/flavour-profile.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/flavour-type",
+      "slug": "content-dam-frescopa-en-quiz-flavour-type",
+      "file": "content/content/dam/frescopa/en/quiz/flavour-type.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/roast-type",
+      "slug": "content-dam-frescopa-en-quiz-roast-type",
+      "file": "content/content/dam/frescopa/en/quiz/roast-type.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/dam/frescopa/en/quiz/taste-type",
+      "slug": "content-dam-frescopa-en-quiz-taste-type",
+      "file": "content/content/dam/frescopa/en/quiz/taste-type.html",
+      "blocks": []
+    },
+    {
+      "path": "/content/forms/af/frescopa/enquire",
+      "slug": "content-forms-af-frescopa-enquire",
+      "file": "content/content/forms/af/frescopa/enquire.html",
+      "blocks": [
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/content/frescopa/es/",
+      "slug": "content-frescopa-es",
+      "file": "content/content/frescopa/es/index.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "offer",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "reward",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/coffee",
+      "slug": "en-coffee",
+      "file": "content/en/coffee.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-red",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "article",
+          "variants": []
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/drafts/jalagari/machines",
+      "slug": "en-drafts-jalagari-machines",
+      "file": "content/en/drafts/jalagari/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-blue"
+          ]
+        },
+        {
+          "name": "hero",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": []
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/drafts/jalagari/signup",
+      "slug": "en-drafts-jalagari-signup",
+      "file": "content/en/drafts/jalagari/signup.html",
+      "blocks": [
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/drafts/jalagari/signup1",
+      "slug": "en-drafts-jalagari-signup1",
+      "file": "content/en/drafts/jalagari/signup1.html",
+      "blocks": [
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/",
+      "slug": "en",
+      "file": "content/en/index.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "offer",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "reward",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/en/locations/locationslist",
+      "slug": "en-locations-locationslist",
+      "file": "content/en/locations/locationslist.html",
+      "blocks": []
+    },
+    {
+      "path": "/en/locations",
+      "slug": "en-locations",
+      "file": "content/en/locations.html",
+      "blocks": [
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/machines",
+      "slug": "en-machines",
+      "file": "content/en/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-blue"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/products",
+      "slug": "en-products",
+      "file": "content/en/products.html",
+      "blocks": [
+        {
+          "name": "product-list-page",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/subscription",
+      "slug": "en-subscription",
+      "file": "content/en/subscription.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/en/tea",
+      "slug": "en-tea",
+      "file": "content/en/tea.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/accessories",
+      "slug": "es-accessories",
+      "file": "content/es/accessories.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-black",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/business",
+      "slug": "es-business",
+      "file": "content/es/business.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/es/coffee",
+      "slug": "es-coffee",
+      "file": "content/es/coffee.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-red",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "article",
+          "variants": []
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/contact-us",
+      "slug": "es-contact-us",
+      "file": "content/es/contact-us.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/footer",
+      "slug": "es-footer",
+      "file": "content/es/footer.html",
+      "blocks": [
+        {
+          "name": "columns",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/",
+      "slug": "es",
+      "file": "content/es/index.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "offer",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "reward",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/es/locations",
+      "slug": "es-locations",
+      "file": "content/es/locations.html",
+      "blocks": [
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/machines",
+      "slug": "es-machines",
+      "file": "content/es/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-blue"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/nav",
+      "slug": "es-nav",
+      "file": "content/es/nav.html",
+      "blocks": []
+    },
+    {
+      "path": "/es/placeholders",
+      "slug": "es-placeholders",
+      "file": "content/es/placeholders.html",
+      "blocks": []
+    },
+    {
+      "path": "/es/products/default/metadata",
+      "slug": "es-products-default-metadata",
+      "file": "content/es/products/default/metadata.html",
+      "blocks": []
+    },
+    {
+      "path": "/es/products",
+      "slug": "es-products",
+      "file": "content/es/products.html",
+      "blocks": [
+        {
+          "name": "product-list-page",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/quiz",
+      "slug": "es-quiz",
+      "file": "content/es/quiz.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        },
+        {
+          "name": "quiz",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/search",
+      "slug": "es-search",
+      "file": "content/es/search.html",
+      "blocks": []
+    },
+    {
+      "path": "/es/signup",
+      "slug": "es-signup",
+      "file": "content/es/signup.html",
+      "blocks": [
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/subscription",
+      "slug": "es-subscription",
+      "file": "content/es/subscription.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/es/sustainability",
+      "slug": "es-sustainability",
+      "file": "content/es/sustainability.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "video",
+          "variants": [
+            "inline"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/es/tea",
+      "slug": "es-tea",
+      "file": "content/es/tea.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/experiments/value-prop-headline-test/challenger-1",
+      "slug": "experiments-value-prop-headline-test-challenger-1",
+      "file": "content/experiments/value-prop-headline-test/challenger-1.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/footer",
+      "slug": "footer",
+      "file": "content/footer.html",
+      "blocks": [
+        {
+          "name": "columns",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/accessories",
+      "slug": "fr-accessories",
+      "file": "content/fr/accessories.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-black",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/business",
+      "slug": "fr-business",
+      "file": "content/fr/business.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/fr/coffee",
+      "slug": "fr-coffee",
+      "file": "content/fr/coffee.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-red",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "article",
+          "variants": []
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/contact-us",
+      "slug": "fr-contact-us",
+      "file": "content/fr/contact-us.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/footer",
+      "slug": "fr-footer",
+      "file": "content/fr/footer.html",
+      "blocks": [
+        {
+          "name": "columns",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/",
+      "slug": "fr",
+      "file": "content/fr/index.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "offer",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "reward",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/fr/locations",
+      "slug": "fr-locations",
+      "file": "content/fr/locations.html",
+      "blocks": [
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/machines",
+      "slug": "fr-machines",
+      "file": "content/fr/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-blue"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/nav",
+      "slug": "fr-nav",
+      "file": "content/fr/nav.html",
+      "blocks": []
+    },
+    {
+      "path": "/fr/placeholders",
+      "slug": "fr-placeholders",
+      "file": "content/fr/placeholders.html",
+      "blocks": []
+    },
+    {
+      "path": "/fr/products",
+      "slug": "fr-products",
+      "file": "content/fr/products.html",
+      "blocks": [
+        {
+          "name": "product-list-page",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/quiz",
+      "slug": "fr-quiz",
+      "file": "content/fr/quiz.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        },
+        {
+          "name": "quiz",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/search",
+      "slug": "fr-search",
+      "file": "content/fr/search.html",
+      "blocks": []
+    },
+    {
+      "path": "/fr/signup",
+      "slug": "fr-signup",
+      "file": "content/fr/signup.html",
+      "blocks": [
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/subscription",
+      "slug": "fr-subscription",
+      "file": "content/fr/subscription.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/fr/sustainability",
+      "slug": "fr-sustainability",
+      "file": "content/fr/sustainability.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "video",
+          "variants": [
+            "inline"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/fr/tea",
+      "slug": "fr-tea",
+      "file": "content/fr/tea.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/",
+      "slug": "index",
+      "file": "content/index.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "offer",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "reward",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/jp/accessories",
+      "slug": "jp-accessories",
+      "file": "content/jp/accessories.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-black",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/business",
+      "slug": "jp-business",
+      "file": "content/jp/business.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/jp/coffee",
+      "slug": "jp-coffee",
+      "file": "content/jp/coffee.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-red",
+            "half-height"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "article",
+          "variants": []
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/contact-us",
+      "slug": "jp-contact-us",
+      "file": "content/jp/contact-us.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/footer",
+      "slug": "jp-footer",
+      "file": "content/jp/footer.html",
+      "blocks": [
+        {
+          "name": "columns",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/",
+      "slug": "jp",
+      "file": "content/jp/index.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "dark",
+            "right",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "offer",
+          "variants": []
+        },
+        {
+          "name": "store-locator",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "reward",
+          "variants": [
+            "light",
+            "left"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/jp/locations",
+      "slug": "jp-locations",
+      "file": "content/jp/locations.html",
+      "blocks": [
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/machines",
+      "slug": "jp-machines",
+      "file": "content/jp/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-blue"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/nav",
+      "slug": "jp-nav",
+      "file": "content/jp/nav.html",
+      "blocks": []
+    },
+    {
+      "path": "/jp/placeholders",
+      "slug": "jp-placeholders",
+      "file": "content/jp/placeholders.html",
+      "blocks": []
+    },
+    {
+      "path": "/jp/products",
+      "slug": "jp-products",
+      "file": "content/jp/products.html",
+      "blocks": [
+        {
+          "name": "product-list-page",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/quiz",
+      "slug": "jp-quiz",
+      "file": "content/jp/quiz.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        },
+        {
+          "name": "quiz",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/search",
+      "slug": "jp-search",
+      "file": "content/jp/search.html",
+      "blocks": []
+    },
+    {
+      "path": "/jp/signup",
+      "slug": "jp-signup",
+      "file": "content/jp/signup.html",
+      "blocks": [
+        {
+          "name": "form",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/subscription",
+      "slug": "jp-subscription",
+      "file": "content/jp/subscription.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/jp/sustainability",
+      "slug": "jp-sustainability",
+      "file": "content/jp/sustainability.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue",
+            "half-height"
+          ]
+        },
+        {
+          "name": "video",
+          "variants": [
+            "inline"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "/jp/tea",
+      "slug": "jp-tea",
+      "file": "content/jp/tea.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "half-height",
+            "frescopa-background-yellow"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/locations/locationlist",
+      "slug": "locations-locationlist",
+      "file": "content/locations/locationlist.html",
+      "blocks": []
+    },
+    {
+      "path": "/locations",
+      "slug": "locations",
+      "file": "content/locations.html",
+      "blocks": [
+        {
+          "name": "store-locator",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/machines",
+      "slug": "machines",
+      "file": "content/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "half-height",
+            "frescopa-background-blue",
+            "left"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": []
+        },
+        {
+          "name": "sticky-cta",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/nav",
+      "slug": "nav",
+      "file": "content/nav.html",
+      "blocks": []
+    },
+    {
+      "path": "/quiz",
+      "slug": "quiz",
+      "file": "content/quiz.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        },
+        {
+          "name": "quiz",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/search",
+      "slug": "search",
+      "file": "content/search.html",
+      "blocks": []
+    },
+    {
+      "path": "/subscription",
+      "slug": "subscription",
+      "file": "content/subscription.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/sustainability",
+      "slug": "sustainability",
+      "file": "content/sustainability.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "frescopa-background-blue"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        },
+        {
+          "name": "video",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/thanks-giving",
+      "slug": "thanks-giving",
+      "file": "content/thanks-giving.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/thanksgiving",
+      "slug": "thanksgiving",
+      "file": "content/thanksgiving.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "left",
+            "light",
+            "bg-spectrum-red-700"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/variations/machines",
+      "slug": "variations-machines",
+      "file": "content/variations/machines.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "half-height",
+            "frescopa-background-blue",
+            "left"
+          ]
+        },
+        {
+          "name": "product-list-page-custom",
+          "variants": []
+        },
+        {
+          "name": "form",
+          "variants": [
+            "narrow"
+          ]
+        },
+        {
+          "name": "sticky-cta",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/variations/subscription-var1",
+      "slug": "variations-subscription-var1",
+      "file": "content/variations/subscription-var1.html",
+      "blocks": [
+        {
+          "name": "teaser",
+          "variants": [
+            "light",
+            "left"
+          ]
+        },
+        {
+          "name": "cards",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [],
+  "blocks": {
+    "article": {
+      "pages": [
+        "/coffee",
+        "/en/coffee",
+        "/es/coffee",
+        "/fr/coffee",
+        "/jp/coffee"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "cards": {
+      "pages": [
+        "/content/frescopa/es/",
+        "/en/",
+        "/en/subscription",
+        "/es/",
+        "/es/subscription",
+        "/experiments/value-prop-headline-test/challenger-1",
+        "/fr/",
+        "/fr/subscription",
+        "/",
+        "/jp/",
+        "/jp/subscription",
+        "/subscription",
+        "/sustainability",
+        "/thanks-giving",
+        "/thanksgiving",
+        "/variations/subscription-var1"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "columns": {
+      "pages": [
+        "/es/footer",
+        "/footer",
+        "/fr/footer",
+        "/jp/footer"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "dm-scene7-template": {
+      "pages": [
+        "/coffee"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "form": {
+      "pages": [
+        "/contact-us",
+        "/content/forms/af/frescopa/enquire",
+        "/en/drafts/jalagari/machines",
+        "/en/drafts/jalagari/signup",
+        "/en/drafts/jalagari/signup1",
+        "/en/machines",
+        "/es/contact-us",
+        "/es/machines",
+        "/es/signup",
+        "/fr/contact-us",
+        "/fr/machines",
+        "/fr/signup",
+        "/jp/contact-us",
+        "/jp/machines",
+        "/jp/signup",
+        "/machines",
+        "/variations/machines"
+      ],
+      "variants": {
+        "narrow": 1
+      },
+      "undocumented": [
+        "narrow"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [
+        "/en/drafts/jalagari/machines"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "offer": {
+      "pages": [
+        "/content/frescopa/es/",
+        "/en/",
+        "/es/",
+        "/fr/",
+        "/",
+        "/jp/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-list-page": {
+      "pages": [
+        "/en/products",
+        "/es/products",
+        "/fr/products",
+        "/jp/products"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "product-list-page-custom": {
+      "pages": [
+        "/accessories",
+        "/coffee",
+        "/en/coffee",
+        "/en/drafts/jalagari/machines",
+        "/en/machines",
+        "/en/tea",
+        "/es/accessories",
+        "/es/coffee",
+        "/es/machines",
+        "/es/tea",
+        "/fr/accessories",
+        "/fr/coffee",
+        "/fr/machines",
+        "/fr/tea",
+        "/jp/accessories",
+        "/jp/coffee",
+        "/jp/machines",
+        "/jp/tea",
+        "/machines",
+        "/variations/machines"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "quiz": {
+      "pages": [
+        "/es/quiz",
+        "/fr/quiz",
+        "/jp/quiz",
+        "/quiz"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "reward": {
+      "pages": [
+        "/content/frescopa/es/",
+        "/en/",
+        "/es/",
+        "/fr/",
+        "/",
+        "/jp/"
+      ],
+      "variants": {
+        "light": 6,
+        "left": 6
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "sticky-cta": {
+      "pages": [
+        "/machines",
+        "/variations/machines"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "store-locator": {
+      "pages": [
+        "/coffee",
+        "/en/coffee",
+        "/en/locations",
+        "/es/coffee",
+        "/es/",
+        "/es/locations",
+        "/fr/coffee",
+        "/fr/",
+        "/fr/locations",
+        "/",
+        "/jp/coffee",
+        "/jp/",
+        "/jp/locations",
+        "/locations"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "teaser": {
+      "pages": [
+        "/accessories",
+        "/business",
+        "/coffee",
+        "/contact-us",
+        "/content/frescopa/es/",
+        "/en/coffee",
+        "/en/drafts/jalagari/machines",
+        "/en/",
+        "/en/machines",
+        "/en/subscription",
+        "/en/tea",
+        "/es/accessories",
+        "/es/business",
+        "/es/coffee",
+        "/es/contact-us",
+        "/es/",
+        "/es/machines",
+        "/es/quiz",
+        "/es/subscription",
+        "/es/sustainability",
+        "/es/tea",
+        "/experiments/value-prop-headline-test/challenger-1",
+        "/fr/accessories",
+        "/fr/business",
+        "/fr/coffee",
+        "/fr/contact-us",
+        "/fr/",
+        "/fr/machines",
+        "/fr/quiz",
+        "/fr/subscription",
+        "/fr/sustainability",
+        "/fr/tea",
+        "/",
+        "/jp/accessories",
+        "/jp/business",
+        "/jp/coffee",
+        "/jp/contact-us",
+        "/jp/",
+        "/jp/machines",
+        "/jp/quiz",
+        "/jp/subscription",
+        "/jp/sustainability",
+        "/jp/tea",
+        "/machines",
+        "/quiz",
+        "/subscription",
+        "/sustainability",
+        "/thanks-giving",
+        "/thanksgiving",
+        "/variations/machines",
+        "/variations/subscription-var1"
+      ],
+      "variants": {
+        "left": 44,
+        "frescopa-background-black": 4,
+        "half-height": 27,
+        "light": 17,
+        "frescopa-background-red": 5,
+        "frescopa-background-blue": 15,
+        "dark": 10,
+        "right": 10,
+        "frescopa-background-yellow": 14,
+        "bg-spectrum-red-700": 8
+      },
+      "undocumented": [
+        "bg-spectrum-red-700",
+        "frescopa-background-black"
+      ],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "video": {
+      "pages": [
+        "/es/sustainability",
+        "/fr/sustainability",
+        "/jp/sustainability",
+        "/sustainability"
+      ],
+      "variants": {
+        "inline": 3
+      },
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": true
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      },
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      }
+    ],
+    "workflows": []
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-23T00:05:59.161Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/coffee",
+      "http://localhost:8792/coffee-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frescopa.coffee/coffee",
+    "http://localhost:8792/coffee-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.appear > main",
+      "isBody": false,
+      "leaves": 24,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.teaser-container > div.teaser-wrapper",
+        "tier": 2,
+        "share": 0.08,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 714,
+        "via": "max-width",
+        "selector": "div.section.teaser-container > div.teaser-wrapper > div.teaser.left > div.foreground",
+        "tier": 4,
+        "share": 0.08,
+        "section": 0,
+        "w1": 714,
+        "maxWidth": "540px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.dm-scene7-template-container > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0.04,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.dm-scene7-template-container > div",
+        "tier": 2,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1340,
+        "via": "fixed",
+        "selector": "div.section.dm-scene7-template-container > div > div.product-list-page-custom.block > div.products",
+        "tier": 4,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1340,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.products > div.list > ol > li",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li > div.picture > a > picture",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 338,
+        "via": "fixed",
+        "selector": "ol > li > div.name > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 338,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol > li > div.description > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.products > div.list > ol > li",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li > div.picture > a > picture",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 310,
+        "via": "fixed",
+        "selector": "ol > li > div.name > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 310,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol > li > div.description > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.products > div.list > ol > li",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li > div.picture > a > picture",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 382,
+        "via": "fixed",
+        "selector": "ol > li > div.name > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 382,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol > li > div.description > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.dm-scene7-template-container > div.dm-scene7-template-wrapper",
+        "tier": 2,
+        "share": 0,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.dm-scene7-template-container > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0.04,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.dm-scene7-template-container > div",
+        "tier": 2,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1340,
+        "via": "fixed",
+        "selector": "div.section.dm-scene7-template-container > div > div.product-list-page-custom.block > div.products",
+        "tier": 4,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1340,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.products > div.list > ol > li",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li > div.picture > a > picture",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 368,
+        "via": "fixed",
+        "selector": "ol > li > div.name > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 368,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol > li > div.description > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.products > div.list > ol > li",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li > div.picture > a > picture",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "fixed",
+        "selector": "ol > li > div.name > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol > li > div.description > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.products > div.list > ol > li",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li > div.picture > a > picture",
+        "tier": 10,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol > li > div.description > a",
+        "tier": 9,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.dm-scene7-template-container > div.article-wrapper",
+        "tier": 2,
+        "share": 0.08,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.appear > main > div.section.teaser-container",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section.teaser-container > div.teaser-wrapper"
+      },
+      {
+        "index": 1,
+        "selector": "body.appear > main > div.section.dm-scene7-template-container",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section.dm-scene7-template-container > div.default-content-wrapper"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 114
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 24,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--teaser > div.section__inner",
+        "tier": 2,
+        "share": 0.08,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 714,
+        "via": "max-width",
+        "selector": "section.section.section--teaser > div.section__inner > div.teaser.teaser--half > div.teaser__content",
+        "tier": 4,
+        "share": 0.08,
+        "section": 0,
+        "w1": 714,
+        "maxWidth": "540px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.04,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1340,
+        "via": "fixed",
+        "selector": "section.section.section--catalog > div.section__inner > div.plp > div.plp__products",
+        "tier": 4,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1340,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.plp > div.plp__products > ol.plp__list > li.product",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li.product > div.product__picture > a > picture",
+        "tier": 9,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 338,
+        "via": "fixed",
+        "selector": "ol.plp__list > li.product > div.product__name > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 338,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol.plp__list > li.product > div.product__description > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.plp > div.plp__products > ol.plp__list > li.product",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li.product > div.product__picture > a > picture",
+        "tier": 9,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 310,
+        "via": "fixed",
+        "selector": "ol.plp__list > li.product > div.product__name > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 310,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol.plp__list > li.product > div.product__description > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.plp > div.plp__products > ol.plp__list > li.product",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li.product > div.product__picture > a > picture",
+        "tier": 9,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 382,
+        "via": "fixed",
+        "selector": "ol.plp__list > li.product > div.product__name > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 382,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol.plp__list > li.product > div.product__description > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.04,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1340,
+        "via": "fixed",
+        "selector": "section.section.section--catalog > div.section__inner > div.plp > div.plp__products",
+        "tier": 4,
+        "share": 0.38,
+        "section": 1,
+        "w1": 1340,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.plp > div.plp__products > ol.plp__list > li.product",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li.product > div.product__picture > a > picture",
+        "tier": 9,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 368,
+        "via": "fixed",
+        "selector": "ol.plp__list > li.product > div.product__name > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 368,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol.plp__list > li.product > div.product__description > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.plp > div.plp__products > ol.plp__list > li.product",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li.product > div.product__picture > a > picture",
+        "tier": 9,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "fixed",
+        "selector": "ol.plp__list > li.product > div.product__name > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol.plp__list > li.product > div.product__description > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 420,
+        "via": "fixed",
+        "selector": "div.plp > div.plp__products > ol.plp__list > li.product",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 420,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 315,
+        "via": "fixed",
+        "selector": "li.product > div.product__picture > a > picture",
+        "tier": 9,
+        "share": 0,
+        "section": 1,
+        "w1": 315,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 340,
+        "via": "max-width",
+        "selector": "ol.plp__list > li.product > div.product__description > a",
+        "tier": 8,
+        "share": 0.04,
+        "section": 1,
+        "w1": 340,
+        "maxWidth": "340px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--catalog > div.section__inner",
+        "tier": 2,
+        "share": 0.08,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > section.section.section--teaser",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--teaser > div.section__inner"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section.section.section--catalog",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--catalog > div.section__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 106
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1424px = build 1424px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/coffee-2560/cap-iter.json"
+}

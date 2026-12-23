@@ -1,0 +1,101 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-23T07:09:18.919Z",
+ "source": "https://frescopa.coffee/",
+ "build": "https://main--d83ff13f--aemcoder.aem.page/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "capped": true,
+ "counts": {
+  "error": 4,
+  "warn": 3,
+  "decided": 0,
+  "classed": 4
+ },
+ "findings": [
+  {
+   "key": "link-href@390 Open navigation [click]",
+   "width": 390,
+   "path": "Open navigation",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "1 link(s) point elsewhere: Tea: /tea → /en/tea"
+  },
+  {
+   "key": "state-missing@390 search [type]",
+   "width": 390,
+   "path": "search",
+   "id": "state-missing",
+   "action": "type",
+   "severity": "error",
+   "detail": "typing \"free\" shows 4 suggestion(s) on the source, none on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "Type-ahead suggestions come from the source's Adobe Commerce catalog service (dynamic-features rows a-commerce-catalog / x-commerce-cart, interim); live catalog calls from the new origin are an owner decision (CORS / allow-list)."
+   }
+  },
+  {
+   "key": "link-href@390 search [submit]",
+   "width": 390,
+   "path": "search",
+   "id": "link-href",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "submits to /search?q={q} on the source, /{q}?q={q} on the build"
+  },
+  {
+   "key": "state-missing@1440 search [type]",
+   "width": 1440,
+   "path": "search",
+   "id": "state-missing",
+   "action": "type",
+   "severity": "error",
+   "detail": "typing \"free\" shows 4 suggestion(s) on the source, none on the build",
+   "classed": {
+    "class": "owner",
+    "reason": "Type-ahead suggestions come from the source's Adobe Commerce catalog service (dynamic-features rows a-commerce-catalog / x-commerce-cart, interim); live catalog calls from the new origin are an owner decision (CORS / allow-list)."
+   }
+  },
+  {
+   "key": "link-href@1440 search [submit]",
+   "width": 1440,
+   "path": "search",
+   "id": "link-href",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "submits to /search?q={q} on the source, /{q}?q={q} on the build"
+  },
+  {
+   "key": "panel-visual@390 Search [click]",
+   "width": 390,
+   "path": "Search",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 2.6% (bar 2%; source 390×78, build 390×78; texture 0% thick, thin-edge: glyph antialiasing, a font substitution the site owner can accept)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "2.6% thin-edge glyph antialiasing only (texture 0% thick, boxes 390x78 identical); same self-hosted faces, rasterisation difference."
+   }
+  },
+  {
+   "key": "panel-visual@1440 Search [click]",
+   "width": 1440,
+   "path": "Search",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 2.6% (bar 2%; source 398×78, build 398×78; texture 0% thick, thin-edge: glyph antialiasing, a font substitution the site owner can accept)",
+   "classed": {
+    "class": "accept-residual",
+    "reason": "2.6% thin-edge glyph antialiasing only (texture 0% thick, boxes 398x78 identical); same self-hosted faces, rasterisation difference."
+   }
+  }
+ ]
+}

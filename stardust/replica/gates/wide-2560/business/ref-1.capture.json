@@ -1,0 +1,32 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/business",
+  "width": 2560,
+  "vh": 900,
+  "height": 1029,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/business/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T05:30:05.391Z",
+    "contentHash": "sha256:b976fdad4ce1dbef8e04a70a0f4c665806b7b3708b9984ffd6d009b65b1d4471"
+  },
+  "at": "2026-12-23T05:30:07.062Z"
+}

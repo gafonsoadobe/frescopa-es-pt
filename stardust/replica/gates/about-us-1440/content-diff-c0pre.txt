@@ -1,0 +1,32 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/about-us-1440/live-snapshot.json (frozen 2026-12-23T01:25:18.078Z) — no live navigation
+root "main"
+  source: 18 text nodes — 4 headings, 0 eyebrows, 0 CTAs, 14 body; 0 img
+  build: 18 text nodes — 4 headings, 0 eyebrows, 0 CTAs, 14 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 11 / build 11
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header"
+  source: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  build: 15 text nodes — 0 headings, 1 eyebrows, 7 CTAs, 7 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 3
+  attributes (placeholder/aria-label/title): source 16 / build 18; icons: source 5 / build 4
+root "footer"
+  source: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  build: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 15 / build 15
+  attributes (placeholder/aria-label/title): source 9 / build 5; icons: source 0 / build 0
+
+Findings: 11 (2 structural 🔴)
+Tiers: looks-same 🔴 2 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 9
+  🔴 MISSING CTA [header]: source cta "My Account" → /customer/account has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "password" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟡 MISSING BODY [header]: source body "Logout"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EDITABLE COUNT [header]: build has 3 outermost editable element(s) vs 4 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 ICON DIFF [header]: source inline svg 0 0 24 24 / 3 shape(s) (0×0) vs build inline svg 0 0 24 24 / 2 shape(s) (0×0) at "password *". Same anchor, different icon — lift the source's glyph, file or svg (or register the change).
+  🟡 MISSING TITLE [footer]: source <a> title="Bagged Coffee" has no build <a> with that title (build <a> titles: "info@frescopa.coffee", "Find a Retailer", "Fréscopa Enterprise"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Coffee Pods" has no build <a> with that title (build <a> titles: "info@frescopa.coffee", "Find a Retailer", "Fréscopa Enterprise"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="About Us" has no build <a> with that title (build <a> titles: "info@frescopa.coffee", "Find a Retailer", "Fréscopa Enterprise"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Blog" has no build <a> with that title (build <a> titles: "info@frescopa.coffee", "Find a Retailer", "Fréscopa Enterprise"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

@@ -1,0 +1,97 @@
+{
+  "slug": "en-subscription",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-c8d3756"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "0ebd3ff70c9b",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section (archetype /subscription encoder): a metadata-only section would deliver as an empty section with the shell margin"
+    },
+    {
+      "kind": "media-rehost",
+      "reason": "source pictures (frescopa.coffee media bus) and image-link cells (delivery-tier Dynamic Media URLs) rehosted to DA media/subscription/* and authored as <img> (DA media protocol)"
+    }
+  ],
+  "metadata": {
+    "title": "Subscription",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Subscription",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "url": "https://frescopa.coffee/en/subscription"
+  },
+  "migratedAt": "2026-12-23T03:30:05Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "1552b6408a23",
+  "sourceProposedSha": "bc2ec85eda51",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim structural clone of capture via archetype /subscription encoder; content-diff capture vs render main root 0 drops (only teaser eyebrow ROLE SWAP classifier note: source div.eyebrow authored as eyebrow cell); chrome findings foundation-owned (stardust/.work/rollout/cluster-program/cdiff-en-subscription.txt)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /en/subscription)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "role-classification",
+      "source": "teaser eyebrow row: bare text cell \"MyBarista Subscription\" (content-diff classifies it body)",
+      "target": "teaser-eyebrow wrapper, same text, uppercase via CSS as on the source teaser",
+      "reason": "classifier role swap only: text, position and rendering identical (the archetype prototype slots the same row as the eyebrow); nothing lost"
+    }
+  ],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fen%2Fsubscription",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/subscription/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "en/subscription/_meta.json",
+  "driverVersion": "1"
+}

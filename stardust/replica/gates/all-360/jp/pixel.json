@@ -1,0 +1,366 @@
+{
+  "a": "stardust/replica/gates/all-360/jp/origin.png",
+  "b": "stardust/replica/gates/all-360/jp/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 8534,
+    "mode": "overlap"
+  },
+  "heightDelta": 6,
+  "differingPixels": 112020,
+  "pct": 3.65,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/jp/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.46,
+  "textBoxes": 127,
+  "textPixels": 481054,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.4
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 4.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 3.9
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 4.4
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.7
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 2.2
+    },
+    {
+      "y0": 5000,
+      "y1": 5500,
+      "pct": 13
+    },
+    {
+      "y0": 5500,
+      "y1": 6000,
+      "pct": 11.5
+    },
+    {
+      "y0": 6000,
+      "y1": 6500,
+      "pct": 6.4
+    },
+    {
+      "y0": 6500,
+      "y1": 7000,
+      "pct": 5
+    },
+    {
+      "y0": 7000,
+      "y1": 7500,
+      "pct": 4
+    },
+    {
+      "y0": 7500,
+      "y1": 8000,
+      "pct": 1.3
+    },
+    {
+      "y0": 8000,
+      "y1": 8500,
+      "pct": 2.7
+    },
+    {
+      "y0": 8500,
+      "y1": 8534,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.16,
+    "differingPixels": 4883,
+    "compared": {
+      "width": 360,
+      "height": 8540,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2478,
+        "shift": -2,
+        "cumulative": -2
+      },
+      {
+        "y": 2981,
+        "shift": -2,
+        "cumulative": -4
+      },
+      {
+        "y": 3467,
+        "shift": -2,
+        "cumulative": -6
+      }
+    ],
+    "maxOffset": 6,
+    "totalShift": 6,
+    "insertedRows": 0,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.7,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.7,
+        "unaligned": 3.9
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 4.4
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 5000,
+        "y1": 5500,
+        "pct": 0,
+        "unaligned": 13
+      },
+      {
+        "y0": 5500,
+        "y1": 6000,
+        "pct": 0,
+        "unaligned": 11.5
+      },
+      {
+        "y0": 6000,
+        "y1": 6500,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 6500,
+        "y1": 7000,
+        "pct": 0,
+        "unaligned": 5
+      },
+      {
+        "y0": 7000,
+        "y1": 7500,
+        "pct": 0,
+        "unaligned": 4
+      },
+      {
+        "y0": 7500,
+        "y1": 8000,
+        "pct": 0.1,
+        "unaligned": 1.3
+      },
+      {
+        "y0": 8000,
+        "y1": 8500,
+        "pct": 0,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 8500,
+        "y1": 8540,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/jp/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 85,
+    "totalShift": 6,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/",
+    "key": {
+      "v": 3,
+      "build": "https://main--d83ff13f--aemcoder.aem.page/jp/",
+      "source": "https://frescopa.coffee/jp/",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "7cf333515cb58838",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "0dca234982e1d7dd",
+      "instruments": "be3e1bc62c49e389",
+      "page content": "f860df636a558378",
+      "shared code": "f4acedd27df6ef28",
+      "block cards": "0fc1fe032a57789e",
+      "block offer": "6179da69a7564e8d",
+      "block reward": "d16c458cafc70a10",
+      "block store-locator": "45044b0d18c53cd5",
+      "block teaser": "f6ccd1919e9bae25"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 1,
+          "findings": 1,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 1,
+          "textNodes": 77,
+          "controls": 28,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.reward.light",
+            "path": "div.reward-content > div.reward-copy > div.reward-title > h6#まだ受け取っていない特典ありませんか",
+            "text": "まだ受け取っていない特典、ありませんか？",
+            "cutMin": 63,
+            "cutMax": 63
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.reward.light",
+            "path": "div.reward-content > div.reward-copy > div.reward-detail > p",
+            "text": "大切な人に、究極のコーヒー体験をプレゼントしませんか？最高級のコーヒーマシンで淹れたての一杯の喜びを、ギフトカードで分か",
+            "cutMin": 57,
+            "cutMax": 57
+          }
+        ],
+        "origin": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 2,
+          "offPage": 1,
+          "textNodes": 77,
+          "controls": 28,
+          "total": 0
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-23T05:22:27.918Z"
+  }
+}

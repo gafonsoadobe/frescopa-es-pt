@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/taste-type",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/content-dam-frescopa-en-quiz-taste-type",
+    "capturedAt": "2026-12-23T04:19:33.627Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-360/content-dam-frescopa-en-quiz-taste-type/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:09:26.159Z"
+}

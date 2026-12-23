@@ -1,0 +1,272 @@
+{
+  "/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:25.376Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:25.376Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/frescopa/es/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:30.888Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:31.105Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/drafts/jalagari/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:36.692Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:36.738Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:41.632Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:42.882Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:46.719Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:48.151Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:51.915Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:52.872Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:56.456Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:41:58.488Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:01.307Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:03.581Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:05.754Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:08.089Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:10.784Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:13.963Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:15.835Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:18.857Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:21.182Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:23.958Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:26.209Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:29.092Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:31.206Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:34.012Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/variations/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:42:36.089Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/forms/af/frescopa/enquire": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T06:45:52.223Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

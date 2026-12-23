@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://frescopa.coffee/sustainability (live side from the live snapshot stardust/replica/gates/sustainability-1440/live-snapshot.json, frozen 2026-12-23T01:03:20.004Z — no live navigation)
+  build: http://localhost:8791/sustainability-proposed.html
+
+■ header: ✓ parity — 10 paired of 10/10 texts, 2/2 icons
+  region live:  header.header-wrapper — outermost <header>, box 0,0 1440×70; selector body > header
+  region build: header.site-header — outermost <header>, box 0,0 1440×70; selector body > header
+
+■ footer: ✓ parity — 34 paired of 34/34 texts, 1/1 icons
+  region live:  footer.footer-wrapper — outermost <footer>, box 0,4849 1440×359; selector body > footer
+  region build: footer.site-footer — outermost <footer>, box 0,4849 1440×359; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

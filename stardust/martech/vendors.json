@@ -1,0 +1,15 @@
+{
+ "pages": 12,
+ "vendors": [
+  {
+   "host": "frescopa.coffee",
+   "pages": 12,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {},
+ "cspHosts": []
+}

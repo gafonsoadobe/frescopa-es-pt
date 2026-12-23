@@ -1,0 +1,11 @@
+{
+  "/quiz": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:24:32.331Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

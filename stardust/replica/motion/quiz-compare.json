@@ -1,0 +1,89 @@
+{
+  "live": "stardust/replica/motion/quiz-live.json",
+  "build": "stardust/replica/motion/quiz-proto.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 2,
+  "counts": {
+    "behaviors": 10,
+    "parity": 2,
+    "missing": 2,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 5,
+    "advisory": 1
+  },
+  "verdicts": [
+    {
+      "cls": "header",
+      "name": "scroll-morph",
+      "state": "dead",
+      "note": "header static across the scroll traversal on both sides",
+      "line": "motion header scroll-morph: dead on live — not required (header static across the scroll traversal on both sides)"
+    },
+    {
+      "cls": "widget",
+      "name": ".quiz-options button → .quiz__option",
+      "state": "dead",
+      "note": "no sampled change across the frames (track/scroll/box/indicator)",
+      "line": "motion widget .quiz-options button → .quiz__option: dead on live — not required (no sampled change across the frames (track/scroll/box/indicator))"
+    },
+    {
+      "cls": "hover",
+      "name": ".quiz-option-img-wrapper-cover → .quiz__img--cover",
+      "state": "unobserved",
+      "note": "live probe not found",
+      "line": "motion hover .quiz-option-img-wrapper-cover → .quiz__img--cover: unobserved on live — not required (live probe not found)"
+    },
+    {
+      "cls": "hover",
+      "name": ".quiz-options button → .quiz__option",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .quiz-options button → .quiz__option: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".footer a → .site-footer a",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .footer a → .site-footer a: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 0ms",
+      "line": "motion transition opacity: parity (2 event(s) on live, 2 on build, 0ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "text-decoration-color",
+      "state": "missing",
+      "note": "1 event(s) on live, 500ms",
+      "line": "motion transition text-decoration-color: MISSING on build (1 event(s) on live, 500ms)"
+    },
+    {
+      "cls": "class",
+      "name": "quiz-option-img-wrapper-icon",
+      "state": "missing",
+      "note": "trigger class added 4× on live, never on build",
+      "line": "motion class quiz-option-img-wrapper-icon: MISSING on build (trigger class added 4× on live, never on build)"
+    },
+    {
+      "cls": "class",
+      "name": "step-1",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class step-1: parity (added 1× on live, 1× on build)"
+    },
+    {
+      "cls": "class",
+      "name": "quiz__img--icon",
+      "state": "advisory",
+      "note": "added 4× on build, never on live — check it drives no invented behavior",
+      "line": "motion class quiz__img--icon: extra on build — advisory (added 4× on build, never on live — check it drives no invented behavior)"
+    }
+  ]
+}

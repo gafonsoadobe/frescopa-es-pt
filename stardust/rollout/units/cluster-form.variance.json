@@ -1,0 +1,776 @@
+{
+ "archetype": "https://frescopa.coffee/contact-us",
+ "width": 1440,
+ "tolerance": 2,
+ "probes": {
+  "teaser": ".teaser",
+  "form": ".form",
+  "store": ".store-locator"
+ },
+ "archetypeRaw": {
+  "sections": [
+   {
+    "label": "teaser-container",
+    "h": 200
+   },
+   {
+    "label": "div[1]",
+    "h": 361
+   },
+   {
+    "label": "teaser-container",
+    "h": 490
+   },
+   {
+    "label": "form-container",
+    "h": 1074
+   }
+  ],
+  "probes": {
+   "teaser": {
+    "sel": ".teaser",
+    "count": 2,
+    "first": {
+     "rect": {
+      "w": 1296,
+      "h": 200
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(0, 100, 125)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "12px",
+     "heading": "h1 baskerville 56px/56px 400 rgb(255, 255, 255)",
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 2,
+    "text": "Contact Us We love hearing from our customers, so grab a cup"
+   },
+   "form": {
+    "sel": ".form",
+    "count": 1,
+    "first": {
+     "rect": {
+      "w": 1296,
+      "h": 1074
+     },
+     "backgroundLayers": [],
+     "backgroundColor": "rgb(255, 255, 255)",
+     "color": "rgb(88, 24, 29)",
+     "padding": "0px 0px 0px 0px",
+     "font": "roboto 18px/24px 400",
+     "borderRadius": "0px",
+     "heading": "h2 baskerville 48px/52px 400 rgb(88, 24, 29)",
+     "image": null,
+     "listStyle": "disc",
+     "before": null
+    },
+    "clusters": 1,
+    "text": "Send us a messageFirst NameLast NameEmailPhone Number (optio"
+   },
+   "store": {
+    "sel": ".store-locator",
+    "count": 0
+   }
+  }
+ },
+ "siblings": [
+  {
+   "url": "https://frescopa.coffee/en/drafts/jalagari/signup",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 1 top-level sections (archetype: teaser-container > div[1] > teaser-container > form-container; sibling: form-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "teaser",
+     "msg": "\".teaser\" matches 2 on the archetype, 0 on the sibling"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1074 \u2192 770}; heading h2 baskerville 48px/52px 400 rgb(88, 24, 29) \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "form-container",
+      "h": 770
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 0
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 770
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Register to create an accountFirst NameLast NameLoginPasswor"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/en/drafts/jalagari/signup1",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 2 top-level sections (archetype: teaser-container > div[1] > teaser-container > form-container; sibling: columns.form-container > store-locator-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "teaser",
+     "msg": "\".teaser\" matches 2 on the archetype, 0 on the sibling"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 1296 \u2192 440, h 1074 \u2192 812}; heading h2 baskerville 48px/52px 400 rgb(88, 24, 29) \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "EXTRA",
+     "probe": "store",
+     "msg": "\".store-locator\" matches 0 on the archetype, 1 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "columns.form-container",
+      "h": 892
+     },
+     {
+      "label": "store-locator-container",
+      "h": 24
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 0
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 440,
+        "h": 812
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Register to create an accountRegister to create an accountFi"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 24
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(220, 110, 82)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Try a new roast at a Fr\u00e9scopa near you!"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/fr/contact-us",
+   "findings": [],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "div[1]",
+      "h": 361
+     },
+     {
+      "label": "teaser-container",
+      "h": 490
+     },
+     {
+      "label": "form-container",
+      "h": 1074
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "Contactez-nous We love hearing from our customers, so grab a"
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1074
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h2 baskerville 48px/52px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Contactez-nousPr\u00e9nomNomMessagerie \u00e9lectroniqueNum\u00e9ro de t\u00e9l\u00e9"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/fr/signup",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 2 top-level sections (archetype: teaser-container > div[1] > teaser-container > form-container; sibling: columns.form-container > store-locator-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "teaser",
+     "msg": "\".teaser\" matches 2 on the archetype, 0 on the sibling"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 1296 \u2192 440, h 1074 \u2192 860}; heading h2 baskerville 48px/52px 400 rgb(88, 24, 29) \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "EXTRA",
+     "probe": "store",
+     "msg": "\".store-locator\" matches 0 on the archetype, 1 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "columns.form-container",
+      "h": 940
+     },
+     {
+      "label": "store-locator-container",
+      "h": 24
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 0
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 440,
+        "h": 860
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Inscrivez-vous pour cr\u00e9er un compteInscrivez-vous pour cr\u00e9er"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 24
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(220, 110, 82)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Try a new roast at a Fr\u00e9scopa near you!"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/es/contact-us",
+   "findings": [],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "div[1]",
+      "h": 361
+     },
+     {
+      "label": "teaser-container",
+      "h": 490
+     },
+     {
+      "label": "form-container",
+      "h": 1074
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "Cont\u00e1ctenos We love hearing from our customers, so grab a cu"
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1074
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h2 baskerville 48px/52px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Cont\u00e1ctenosNombreApellidoCorreo electr\u00f3nicoN\u00famero de tel\u00e9fon"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/es/signup",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 2 top-level sections (archetype: teaser-container > div[1] > teaser-container > form-container; sibling: columns.form-container > store-locator-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "teaser",
+     "msg": "\".teaser\" matches 2 on the archetype, 0 on the sibling"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 1296 \u2192 440, h 1074 \u2192 836}; heading h2 baskerville 48px/52px 400 rgb(88, 24, 29) \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "EXTRA",
+     "probe": "store",
+     "msg": "\".store-locator\" matches 0 on the archetype, 1 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "columns.form-container",
+      "h": 916
+     },
+     {
+      "label": "store-locator-container",
+      "h": 24
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 0
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 440,
+        "h": 836
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Reg\u00edstrese para crear una cuentaReg\u00edstrese para crear una cu"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 24
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(220, 110, 82)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Try a new roast at a Fr\u00e9scopa near you!"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/jp/contact-us",
+   "findings": [],
+   "raw": {
+    "sections": [
+     {
+      "label": "teaser-container",
+      "h": 200
+     },
+     {
+      "label": "div[1]",
+      "h": 361
+     },
+     {
+      "label": "teaser-container",
+      "h": 490
+     },
+     {
+      "label": "form-container",
+      "h": 1074
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 2,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 200
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(0, 100, 125)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": "h1 baskerville 56px/56px 400 rgb(255, 255, 255)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 2,
+      "text": "\u304a \u554f\u3044\u5408\u308f\u305b We love hearing from our customers, so grab a cup an"
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1074
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h2 baskerville 48px/52px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "\u304a \u554f\u3044\u5408\u308f\u305b\u540d\u524d\u540d\u5b57\u96fb\u5b50\u30e1\u30fc\u30eb\u96fb\u8a71\u756a\u53f7(\u30aa\u30d7\u30b7\u30e7\u30f3)\u30d5\u30a3\u30fc\u30c9\u30d0\u30c3\u30af\u30ab\u30c6\u30b4\u30ea\u30a2\u30d7\u30ea\u306e\u554f\u984c\u30a6\u30a7\u30d6\u30b5\u30a4\u30c8\u306e\u554f\u984c\u30aa\u30f3\u30e9\u30a4\u30f3\u6ce8\u6587"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 0
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/jp/signup",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 2 top-level sections (archetype: teaser-container > div[1] > teaser-container > form-container; sibling: columns.form-container > store-locator-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "teaser",
+     "msg": "\".teaser\" matches 2 on the archetype, 0 on the sibling"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{w 1296 \u2192 440, h 1074 \u2192 794}; heading h2 baskerville 48px/52px 400 rgb(88, 24, 29) \u2192 h3 baskerville 36px/42px 400 rgb(88, 24, 29)"
+    },
+    {
+     "kind": "EXTRA",
+     "probe": "store",
+     "msg": "\".store-locator\" matches 0 on the archetype, 1 on the sibling"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "columns.form-container",
+      "h": 874
+     },
+     {
+      "label": "store-locator-container",
+      "h": 24
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 0
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 440,
+        "h": 794
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": "h3 baskerville 36px/42px 400 rgb(88, 24, 29)",
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "\u30a2\u30ab\u30a6\u30f3\u30c8\u767b\u9332\u30a2\u30ab\u30a6\u30f3\u30c8\u767b\u9332\u540d\u524d\u540d\u5b57\u30ed\u30b0\u30a4\u30f3\u30d1\u30b9\u30ef\u30fc\u30c9\u5229\u7528\u898f\u7d04\u306b\u540c\u610f\u3057\u307e\u3059\u3002\u5f53\u793e\u304c\u304a\u5ba2\u69d8\u306e\u30c7\u30fc\u30bf\u3092\u3069\u306e\u3088\u3046\u306b\u4f7f\u7528\u3057\u3001\u4fdd\u8b77"
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 24
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(220, 110, 82)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "12px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Try a new roast at a Fr\u00e9scopa near you!"
+     }
+    }
+   }
+  },
+  {
+   "url": "https://frescopa.coffee/content/forms/af/frescopa/enquire",
+   "findings": [
+    {
+     "kind": "SECTIONS",
+     "msg": "4 vs 1 top-level sections (archetype: teaser-container > div[1] > teaser-container > form-container; sibling: form-container) \u2014 a different template family or an extra/missing section"
+    },
+    {
+     "kind": "MISSING",
+     "probe": "teaser",
+     "msg": "\".teaser\" matches 2 on the archetype, 0 on the sibling"
+    },
+    {
+     "kind": "PROBE",
+     "probe": "form",
+     "msg": "rect{h 1074 \u2192 1500}; heading h2 baskerville 48px/52px 400 rgb(88, 24, 29) \u2192 null"
+    }
+   ],
+   "raw": {
+    "sections": [
+     {
+      "label": "form-container",
+      "h": 1500
+     }
+    ],
+    "probes": {
+     "teaser": {
+      "sel": ".teaser",
+      "count": 0
+     },
+     "form": {
+      "sel": ".form",
+      "count": 1,
+      "first": {
+       "rect": {
+        "w": 1296,
+        "h": 1500
+       },
+       "backgroundLayers": [],
+       "backgroundColor": "rgb(255, 255, 255)",
+       "color": "rgb(88, 24, 29)",
+       "padding": "0px 0px 0px 0px",
+       "font": "roboto 18px/24px 400",
+       "borderRadius": "0px",
+       "heading": null,
+       "image": null,
+       "listStyle": "disc",
+       "before": null
+      },
+      "clusters": 1,
+      "text": "Contacts detailsFirst nameLast nameEmailPhone numberMachine "
+     },
+     "store": {
+      "sel": ".store-locator",
+      "count": 0
+     }
+    }
+   }
+  }
+ ],
+ "summary": {
+  "siblings": 9,
+  "varying": 6,
+  "probesVarying": [
+   "SECTIONS",
+   "teaser",
+   "form",
+   "store"
+  ]
+ }
+}

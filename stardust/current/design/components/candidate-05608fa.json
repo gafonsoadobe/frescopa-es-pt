@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-05608fa",
+  "title": "sticky-cta",
+  "properties": [
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

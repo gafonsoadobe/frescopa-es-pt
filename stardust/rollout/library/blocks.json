@@ -1,0 +1,68 @@
+{
+  "total": 15,
+  "limit": 15,
+  "offset": 0,
+  "data": [
+    {
+      "name": "article",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/article"
+    },
+    {
+      "name": "cards",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/cards"
+    },
+    {
+      "name": "columns",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/columns"
+    },
+    {
+      "name": "dm-scene7-template",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/dm-scene7-template"
+    },
+    {
+      "name": "form",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/form"
+    },
+    {
+      "name": "hero",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/hero"
+    },
+    {
+      "name": "offer",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/offer"
+    },
+    {
+      "name": "product-list-page",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/product-list-page"
+    },
+    {
+      "name": "product-list-page-custom",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/product-list-page-custom"
+    },
+    {
+      "name": "quiz",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/quiz"
+    },
+    {
+      "name": "reward",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/reward"
+    },
+    {
+      "name": "sticky-cta",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/sticky-cta"
+    },
+    {
+      "name": "store-locator",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/store-locator"
+    },
+    {
+      "name": "teaser",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/teaser"
+    },
+    {
+      "name": "video",
+      "path": "https://content.da.live/aemcoder/d83ff13f/library/blocks/video"
+    }
+  ],
+  ":type": "sheet"
+}

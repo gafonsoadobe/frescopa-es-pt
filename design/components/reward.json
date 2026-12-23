@@ -1,0 +1,83 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "reward",
+  "title": "Reward",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Illustrated rewards banner (reward-banner-v1.svg, cover, 15% 0), 12px radius, 20px padding; white copy column 50% wide offset 220px (252px from 900px); row layout from 900px. R-01: the block clips its own horizontal overflow below 900px."
+    },
+    {
+      "name": "dark",
+      "class": "dark",
+      "description": "Authorable source variant; no styling (the source CSS styles none)."
+    },
+    {
+      "name": "left",
+      "class": "left",
+      "description": "Authorable source variant (authored on the home page); no styling (the source CSS styles none)."
+    },
+    {
+      "name": "light",
+      "class": "light",
+      "description": "Authorable source variant (authored on the home page); no styling (the source CSS styles none)."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "media",
+      "selector": ".reward-media",
+      "description": "Authored banner picture, kept but not displayed (as on the source)."
+    },
+    {
+      "part": "content",
+      "selector": ".reward-content",
+      "description": "The banner: copy column + action column."
+    },
+    {
+      "part": "title",
+      "selector": ".reward-title",
+      "description": "Title heading (authored h6), Baskerville 32/32, margin-top 25.6px."
+    },
+    {
+      "part": "detail",
+      "selector": ".reward-detail",
+      "description": "Description paragraph, margin 18px 0 10px (18px 0 46px from 900px)."
+    },
+    {
+      "part": "action",
+      "selector": ".reward-action",
+      "description": "Vertically centred column; the authored CTA becomes a secondary button and is the flex item."
+    }
+  ],
+  "properties": [
+    {
+      "name": "image",
+      "type": "image",
+      "required": false,
+      "part": "media",
+      "description": "Row 1: banner picture (not displayed)."
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "Title heading (first heading in the block)."
+    },
+    {
+      "name": "detail",
+      "type": "richtext",
+      "required": false,
+      "part": "detail",
+      "description": "Description text (any non-link text)."
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": false,
+      "part": "action",
+      "description": "CTA link, <em> = secondary button."
+    }
+  ]
+}

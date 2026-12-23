@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/thanks-giving",
+  "width": 2560,
+  "vh": 900,
+  "height": 2286,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/thanks-giving/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T06:27:32.988Z",
+    "contentHash": "sha256:edbbe05aa87bf7d4d67832eaf7d1048be4056e6f60fb1ad1ff6c2711693f89f1"
+  },
+  "at": "2026-12-23T06:27:34.624Z"
+}

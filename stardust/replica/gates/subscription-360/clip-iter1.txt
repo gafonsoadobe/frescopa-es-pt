@@ -1,0 +1,5 @@
+clip-probe http://localhost:8791/subscription-proposed.html @ 360px — docH 4160, 46 text nodes, 16 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in div.teaser.teaser--red  div.teaser__content > div.teaser__text > div.teaser__desc > p  "get fresh coffee delivered right to your door every month wi"  cut 19px
+  🔴 CONTROL HIDDEN         ×1     in div.teaser.teaser--red  div.teaser__content > div.teaser__text > div.teaser__cta > a.btn  "subscribe to mybarista"  cut 36px
+Clipped: 2 (text clipped 1, text hidden 0, controls hidden 1, controls clipped 0; advisory: clamped 0, collapsed 0, scroll-hidden 0, horizontal 0)
+json → stardust/replica/gates/subscription-360/clip-iter1.json

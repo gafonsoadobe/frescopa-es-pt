@@ -1,0 +1,8 @@
+measure  http://localhost:8793/machines-proposed.html
+  widths 360 · 1 selector(s) · 1 props · first match
+
+@ 360px
+  root  scrollWidth   360  viewport 360  scrollHeight   5247
+  html
+       x     0  y      0  w   360  h  5247  vis  "Search Sign in Frescopa Coffee Machines…"
+      display: block

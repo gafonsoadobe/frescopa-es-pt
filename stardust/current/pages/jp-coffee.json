@@ -1,0 +1,560 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-22T22:43:20.474Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "jp-coffee",
+  "url": "https://frescopa.coffee/jp/coffee",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-22T22:43:20.474Z",
+  "finalUrl": "https://frescopa.coffee/jp/coffee",
+  "title": "フレスコパコーヒー",
+  "description": null,
+  "og": {
+    "title": "フレスコパコーヒー",
+    "description": null,
+    "image": "https://frescopa.coffee/jp/media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=1200&format=pjpg&optimize=medium",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "フレスコパコーヒー"
+    },
+    {
+      "tag": "h3",
+      "text": "袋入りコーヒー"
+    },
+    {
+      "tag": "h4",
+      "text": "The Magic of Espresso"
+    },
+    {
+      "tag": "h3",
+      "text": "コーヒーポッド"
+    },
+    {
+      "tag": "h6",
+      "text": "フレスコパ コーヒー&ティー"
+    },
+    {
+      "tag": "h6",
+      "text": "マシン"
+    },
+    {
+      "tag": "h6",
+      "text": "コーヒー"
+    },
+    {
+      "tag": "h6",
+      "text": "茶"
+    },
+    {
+      "tag": "h6",
+      "text": "小物"
+    },
+    {
+      "tag": "h6",
+      "text": "フレスコパについて"
+    }
+  ],
+  "body": [
+    "House Blend - Dark RoastA bold blend of Arabica and Robusta beans, offering a deep taste with notes of dark chocolate, toasted nuts, and a hint of smokiness$14.99",
+    "House Blend - ExpressoA rich and full-bodied coffee experience with notes of dark chocolate, caramel, and nuttiness, ensuring every cup is delightful and aromatic.$14.99",
+    "House Blend - Medium RoastA smooth and bold notes of caramel, toasted nuts, and fruitiness, ensuring a flavorful and aromatic coffee experience.$14.99",
+    "Espresso is the foundation of many popular coffee drinks! This article explores the art of making the perfect espresso shot, from selecting the right beans to mastering the extraction process.",
+    "Morning Muse - Light RoastA Colombian roast with caramel, chocolate, and cherry flavor.$3.99",
+    "Midnight Oil - Dark RoastA rich blend of Robusta beans with candied hazelnut and chocolate flavor.$3.99",
+    "Afternoon Delight100% Arabica beans with French vanilla and caramel flavor.$3.99"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "コーヒー",
+      "href": "/jp/coffee"
+    },
+    {
+      "label": "茶",
+      "href": "/jp/tea"
+    },
+    {
+      "label": "マシン",
+      "href": "/jp/machines"
+    },
+    {
+      "label": "アクセサリー",
+      "href": "/jp/accessories"
+    },
+    {
+      "label": "場所",
+      "href": "/jp/locations"
+    },
+    {
+      "label": "サステナビリティ",
+      "href": "/jp/sustainability"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Sign in",
+      "href": "/login?redirect=%2Fjp%2Fcoffee"
+    },
+    {
+      "label": "House Blend - Dark Roast",
+      "href": "/products/hbdr212/hbdr212"
+    },
+    {
+      "label": "A bold blend of Arabica and Robusta beans, offering a deep taste with notes of dark chocolate, toasted nuts, and a hint of smokiness",
+      "href": "/products/hbdr212/hbdr212"
+    },
+    {
+      "label": "House Blend - Expresso",
+      "href": "/products/hbex213/hbex213"
+    },
+    {
+      "label": "A rich and full-bodied coffee experience with notes of dark chocolate, caramel, and nuttiness, ensuring every cup is delightful and aromatic.",
+      "href": "/products/hbex213/hbex213"
+    },
+    {
+      "label": "House Blend - Medium Roast",
+      "href": "/products/hbmr211/hbmr211"
+    },
+    {
+      "label": "A smooth and bold notes of caramel, toasted nuts, and fruitiness, ensuring a flavorful and aromatic coffee experience.",
+      "href": "/products/hbmr211/hbmr211"
+    },
+    {
+      "label": "Morning Muse - Light Roast",
+      "href": "/products/pod311/pod311"
+    },
+    {
+      "label": "A Colombian roast with caramel, chocolate, and cherry flavor.",
+      "href": "/products/pod311/pod311"
+    },
+    {
+      "label": "Midnight Oil - Dark Roast",
+      "href": "/products/pod341/pod341"
+    },
+    {
+      "label": "A rich blend of Robusta beans with candied hazelnut and chocolate flavor.",
+      "href": "/products/pod341/pod341"
+    },
+    {
+      "label": "Afternoon Delight",
+      "href": "/products/pod351/pod351"
+    },
+    {
+      "label": "100% Arabica beans with French vanilla and caramel flavor.",
+      "href": "/products/pod351/pod351"
+    },
+    {
+      "label": "info@frescopa.コーヒー",
+      "href": "mailto:info@frescopa.coffee"
+    },
+    {
+      "label": "袋入りコーヒー",
+      "href": "/jp/coffee"
+    },
+    {
+      "label": "コーヒーポッド",
+      "href": "/jp/coffee"
+    },
+    {
+      "label": "販売店を探す",
+      "href": "/jp/locations"
+    },
+    {
+      "label": "フレスコパ・エンタープライズ",
+      "href": "/business.html"
+    },
+    {
+      "label": "サステナビリティ",
+      "href": "/jp/sustainability"
+    }
+  ],
+  "links": [
+    "https://frescopa.coffee/jp/",
+    "https://frescopa.coffee/jp/coffee",
+    "https://frescopa.coffee/jp/tea",
+    "https://frescopa.coffee/jp/machines",
+    "https://frescopa.coffee/jp/accessories",
+    "https://frescopa.coffee/jp/locations",
+    "https://frescopa.coffee/jp/sustainability",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fjp%2Fcoffee",
+    "https://frescopa.coffee/jp/coffee#",
+    "https://frescopa.coffee/products/hbdr212/hbdr212",
+    "https://frescopa.coffee/products/hbex213/hbex213",
+    "https://frescopa.coffee/products/hbmr211/hbmr211",
+    "https://frescopa.coffee/products/pod311/pod311",
+    "https://frescopa.coffee/products/pod341/pod341",
+    "https://frescopa.coffee/products/pod351/pod351",
+    "mailto:info@frescopa.coffee",
+    "https://frescopa.coffee/business.html"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://frescopa.coffee/icons/frescopa_logo.svg",
+        "alt": "",
+        "w": 1391,
+        "h": 378
+      },
+      {
+        "src": "https://frescopa.coffee/jp/media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=2000&format=webply&optimize=medium",
+        "alt": "Three cups",
+        "w": 1360,
+        "h": 480
+      },
+      {
+        "src": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5f861728-7e97-4513-ab01-d6d174f244d6",
+        "alt": "House Blend - Dark Roast",
+        "w": 1024,
+        "h": 1024
+      },
+      {
+        "src": "https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:dbeb9144-875c-4965-8af5-36c96c436c28",
+        "alt": "House Blend - Expresso",
+        "w": 1024,
+        "h": 1024
+      },
+      {
+        "src": "https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d6363ad1-7b18-4bf6-859c-899108e7fe5e",
+        "alt": "House Blend - Medium Roast",
+        "w": 1024,
+        "h": 1024
+      },
+      {
+        "src": "https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+        "alt": "Morning Muse - Light Roast",
+        "w": 1024,
+        "h": 578
+      },
+      {
+        "src": "https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+        "alt": "Midnight Oil - Dark Roast",
+        "w": 1024,
+        "h": 578
+      },
+      {
+        "src": "https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+        "alt": "Afternoon Delight",
+        "w": 1024,
+        "h": 578
+      },
+      {
+        "src": "https://frescopa.coffee/icons/frescopa_logo.svg",
+        "alt": "",
+        "w": 1391,
+        "h": 378
+      }
+    ],
+    "allImgCount": 9,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--color-brand-300": "#6d6d6d",
+    "--color-brand-500": "#454545",
+    "--color-brand-600": "#383838",
+    "--color-brand-700": "#2b2b2b",
+    "--color-neutral-50": "#fff",
+    "--color-neutral-100": "#fafafa",
+    "--color-neutral-200": "#f5f5f5",
+    "--color-neutral-300": "#e8e8e8",
+    "--color-neutral-400": "#d6d6d6",
+    "--color-neutral-500": "#b8b8b8",
+    "--color-neutral-600": "#8f8f8f",
+    "--color-neutral-700": "#666",
+    "--color-neutral-800": "#3d3d3d",
+    "--color-neutral-900": "#292929",
+    "--color-positive-200": "#eff5ef",
+    "--color-positive-500": "#7fb078",
+    "--color-positive-800": "#53824c",
+    "--color-informational-200": "#eeeffb",
+    "--color-informational-500": "#6978d9",
+    "--color-informational-800": "#5d6dd6",
+    "--color-warning-200": "#fdf3e9",
+    "--color-warning-500": "#e79f5c",
+    "--color-warning-800": "#cc7a2e",
+    "--color-alert-200": "#ffebeb",
+    "--color-alert-500": "#db7070",
+    "--color-alert-800": "#c35050",
+    "--color-button-active": "#2b2b2b",
+    "--color-button-focus": "#d6d6d6",
+    "--color-button-hover": "#383838",
+    "--color-action-button-active": "#fff",
+    "--color-action-button-hover": "#e8e8e8",
+    "--color-opacity-16": "rgb(255 255 255 / 16%)",
+    "--color-opacity-24": "rgb(255 255 255 / 24%)",
+    "--grid-1-columns": "4",
+    "--grid-1-margins": "0",
+    "--grid-1-gutters": "16px",
+    "--grid-2-columns": "12",
+    "--grid-2-margins": "0",
+    "--grid-2-gutters": "16px",
+    "--grid-3-columns": "12",
+    "--grid-3-margins": "0",
+    "--grid-3-gutters": "24px",
+    "--grid-4-columns": "12",
+    "--grid-4-margins": "0",
+    "--grid-4-gutters": "24px",
+    "--grid-5-columns": "12",
+    "--grid-5-margins": "0",
+    "--grid-5-gutters": "24px",
+    "--shape-border-radius-1": "3px",
+    "--shape-border-radius-2": "8px",
+    "--shape-border-radius-3": "24px",
+    "--shape-border-width-1": "1px",
+    "--shape-border-width-2": "1.5px",
+    "--shape-border-width-3": "2px",
+    "--shape-border-width-4": "4px",
+    "--shape-shadow-1": "0 0 16px 0 rgb(0 0 0 / 16%)",
+    "--shape-shadow-2": "0 2px 16px 0 rgb(0 0 0 / 16%)",
+    "--shape-shadow-3": "0 2px 3px 0 rgb(0 0 0 / 16%)",
+    "--shape-icon-stroke-1": "1px",
+    "--shape-icon-stroke-2": "1.5px",
+    "--shape-icon-stroke-3": "2px",
+    "--shape-icon-stroke-4": "4px",
+    "--spacing-xxsmall": "4px",
+    "--spacing-xsmall": "8px",
+    "--spacing-small": "16px",
+    "--spacing-medium": "24px",
+    "--spacing-big": "32px",
+    "--spacing-xbig": "40px",
+    "--spacing-xxbig": "48px",
+    "--spacing-large": "64px",
+    "--spacing-xlarge": "72px",
+    "--spacing-xxlarge": "96px",
+    "--spacing-huge": "120px",
+    "--spacing-xhuge": "144px",
+    "--spacing-xxhuge": "192px",
+    "--type-base-font-family": "roboto, roboto-fallback",
+    "--type-condensed-font-family": "roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-display-1-font": "normal normal 300 6.0rem/7.2rem roboto, roboto-fallback",
+    "--type-display-1-letter-spacing": "0.04em",
+    "--type-display-2-font": "normal normal 300 4.8rem/5.6rem\n    roboto, roboto-fallback",
+    "--type-display-2-letter-spacing": "0.04em",
+    "--type-display-3-font": "normal normal 300 3.4rem/4rem\n    roboto, roboto-fallback",
+    "--type-display-3-letter-spacing": "0.04em",
+    "--type-headline-1-font": "normal normal 400 2.4rem/3.2rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-1-letter-spacing": "0.04em",
+    "--type-headline-2-default-font": "normal normal 300 2.0rem/2.4rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-2-default-letter-spacing": "0.04em",
+    "--type-headline-2-strong-font": "normal normal 400 2.0rem/2.4rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-2-strong-letter-spacing": "0.04em",
+    "--type-body-1-default-font": "normal normal 300 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-default-letter-spacing": "0.04em",
+    "--type-body-1-strong-font": "normal normal 400 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-strong-letter-spacing": "0.04em",
+    "--type-body-1-emphasized-font": "normal normal 700 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-emphasized-letter-spacing": "0.04em",
+    "--type-body-2-default-font": "normal normal 300 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-default-letter-spacing": "0.04em",
+    "--type-body-2-strong-font": "normal normal 400 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-strong-letter-spacing": "0.04em",
+    "--type-body-2-emphasized-font": "normal normal 700 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-emphasized-letter-spacing": "0.04em",
+    "--type-button-1-font": "normal normal 400 2rem/2.6rem\n    roboto, roboto-fallback",
+    "--type-button-1-letter-spacing": "0.08em",
+    "--type-button-2-font": "normal normal 400 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-button-2-letter-spacing": "0.08em",
+    "--type-details-caption-1-font": "normal normal 400 1.2rem/1.6rem\n    roboto, roboto-fallback",
+    "--type-details-caption-1-letter-spacing": "0.08em",
+    "--type-details-caption-2-font": "normal normal 300 1.2rem/1.6rem\n    roboto, roboto-fallback",
+    "--type-details-caption-2-letter-spacing": "0.08em",
+    "--type-details-overline-font": "normal normal 400 1.2rem/2rem\n    roboto, roboto-fallback",
+    "--type-details-overline-letter-spacing": "0.16em",
+    "--type-fixed-font-family": "'Roboto Mono', menlo, consolas, 'Liberation Mono',\n    monospace",
+    "--background-color": "#fff",
+    "--nav-height": "70px",
+    "--site-width": "1360px",
+    "--frescopa-color-background": "#F4E9DC",
+    "--frescopa-color-brand": "#A33532",
+    "--frescopa-color-primary": "#00647D",
+    "--frescopa-color-secondary": "#DC6E52",
+    "--frescopa-color-tertiary": "#EBA439",
+    "--frescopa-color-text": "#58181D",
+    "--frescopa-color-black": "#2C2C2C"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 10,
+    "mainTextLen": 1313,
+    "realImageCount": 9,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 2487
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/config.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 520,
+        "hits": 1,
+        "example": "https://frescopa.coffee/config.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.aemshop.net",
+        "path": "/graphql",
+        "query": [
+          "query"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 330,
+        "hits": 2,
+        "example": "https://www.aemshop.net/graphql",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "catalog-service-sandbox.adobe.io",
+        "path": "/graphql",
+        "query": [
+          "cb",
+          "query",
+          "variables"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": null,
+        "hits": 3,
+        "example": "https://catalog-service-sandbox.adobe.io/graphql",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "publish-p149891-e1546481.adobeaemcloud.com",
+        "path": "/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=3.5315889086992014",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 312,
+        "hits": 1,
+        "example": "https://publish-p149891-e1546481.adobeaemcloud.com/graphql/execute.json/frescopa/ArticleByPath;path=/content/dam/frescopa/en/articles/the-magic-of-espresso;variation=main;ts=3.5315889086992014",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/jp/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 921,
+        "hits": 1,
+        "example": "https://frescopa.coffee/jp/footer.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/jp/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 325,
+        "hits": 1,
+        "example": "https://frescopa.coffee/jp/nav.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/auth/me",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": 1260,
+        "hits": 1,
+        "example": "https://frescopa.coffee/auth/me",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/mini-cart.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": 1260,
+        "hits": 1,
+        "example": "https://frescopa.coffee/mini-cart.plain.html",
+        "sameSite": true
+      }
+    ],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 3,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/jp-coffee.png",
+  "renderedHtml": "pages/jp-coffee.html",
+  "slots": {
+    "pageType": "category",
+    "headline": "フレスコパコーヒー",
+    "summary": "Espresso is the foundation of many popular coffee drinks! This article explores the art of making the perfect espresso shot, from selecting the right beans to mastering the extraction process.",
+    "leadImage": {
+      "src": "./media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=png&optimize=medium",
+      "alt": "Three cups"
+    },
+    "modules": [
+      "teaser",
+      "product-list-page-custom",
+      "article",
+      "product-list-page-custom",
+      "store-locator"
+    ],
+    "ctas": [],
+    "forms": 0,
+    "cardGrid": {
+      "module": "teaser"
+    }
+  }
+}

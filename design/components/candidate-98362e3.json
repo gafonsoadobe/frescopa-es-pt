@@ -1,0 +1,19 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-98362e3",
+  "title": "offer",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

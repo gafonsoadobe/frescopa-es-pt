@@ -1,0 +1,386 @@
+{
+ "source": "http://localhost:8791/machines-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Frescopa Coffee Machines"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "( 3 Products )"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Sort By: Relevance"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Close"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Price: High to Low",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Price: Low to High",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 5,
+     "text": "Product Name",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Relevance",
+     "href": "#"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Filters"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Sort By"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Fresco Original",
+     "href": "/products/csm5125/csm5125"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Engineered for the discerning coffee devotee, the single-serve espresso unit merges modern elegance with artisanal precision for an effortlessly exquisite brew.",
+     "href": "/products/csm5125/csm5125"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "$299.00"
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Fresco Deluxe",
+     "href": "/products/csm5131/csm5131"
+    },
+    {
+     "role": "cta",
+     "order": 13,
+     "text": "Triple nozzle capacity with advanced features such as timed brewing, adjustable grind coarseness, and custom drink settings.",
+     "href": "/products/csm5131/csm5131"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "$499.00"
+    },
+    {
+     "role": "cta",
+     "order": 15,
+     "text": "Fresco Expresso",
+     "href": "/products/csm5148/csm5148"
+    },
+    {
+     "role": "cta",
+     "order": 16,
+     "text": "Designed for connoisseurs of refined taste, the dual-nozzle system unites aesthetic sophistication with technical mastery, perfecting every bespoke coffee indulgence.",
+     "href": "/products/csm5148/csm5148"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "$399.00"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Show:"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "12 Items"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "24 Items"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "36 Items"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Page:"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "1"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "of 1"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "LI.product",
+     "count": 3,
+     "unit": {
+      "headings": 0,
+      "ctas": 2,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 4
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Enquiry form"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Looking for a high-quality coffee machine to elevate your coffee experience? Whether you're a home barista or need a professional-grade machine for your business, we’ve got you covered."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Fill out the form below to register your interest."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Contacts details"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "First name"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Last name"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Email"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Phone number"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Machine selection"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Preferred coffee machine"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Select your preferred coffee machine"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Fresco Original"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Fresco Deluxe"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Fresco Expresso"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Preferred Payment Method"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Select your preferred payment method"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Credit Card"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Debit Card"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "Net Banking"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Purchase details"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Quantity required"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "Budget range"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Select your budget range"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "less than $500"
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "$1000 to $1500"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "$1500 and more"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Purpose of purchase"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Purpose and consent"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "I agree to the Terms & Conditions and the Privacy Policy of Frescopa."
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "I understand that my personal data will be processed in accordance with Frescopas Privacy Policy. I confirm that I am 18 years of age or older and, upon submitting this form, I agree to be contacted by Frescopa on any physical/digital/social platforms. I understand that I can withdraw my consent at any time.*"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Submit Enquiry"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 4,
+   "repeats": [
+    {
+     "unitSelector": "DIV.section__inner",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "Register for Webinar",
+     "href": "/event-registration"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 0,
+   "repeats": []
+  }
+ ]
+}

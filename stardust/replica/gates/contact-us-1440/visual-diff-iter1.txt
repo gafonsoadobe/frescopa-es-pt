@@ -1,0 +1,215 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/contact-us-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/contact-us-1440/live-snapshot.json (frozen 2026-12-23T00:41:35.695Z) — no live navigation; proto-full.png = stardust/replica/gates/contact-us-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2355,
+  "textLen": 905,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c2b38ba805ce302c8f667f398f0ff4cebca85d40.png?width=2000&format=webply&optimize=medium",
+    "natural": "1360x480",
+    "rendered": "1296x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Contact Us",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Customer Service",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Media Contacts",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "FIND YOUR ANSWERS",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Send us a message",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser",
+    "width": 1296,
+    "left": 72
+   },
+   {
+    "sel": "teaser",
+    "width": 1296,
+    "left": 72
+   },
+   {
+    "sel": "field-description",
+    "width": 1286,
+    "left": 77
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 2355,
+  "textLen": 903,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1c2b38ba805ce302c8f667f398f0ff4cebca85d40.png?width=2000&format=webply&optimize=medium",
+    "natural": "1360x480",
+    "rendered": "1296x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Contact Us",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Customer Service",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Media Contacts",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "FIND YOUR ANSWERS",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Send us a message",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser",
+    "width": 1296,
+    "left": 72
+   },
+   {
+    "sel": "section__inner",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "teaser",
+    "width": 1296,
+    "left": 72
+   },
+   {
+    "sel": "contact-form__para",
+    "width": 1286,
+    "left": 77
+   },
+   {
+    "sel": "contact-form__desc",
+    "width": 1286,
+    "left": 77
+   }
+  ]
+ }
+}

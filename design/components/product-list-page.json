@@ -1,0 +1,55 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "product-list-page",
+  "title": "Product list page",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Search-type product list in its captured empty-result state: hidden '0 products' count and a centred pale-yellow notice (warning icon + 'Your search returned no results.'); min-height 700px below 750px as on the source."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "results",
+      "selector": ".plp-results",
+      "description": "Centred column holding the count and the result area (1px top padding: the widget's empty sort row)."
+    },
+    {
+      "part": "count",
+      "selector": ".plp-count",
+      "description": "Product count (hidden while empty)."
+    },
+    {
+      "part": "notice",
+      "selector": ".plp-notice",
+      "description": "No-results notice: 8px radius, rgb(254 252 232) fill, yellow warning icon, brown Baskerville 500 message."
+    },
+    {
+      "part": "list",
+      "selector": ".plp-list",
+      "description": "Live product tiles; rendered only when the commerce passthrough returns products."
+    },
+    {
+      "part": "product",
+      "selector": ".plp-product",
+      "repeats": true,
+      "description": "Live tile: picture and name linked to the product, price."
+    }
+  ],
+  "properties": [
+    {
+      "name": "category",
+      "type": "text",
+      "required": false,
+      "part": "results",
+      "description": "Config row `category | <id>` (source model; text-as-metadata)."
+    },
+    {
+      "name": "url-path",
+      "type": "text",
+      "required": false,
+      "part": "results",
+      "description": "Config row `urlPath | <category path>`; with /config.json present the block queries the commerce catalog service for this path and replaces the empty state when products come back."
+    }
+  ]
+}

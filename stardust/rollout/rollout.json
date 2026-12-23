@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-23T01:55:33.819Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://frescopa.coffee/",
+    "da": {
+      "org": "aemcoder",
+      "site": "d83ff13f",
+      "ref": "main"
+    },
+    "liveHost": "main--d83ff13f--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 98,
+    "discovered": 100,
+    "capped": true,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-23T06:46:13.576Z",
+    "pages": {
+      "total": 98,
+      "verified": 3,
+      "deployed": 95,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 11,
+      "converted": 0,
+      "pending": 11
+    },
+    "verifyFailures": 0
+  }
+}

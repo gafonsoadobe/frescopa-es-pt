@@ -1,0 +1,49 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "video",
+  "title": "Video",
+  "looks": [
+    {
+      "name": "default",
+      "description": "16:9 black frame with 8px radius holding the Dynamic Media player iframe (full authored /play URL, autoplay muted when the URL says so), or a native <video controls> for direct media."
+    },
+    {
+      "name": "inline",
+      "class": "inline",
+      "description": "Card grid (source `video inline`): one card per row, #f7f7f7 card with 8px radius clipping a 16:9 frame; the 3:2 poster (top-aligned, z 1) fills it. No click behaviour (source parity: the source VideoJS player errors and sits under the poster). ul .5em/1.5625em, li 0 0 10px (source leaks); two columns from 768px, odd last card spans."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "frame",
+      "selector": ".video-iframe-wrap",
+      "description": "Relative 16:9 box, radius 8px, black, overflow hidden."
+    },
+    {
+      "part": "player",
+      "selector": ".video-iframe, .video-player",
+      "description": "Absolute full-frame iframe (no border), or the native video element."
+    },
+    {
+      "part": "card",
+      "selector": ".video-card-grid > .video-card-grid-item > .video-card",
+      "description": "inline: .video-container (the poster) and optional .video-card-content (title, description)."
+    }
+  ],
+  "properties": [
+    {
+      "name": "url",
+      "type": "link",
+      "required": true,
+      "part": "player",
+      "description": "Link to a DM /play URL or an mp4/webm/ogg file (rendered as the player, @ew-exempt)."
+    },
+    {
+      "name": "poster",
+      "type": "image",
+      "required": false,
+      "part": "card",
+      "description": "Optional poster picture."
+    }
+  ]
+}

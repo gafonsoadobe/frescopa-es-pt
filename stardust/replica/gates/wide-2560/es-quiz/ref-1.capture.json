@@ -1,0 +1,32 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/es/quiz",
+  "width": 2560,
+  "vh": 900,
+  "height": 2284,
+  "chunks": 3,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/es-quiz/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T05:55:06.708Z",
+    "contentHash": "sha256:272022516b31af9c9c853a9e7e3224bcfa5854c2d93b84ee855510babceafc71"
+  },
+  "at": "2026-12-23T05:55:08.369Z"
+}
