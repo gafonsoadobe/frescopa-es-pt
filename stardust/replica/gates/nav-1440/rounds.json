@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T01:49:00.331Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T01:52:24.324Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "only red is the invisible sign-in lock-icon pairing (content-diff-iter2.txt: MISSING ICON [header] 0x0 empty icon box at 'password' in the hidden account panel), as on index/sustainability; pixel 0.00% (pixel-iter2.json), dh 0, Clipped 0, overflow ok, chrome-parity quiet",
+          "at": "2026-12-23T01:53:07.491Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T04-21-02-238Z",
+          "at": "2026-12-23T04:21:39.846Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T04-47-45-819Z",
+          "at": "2026-12-23T05:07:20.532Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

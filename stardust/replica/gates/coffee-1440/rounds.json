@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T00:01:19.268Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T00:04:31.835Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-23T00:07:45.737Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.00%, Δh 0, clipped 0, no overflow, chrome 100%; only red = hidden account-panel lock svg icon-box pairing (instrument: class-keyed fingerprint), same canon residual accepted on index",
+          "at": "2026-12-23T00:08:35.602Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T03-01-15-341Z",
+          "at": "2026-12-23T03:01:57.144Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T04-42-09-388Z",
+          "at": "2026-12-23T04:42:53.567Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/thanksgiving",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/thanksgiving",
+    "capturedAt": "2026-12-23T06:28:15.590Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/thanksgiving/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-23T06:28:41.610Z"
+}

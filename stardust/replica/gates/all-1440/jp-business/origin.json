@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/jp/business",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/jp-business",
+    "capturedAt": "2026-12-23T03:49:15.013Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/jp-business/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T04:58:06.535Z"
+}

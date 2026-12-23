@@ -1,0 +1,78 @@
+/*
+ * Products (catalog / search-type product list) — the empty-result state the
+ * live LiveSearch PLP widget renders for this page. Values lifted from the
+ * source block CSS (blocks/product-list-page/product-list-page.css: min-height
+ * 700px below 750px) and the widget's computed boxes
+ * (stardust/replica/spec/en-products-*.json, measure.mjs). Shared layers: canon.css.
+ */
+
+/* No Roboto Light on this template (as on machines): the live page resolves weight 300
+   to the regular face (canon back-port note: scope the light face to the home page). */
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('assets/fonts/roboto-regular.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- catalog block ---------- */
+.catalog {
+  min-height: 700px;
+}
+
+.catalog *,
+.catalog *::before,
+.catalog *::after {
+  box-sizing: border-box;
+}
+
+.catalog__results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1px; /* the widget's empty sort row: mb-[1px] */
+}
+
+.catalog__count[hidden] {
+  display: none;
+}
+
+.catalog__empty {
+  padding: 30px 10px;
+}
+
+.catalog__notice {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: rgb(254 252 232);
+}
+
+.catalog__icon {
+  flex-shrink: 0;
+  padding: 2.5px;
+  color: rgb(250 204 21);
+  line-height: 0;
+}
+
+.catalog__icon svg {
+  display: block;
+  width: 12.5px;
+  height: 12.5px;
+}
+
+.section--catalog .catalog__message {
+  margin: 0 0 0 7.5px;
+  font: 500 15.75px/19.6875px var(--font-display);
+  letter-spacing: 0.04em;
+  color: rgb(133 77 14);
+}
+
+@media (width >= 750px) {
+  .catalog {
+    min-height: auto;
+  }
+}

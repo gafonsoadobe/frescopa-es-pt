@@ -1,0 +1,75 @@
+{
+  "writtenBy": "skills/replica/scripts/reference.mjs freeze",
+  "schema": 1,
+  "capturedAt": "2026-12-23T01:03:21.685Z",
+  "url": "https://frescopa.coffee/sustainability",
+  "width": 1440,
+  "vh": 900,
+  "height": 5208,
+  "settle": true,
+  "chunks": 6,
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "primed": true,
+  "prime": {
+    "height": 5208,
+    "pct": 1.19,
+    "heightDelta": 0
+  },
+  "captures": 2,
+  "heights": [
+    5208,
+    5208
+  ],
+  "noiseFloor": 2.02,
+  "heightSpread": 0,
+  "outside": 0,
+  "variable": [
+    {
+      "y": 4272,
+      "h": 576,
+      "pct": 44.7
+    }
+  ],
+  "variableShare": 11.06,
+  "maskArg": "4272:576",
+  "stable": true,
+  "reason": null,
+  "frozenAt": "2026-12-23T01:03:54.153Z",
+  "flags": {
+    "consent": null,
+    "dismiss": null,
+    "noDismiss": false,
+    "locale": null,
+    "vh": null,
+    "headed": false,
+    "holdTimers": 2000
+  },
+  "thresholds": {
+    "floorMax": 1,
+    "heightMax": 8,
+    "variableMax": 50,
+    "band": 20,
+    "bandMin": 0.5,
+    "pad": 8
+  },
+  "snapshot": {
+    "file": "live-snapshot.json",
+    "capturedAt": "2026-12-23T01:03:20.004Z",
+    "contentHash": "sha256:e969faf20c256dca375ff94f24bc5ded7d462eb6600d2533fe6cb9fd68aa9748"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "pageType": "sustainability",
+  "type": "sustainability",
+  "archetype": "sustainability",
+  "slug": "sustainability",
+  "liveUrl": "https://frescopa.coffee/sustainability",
+  "prototype": "stardust/prototypes/sustainability-proposed.html",
+  "css": [
+    "stardust/prototypes/canon.css",
+    "stardust/prototypes/sustainability.css"
+  ],
+  "js": [
+    "stardust/prototypes/canon.js"
+  ],
+  "sharedLayers": {
+    "canon": "stardust/prototypes/canon.css + canon.js imported unchanged (header/footer markup copied from subscription-proposed.html; login redirect set to %2Fsustainability)",
+    "assets": "stardust/prototypes/assets/ (fonts, icons); images and the dm-video iframe hot-linked from the source origins"
+  },
+  "canonBackport": [
+    "sustainability.css: the full-height teaser and numbered-card (.steps/.step) modules plus the Roboto 300 → roboto-regular re-point are copies of subscription.css — back-port one teaser module, one numbered-cards module and the light-face scoping into canon",
+    "sustainability.css: `.teaser__desc p + p, .step__body p + p { margin-top: 0; margin-bottom: 1em }` — the source's p + p rhythm still applies inside blocks; the block-rhythm override (0.5em/1.5625em) otherwise beats canon's p + p. Not visible on subscription (one p per block); belongs with the module rules in canon",
+    "sustainability.css: dm-video module (.dm-video__frame 16:9, radius 8, black; absolute iframe) lifted from blocks/dm-video/dm-video.css — new shared module candidate",
+    "sustainability-proposed.html: section with default-content h2 + cards block carries one .section__inner per wrapper (--default / --steps), as on locations"
+  ],
+  "sourceSpecCompare": {
+    "360": "exit 0: 0 section deltas, total offset 0px, 0 node(s) off, 0 missing, 0 extra (page 9730 = 9730)",
+    "1440": "exit 0: 0 section deltas, total offset 0px, 0 node(s) off, 0 missing, 0 extra (page 5208 = 5208)"
+  },
+  "breakpoints": {
+    "360": {
+      "iterations": 2,
+      "rounds": {
+        "counted": 2,
+        "labels": [
+          "iter1 (--full)",
+          "iter2 (--full, confirmation, post-motion)"
+        ],
+        "decision": "accept-residual",
+        "ledger": "stardust/replica/gates/sustainability-360/rounds.json"
+      },
+      "result": {
+        "pixelPct": 0.17,
+        "differingPixels": 5763,
+        "offsets": "alignment not used (no offset step)",
+        "heightDelta": 0,
+        "contentDiff": {
+          "structuralRed": 1,
+          "nothingLostYellow": 0,
+          "advisory": 2
+        },
+        "visualFlags": "none",
+        "clipped": 0,
+        "overflow": "none (scrollWidth 360 = viewport)",
+        "chromeParity": "1 delta: EXTRA 'Sign in' (off-viewport live link, same as index/machines/subscription/locations)",
+        "clipAdvisory": "horizontal 4 (TEXT X-CUT 25px: teaser title + description lines run to x 361 past the 312px teaser box — the source's own min-content overflow of 'Sustainability' at 54px, identical on live spec section 1 w 297; advisory, not a hard assert)",
+        "pass": false,
+        "status": "residual-accepted"
+      },
+      "justified": [
+        {
+          "probe": "content",
+          "flag": "🔴 MISSING ICON [header] empty icon box (0×0) at \"password\"",
+          "why": "hidden account sign-in panel (same as index/machines/subscription/contact-us/locations): source lock svg class dropin-input__field-icon--left vs the canon svg; not visible at rest (invisible-only red)"
+        },
+        {
+          "probe": "chrome-parity",
+          "flag": "EXTRA \"Sign in\" (header, 360)",
+          "why": "source tools row overflows the 360 viewport; live link not registered as visible (same as index/machines/subscription/locations)"
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\", search input \"Search\"",
+          "why": "canon chrome semantics (role parity); advisory"
+        }
+      ],
+      "residuals": [
+        {
+          "region": "header account panel (hidden)",
+          "pct": 0,
+          "cause": "instrument pairing: icon-box fingerprint (see index)",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "evidence": "stardust/replica/gates/sustainability-360/"
+    },
+    "1440": {
+      "iterations": 2,
+      "rounds": {
+        "counted": 2,
+        "labels": [
+          "iter1 (--full)",
+          "iter2 (--full, confirmation, post-motion)"
+        ],
+        "decision": "accept-residual",
+        "ledger": "stardust/replica/gates/sustainability-1440/rounds.json"
+      },
+      "result": {
+        "pixelPct": 2.85,
+        "differingPixels": 190142,
+        "offsets": "alignment not used (no offset step)",
+        "heightDelta": 0,
+        "contentDiff": {
+          "structuralRed": 1,
+          "nothingLostYellow": 0,
+          "advisory": 2
+        },
+        "visualFlags": "none",
+        "clipped": 0,
+        "overflow": "none (scrollWidth 1440 = viewport)",
+        "chromeParity": "✓ within tolerance",
+        "capProbe": "PASS at 2560 — 0 of 4 rows failed (stardust/replica/gates/sustainability-2560/cap-iter.json), first probe",
+        "pass": false,
+        "status": "residual-accepted"
+      },
+      "justified": [
+        {
+          "probe": "content",
+          "flag": "🔴 MISSING ICON [header] empty icon box (0×0) at \"password\"",
+          "why": "hidden account sign-in panel (same as index/machines/subscription/contact-us/locations): source lock svg class dropin-input__field-icon--left vs the canon svg; not visible at rest (invisible-only red)"
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\", search input \"Search\"",
+          "why": "canon chrome semantics (role parity); advisory"
+        },
+        {
+          "probe": "pixel",
+          "flag": "hot band y 4000–4500 26.4% (dm-video iframe y 4078–4830)",
+          "why": "the autoplaying Dynamic Media video (same iframe src, autoplay=true&muted=true on both sides) shows a different frame per capture; the reference mask covers rows 4272–4848 only. crop-compare live vs build: 0.00% for y 0–4070 and 0.00% for the footer y 4840–5208, so every differing pixel is video content"
+        }
+      ],
+      "residuals": [
+        {
+          "region": "header account panel (hidden)",
+          "pct": 0,
+          "cause": "instrument pairing: icon-box fingerprint (see index)",
+          "flaggedFor": "delivery"
+        },
+        {
+          "region": "dm-video iframe (y 4078–4272 unmasked)",
+          "pct": 2.85,
+          "cause": "timer-driven third-party video frame (authored-volatile media), not layout",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "evidence": "stardust/replica/gates/sustainability-1440/"
+    }
+  },
+  "dynamic": [
+    "dm-video (Dynamic Media player): embed passthrough — the same adobeaemcloud.com /play iframe URL (autoplay, muted, smartcrop, customcss) and allow list as the source dm-video block",
+    "search form is static on the source too; chrome endpoints carried by canon"
+  ],
+  "motion": {
+    "observed": "live: text-decoration-color 500ms transition on links, nav-tools-panel--show on search click; header scroll-morph, teaser, card, card image, card heading, video frame, nav and footer link hovers dead (no measured hover diff); the iframe video autoplays inside its cross-origin frame (not observable by motion-observe; carried by the identical embed URL)",
+    "implemented": "canon link transition + panel toggle; video autoplay via the same embed URL (no page-layer motion code)",
+    "dead": [
+      "header scroll-morph",
+      "teaser hover",
+      "card hover",
+      "card image hover",
+      "card heading hover",
+      "video frame hover",
+      "nav link hover",
+      "footer link hover",
+      "search widget frame change"
+    ],
+    "compare": "2 parity, 0 missing, 0 extra (motion-compare.mjs)",
+    "postMotionPixel": "confirmation rounds after the motion pass: 1440 iter2 2.85% (iter1 2.80%, video frame only), 360 iter2 0.17% (= iter1; no code change from motion)",
+    "evidence": [
+      "stardust/replica/motion/sustainability-live.json",
+      "stardust/replica/motion/sustainability-proto.json",
+      "stardust/replica/motion/sustainability-compare.json"
+    ]
+  },
+  "register": [
+    "R-04 inherited (full-height teaser text column scroll container below 900px, from the gated subscription module); no new entry — nothing on this page breaks a hard assert"
+  ],
+  "status": "residual-accepted",
+  "approvedBy": "hands-off"
+}

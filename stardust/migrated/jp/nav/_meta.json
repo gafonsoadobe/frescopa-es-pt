@@ -1,0 +1,88 @@
+{
+  "slug": "jp-nav",
+  "type": "chrome",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "f9bff24dae83",
+    "footer": "a60595394cf2",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "ヘッダ",
+    "description": "$ 35から送料無料&amp;コードFrescopaで無料のコーヒーサンプル。",
+    "canonical": null,
+    "lang": "ja"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "ヘッダ",
+    "description": "$ 35から送料無料&amp;コードFrescopaで無料のコーヒーサンプル。",
+    "url": "https://frescopa.coffee/jp/nav"
+  },
+  "migratedAt": "2026-12-23T04:24:11Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "774e58ffe9aa",
+  "sourceProposedSha": "16ffbc29c827",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "content-diff.mjs capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-chrome/cd-cluster-chrome.log)",
+    "content-fidelity": "deployed in foundation unit (ledger-foundation.json); served .plain.html (aem.page = aem.live) vs source .plain.html: text, images, icons identical; hrefs identical except .html suffix localized (stardust/.work/cluster-chrome/verify.log)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "missing-h1",
+      "source": "no <h1> (source chrome document; h6 headings only)",
+      "target": "no <h1>; source parity",
+      "reason": "source parity: the source document has no h1; never fabricated"
+    }
+  ],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2Fnav",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/nav/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "jp/nav/_meta.json",
+  "driverVersion": "1"
+}

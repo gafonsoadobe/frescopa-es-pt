@@ -1,0 +1,56 @@
+{
+  "/en/drafts/jalagari/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:43:26.716Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:43:33.073Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:43:37.873Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:43:43.049Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:43:47.599Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/variations/machines": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:43:52.685Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

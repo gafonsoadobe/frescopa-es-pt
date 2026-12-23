@@ -1,0 +1,147 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/about-us-1440/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/about-us-1440/live-snapshot.json (frozen 2026-12-23T01:25:18.078Z) — no live navigation; proto-full.png = stardust/replica/gates/about-us-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 808,
+  "textLen": 1251,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "About Us",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our Story",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What We Do",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why Frescopa?",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": []
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 808,
+  "textLen": 1251,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "About Us",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Our Story",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What We Do",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why Frescopa?",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "section__inner",
+    "width": 1424,
+    "left": 8
+   }
+  ]
+ }
+}

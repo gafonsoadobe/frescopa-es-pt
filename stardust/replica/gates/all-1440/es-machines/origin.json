@@ -1,0 +1,23 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/es/machines",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/es-machines",
+    "capturedAt": "2026-12-23T02:47:11.718Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/es-machines/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-condensed-fallback",
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal",
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T04:52:38.514Z"
+}

@@ -1,0 +1,83 @@
+{
+  "/es/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:08:47.480Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:08:47.481Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:08:53.549Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:08:53.819Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:08:58.407Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/footer": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:08:58.427Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:09:03.125Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/nav": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:09:03.281Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/about-us": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:09:18.853Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

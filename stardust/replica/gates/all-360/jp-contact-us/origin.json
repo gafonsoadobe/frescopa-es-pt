@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/jp/contact-us",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/jp-contact-us",
+    "capturedAt": "2026-12-23T03:25:28.693Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-360/jp-contact-us/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:18:28.024Z"
+}

@@ -1,0 +1,53 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/locations-360/diff-iter1.png",
+    "json": "stardust/replica/gates/locations-360/pixel-iter1.json",
+    "pct": 0.04,
+    "alignedPct": 0.04,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-23T00:38:16.876Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/locations-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/locations-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/locations-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/locations-360/clip-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/locations-360/live-snapshot.json",
+    "capturedAt": "2026-12-23T00:38:14.885Z",
+    "contentHash": "sha256:5613f96694cef4e0828eca27b9b0b6cb28f0f1c7c2c7c3923a32bd92d944f295"
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-12-23T00:39:09.265Z"
+}

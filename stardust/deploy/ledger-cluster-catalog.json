@@ -1,0 +1,29 @@
+{
+  "/es/products": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:48:55.149Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/products": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:49:00.417Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/products": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:49:04.950Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

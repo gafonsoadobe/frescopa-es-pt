@@ -1,0 +1,12 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frescopa.coffee/search
+  no cap origin — content runs 2560px wide at 2560 (fluid)
+  modules  0 sections: none capped · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root body.appear > main
+build  http://localhost:8791/search-proposed.html
+  no cap origin — content runs 2560px wide at 2560 (fluid)
+  modules  0 sections: none capped · full-bleed ×0
+  contentMaxWidth fluid · shellMaxWidth fluid · root body > main
+rows
+  ✓ content cap: fluid on both sides — no wrapper, no shared module cap
+cap-probe: PASS at 2560 — 0 of 1 rows failed (evidence stardust/replica/gates/search-2560/cap-iter.json)

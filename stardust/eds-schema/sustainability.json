@@ -1,0 +1,282 @@
+{
+ "source": "http://localhost:8791/sustainability-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Frescopa & Sustainability"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "At Frescopa, sustainability isn’t a side project."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "It’s how we earn trust with every cup."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "From the farms we partner with, to the machines we build, to the way our coffee houses operate day to day, we are committed to doing business responsibly and improving over time."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 4,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Our sustainability focus covers these core areas:"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Coffee and Tea Sourcing"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Ethical, transparent, and farmer-first."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Great coffee and tea begin with the people and places that grow them. Frescopa is committed to responsible sourcing that supports farmers, protects ecosystems, and delivers consistent quality."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Long-term partnerships"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "We prioritise long-term supplier relationships wherever possible. Stable buying commitments help farmers invest in quality, their communities, and sustainable farming practices."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Responsible farming practices"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "We work with suppliers who can demonstrate responsible environmental and labour practices. These expectations are aligned with widely recognised industry standards focused on economic, social, and environmental responsibility."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Continuous improvement"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Sustainability is a journey. Rather than claiming perfection, we focus on continuous improvement and learning from proven farmer-support and quality programs across the coffee and tea industry."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Transparency for customers"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "As Frescopa grows, we will continue to increase transparency around origin, seasonality, and sourcing practices so customers can make informed choices about what they drink."
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "Machine Manufacturing"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Built to last. Designed to be maintained."
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "We believe the most sustainable machine is the one that doesn’t need to be replaced. Frescopa coffee machines are designed with longevity and responsible manufacturing in mind."
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Durability by design"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Our machines are engineered for long-term use, with robust components and quality control processes that reduce premature failure."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Repairability and service"
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "We design for maintenance, not disposal. Machines are built with serviceability in mind, using modular components and replaceable parts to extend product life."
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Responsible materials and packaging"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Where possible, we prioritise responsibly sourced materials and work with manufacturing partners who meet high environmental and ethical standards. We continually review packaging choices to reduce waste and environmental impact."
+    },
+    {
+     "role": "heading",
+     "order": 21,
+     "text": "Stores and Coffee Houses"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Lower impact, better experience."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Our coffee houses are where sustainability becomes tangible. From cups and cleaning to water, energy, and waste, we aim to reduce environmental impact while maintaining a great customer experience."
+    },
+    {
+     "role": "body",
+     "order": 24,
+     "text": "Reducing single-use waste"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "We encourage the use of reusable cups and in-store serve-ware wherever practical. We continue to improve takeaway packaging choices in line with local recycling and composting capabilities."
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Water stewardship"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Water is a critical resource in coffee production and preparation. In our stores, we focus on efficient equipment, smart cleaning practices, and ongoing efforts to reduce unnecessary water use."
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Energy efficiency"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "We work to improve energy efficiency across equipment, refrigeration, and store operations. Where feasible, we explore renewable energy options in line with local infrastructure and lease arrangements."
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Effective waste separation"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "We design waste systems that are simple and practical for staff, improving recycling outcomes and reducing contamination."
+    },
+    {
+     "role": "heading",
+     "order": 32,
+     "text": "Circularity and End-of-Life"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Nothing valuable should be thrown away."
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Frescopa is committed to building circular practices into our operations. This includes reducing waste, increasing reuse, and supporting recycling systems where local infrastructure exists."
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "We continue to learn from established circular economy models within the coffee industry and apply those learnings to our own products and operations."
+    },
+    {
+     "role": "body",
+     "order": 36,
+     "text": "Our commitment is to be clear about what can be recycled, reused, or returned — and to be transparent where limitations exist."
+    },
+    {
+     "role": "heading",
+     "order": 37,
+     "text": "Transparency & Goals"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Progress you can track."
+    },
+    {
+     "role": "body",
+     "order": 39,
+     "text": "Sustainability should be measurable and visible. Over time, Frescopa will publish:"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "• Clear coffee and tea sourcing standards"
+    },
+    {
+     "role": "body",
+     "order": 41,
+     "text": "• Updates on machine durability and repair initiatives"
+    },
+    {
+     "role": "body",
+     "order": 42,
+     "text": "• Store-level actions across waste, water, and energy"
+    },
+    {
+     "role": "body",
+     "order": 43,
+     "text": "We believe honest reporting and realistic goals matter more than bold claims."
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.section__inner",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [],
+   "imgCount": 0,
+   "editableTexts": 0,
+   "repeats": []
+  }
+ ]
+}

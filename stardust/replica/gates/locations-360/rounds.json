@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T00:39:09.293Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T00:52:20.650Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "only red is the invisible sign-in lock-icon pairing (content-diff-iter2.txt: MISSING ICON [header] 0x0 empty icon box in the hidden account panel), same residual accepted on index/machines/subscription; pixel 0.04% (pixel-iter2.json), dh 0, Clipped 0, overflow ok, cap-probe PASS",
+          "at": "2026-12-23T00:52:27.976Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T02-24-38-532Z",
+          "at": "2026-12-23T02:25:19.606Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T05-09-24-382Z",
+          "at": "2026-12-23T05:26:13.683Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

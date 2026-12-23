@@ -1,0 +1,312 @@
+/*
+ * quiz — content-fragment coffee quiz (image-option questions, slider question, result
+ * panel). Values from the gated prototype stardust/prototypes/quiz.css (lifted from the
+ * source blocks/quiz/quiz.css); class names are the source block's own.
+ */
+
+/* ---------- question step ---------- */
+.quiz .quiz-inner-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1080px;
+  margin: 40px auto;
+  padding: 0;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.quiz .quiz-inner-container h2 {
+  margin-bottom: 32px;
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: #7a4a2f;
+  text-align: center;
+}
+
+.quiz .quiz-options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  margin-bottom: 32px;
+  padding: 40px 0;
+  border-top: 1px solid #eba439;
+  border-bottom: 1px solid #eba439;
+}
+
+.quiz .quiz-option {
+  position: relative;
+  min-width: 180px;
+  max-width: 520px;
+  min-height: 80px;
+  margin-bottom: 30px;
+  padding: 0;
+  border: none;
+  background: none;
+  font: 400 32px/24px var(--font-display);
+  color: #7a4a2f;
+  cursor: pointer;
+  opacity: 1;
+  animation: quiz-fade-in 2s ease-in 1;
+}
+
+.quiz .quiz-option-img-wrapper-cover,
+.quiz .quiz-option-img-wrapper-icon {
+  position: relative;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.quiz .quiz-option-img-wrapper-cover img,
+.quiz .quiz-option-img-wrapper-icon img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  border: none;
+  box-shadow: none;
+}
+
+.quiz .quiz-option-img-wrapper-cover::after,
+.quiz .quiz-option-img-wrapper-icon::after {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  z-index: 2;
+  border: 3px solid #eba439;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+/* hover (observed live): the frame fades in (0.5s), the cover image dims (filter 1s) */
+.quiz .quiz-option-img-wrapper-cover:hover::after,
+.quiz .quiz-option-img-wrapper-icon:hover::after {
+  opacity: 1;
+}
+
+.quiz .quiz-option-img-wrapper-cover img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.quiz .quiz-option-img-wrapper-icon img {
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: scale-down;
+}
+
+.quiz .quiz-option-img-wrapper-cover:hover img {
+  filter: brightness(0.7);
+  transition: filter 1s;
+}
+
+.quiz .quiz-option-img-wrapper-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 365px;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgb(0 0 0 / 12%);
+}
+
+.quiz .quiz-option-description {
+  margin-top: 20px;
+}
+
+.quiz .quiz-progress {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #58181d;
+}
+
+/* ---------- slider question ---------- */
+.quiz .quiz-options-sliders {
+  flex-direction: column;
+  gap: 32px;
+}
+
+.quiz .quiz-slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 90%;
+  margin-bottom: 18px;
+  padding: 18px 24px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+}
+
+.quiz .quiz-slider-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.quiz .quiz-slider-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7a4a2f;
+}
+
+.quiz .quiz-slider-label.right {
+  text-align: right;
+}
+
+.quiz .quiz-slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 8px;
+  outline: none;
+  background: #e0e0e0;
+  accent-color: #f4a32c;
+}
+
+/* ---------- result panel ---------- */
+.quiz .profile-heading {
+  margin-top: 58px;
+  margin-bottom: 0;
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: #58181d;
+  text-align: center;
+}
+
+.quiz .quiz-result {
+  max-width: 100%;
+  margin: 16px auto;
+  padding: 48px 32px 40px;
+  border-radius: 18px;
+  background: #e05633;
+  box-shadow: 0 4px 24px rgb(0 0 0 / 7%);
+  font-size: 18px;
+  color: #fff;
+  text-align: center;
+}
+
+.quiz .quiz-result h1 {
+  margin-bottom: 16px;
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 400;
+  color: #fff;
+  text-align: center;
+}
+
+.quiz .quiz-result h2 {
+  margin-top: 40px;
+  margin-bottom: 0;
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: #fff;
+}
+
+.quiz .quiz-result p {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.quiz .profile-subtitle {
+  margin-bottom: 18px;
+  font-style: italic;
+  text-align: center;
+}
+
+.quiz .login-form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 40px 32px 32px;
+}
+
+.quiz .login-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.quiz .login-label {
+  margin-bottom: 7px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #58181d;
+  text-align: left;
+}
+
+.quiz .login-input {
+  margin-bottom: 30px;
+  padding: 12px 14px;
+  border: 2px solid #eba439;
+  border-radius: 50px;
+  background: #fafbfc;
+  box-shadow: 0 1px 2px rgb(30 58 76 / 4%);
+  font-size: 20px;
+  color: #1e3a4c;
+}
+
+.quiz .login-input:focus {
+  border: 1.5px solid #e05633;
+  outline: none;
+}
+
+.quiz .login-forgot {
+  display: block;
+  margin: 14px auto 0;
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.quiz .login-bottom-text {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #58181d;
+  text-align: center;
+}
+
+.quiz .login-create {
+  margin-left: 4px;
+  font-weight: 500;
+  color: #a33532;
+  text-decoration: underline;
+}
+
+@keyframes quiz-fade-in {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* source quiz.css: `@media (width <= 700px)` */
+@media (width <= 700px) {
+  .quiz .quiz-inner-container,
+  .quiz .quiz-result {
+    max-width: 98vw;
+    padding: 18px 4vw;
+  }
+
+  .quiz .quiz-option {
+    min-width: 120px;
+    padding: 16px 8px;
+    font-size: 10px;
+  }
+}

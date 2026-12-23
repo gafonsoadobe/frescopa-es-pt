@@ -1,0 +1,272 @@
+{
+ "source": "http://127.0.0.1:8795/migrated/content/frescopa/es/index.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "MyBarista Coffee Quiz"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "¡Tu café perfecto está a solo cuatro preguntas de distancia!!"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Take our Coffee Quiz",
+     "href": "../../../quiz/index.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Fall in love with rich aromas and bold flavors—every single day"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "With a MyBarista subscription, savor hand-selected coffees—each chosen for their unique taste and aroma—delivered right to your door every month. Experience new flavors, curated for your lifestyle."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Shop Now",
+     "href": "../../../subscription/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "3",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Try a new roast at a Fréscopa near you!"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "4",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Los más vendidos de Fréscopa."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Mezcla de la casa- Tueste medio"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "$14.99"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "COMPRAR AHORA",
+     "href": "../../../content/frescopa/es/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Máquina inteligente Fréscopa"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "$249.99"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Mostrar ahora",
+     "href": "../../../content/frescopa/es/machines/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Termo de viaje aislado"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "$39.99"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "COMPRAR AHORA",
+     "href": "../../../content/frescopa/accessories/index.html"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.seller",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "5",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Compre todos los productos de Fréscopa."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Máquinas de café"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Café en bolsas"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Cápsulas de café"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Paquetes"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Accesorios"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.tile",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "6",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Eleva tu juego de café"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Experimente las notas brillantes y cítricas y el final suave de Morning Muse Light Roast. Un comienzo perfecto para cualquier día."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Aprende más",
+     "href": "../../../content/frescopa/es/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Tu café. En la puerta de tu casa."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Inicie una para recibir una variedad cuidadosamente seleccionada de cafés que se le enviará cada mes. A medida que califique los cafés que pruebe, ajustaremos su perfil de sabor para ofrecerle sabores que creemos que le encantarán."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "suscripción a MyBarista"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Empezar ahora",
+     "href": "../../../content/frescopa/es/subscription/index.html"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.feature",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "7",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "¡Recompensas no reclamadas es un regalo perdido!"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Surprise your loved ones with the ultimate coffee experience. Our gift cards are the perfect way to share the joy of a freshly brewed cup from our top-of-the-line coffee machines."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Claim Rewards",
+     "href": "../../../signup/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+  "/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:01.527Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:07.641Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:13.248Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:18.324Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:23.404Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:29.737Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:34.568Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:39.787Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:44.583Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/accessories": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:49.186Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:54.301Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/tea": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:16:58.795Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

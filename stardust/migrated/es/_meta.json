@@ -1,0 +1,91 @@
+{
+  "slug": "es",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-98362e3",
+    "candidate-73b2cc0",
+    "candidate-c8d3756",
+    "candidate-a4402e7"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "98f9844b9925",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frescopa - Café, Té y Accesorios",
+    "description": "Experimenta las notas brillantes y cítricas y el final suave de Morning Muse Light Roast. Un comienzo perfecto para cualquier día.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa - Café, Té y Accesorios",
+    "description": "Experimenta las notas brillantes y cítricas y el final suave de Morning Muse Light Roast. Un comienzo perfecto para cualquier día.",
+    "url": "https://frescopa.coffee/es/"
+  },
+  "migratedAt": "2026-12-23T03:59:34Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f5607202180b",
+  "sourceProposedSha": "ac2697f577e2",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (source CSS mirror) vs render (stardust/.work/rollout/cluster-landing/cd-es.txt): main 0 red / 0 nothing-lost; header/footer reds are canon chrome (frozen foundation) + the known hidden sign-in icon residual"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fes%2F",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/signup",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es/index.html",
+  "outputPathDefault": null,
+  "sidecar": "es/_meta.json",
+  "driverVersion": "1"
+}

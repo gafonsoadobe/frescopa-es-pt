@@ -1,0 +1,979 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-22T22:46:07.316Z",
+    "readArtifacts": [
+      "stardust/current/pages/*.html"
+    ],
+    "synthesizedInputs": []
+  },
+  "modules": [
+    {
+      "id": "candidate-c2b4fe1",
+      "name": "teaser",
+      "source": "EDS block class data-block-name=\"teaser\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "repeat",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "en",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "en-coffee",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "en-machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "en-tea",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "en-subscription",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "en-drafts-jalagari-machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-accessories",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-business",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-contact-us",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-coffee",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-quiz",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-sustainability",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-tea",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "fr-subscription",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "coffee",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "accessories",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "business",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "sustainability",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "subscription",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "quiz",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "contact-us",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "thanksgiving",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "thanks-giving",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-coffee",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-accessories",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-business",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-contact-us",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-quiz",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-subscription",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-sustainability",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "es-tea",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-accessories",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-business",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-coffee",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-contact-us",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-quiz",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-subscription",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-sustainability",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "jp-tea",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "variations-subscription-var1",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "variations-machines",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "content-frescopa-es",
+          "selector": "main .teaser.block"
+        },
+        {
+          "slug": "experiments-value-prop-headline-test-challenger-1",
+          "selector": "main .teaser.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-73b2cc0",
+      "name": "store-locator",
+      "source": "EDS block class data-block-name=\"store-locator\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "media",
+          "type": "embed",
+          "required": false
+        },
+        {
+          "name": "form",
+          "type": "form",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "repeat",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "en",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "en-coffee",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "en-locations",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "en-drafts-jalagari-signup1",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "fr",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "fr-coffee",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "fr-locations",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "fr-signup",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "es",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "jp",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "coffee",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "locations",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "es-coffee",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "es-locations",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "es-signup",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "jp-coffee",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "jp-locations",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "jp-signup",
+          "selector": "main .store-locator.block"
+        },
+        {
+          "slug": "content-frescopa-es",
+          "selector": "main .store-locator.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-aa7debd",
+      "name": "product-list-page-custom",
+      "source": "EDS block class data-block-name=\"product-list-page-custom\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        },
+        {
+          "name": "items",
+          "type": "repeat",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-coffee",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "en-machines",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "en-tea",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "en-drafts-jalagari-machines",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "fr-accessories",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "fr-machines",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "fr-coffee",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "fr-tea",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "coffee",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "accessories",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "machines",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "es-coffee",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "es-accessories",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "es-machines",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "es-tea",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "jp-accessories",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "jp-coffee",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "jp-machines",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "jp-tea",
+          "selector": "main .product-list-page-custom.block"
+        },
+        {
+          "slug": "variations-machines",
+          "selector": "main .product-list-page-custom.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-d00b398",
+      "name": "form",
+      "source": "EDS block class data-block-name=\"form\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "form",
+          "type": "form",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "en-drafts-jalagari-signup",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "en-drafts-jalagari-signup1",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "en-drafts-jalagari-machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "fr-machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "fr-contact-us",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "fr-signup",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "contact-us",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "es-contact-us",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "es-machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "es-signup",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "jp-contact-us",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "jp-machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "jp-signup",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "variations-machines",
+          "selector": "main .form.block"
+        },
+        {
+          "slug": "content-forms-af-frescopa-enquire",
+          "selector": "main .form.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c8d3756",
+      "name": "cards",
+      "source": "EDS block class data-block-name=\"cards\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "en",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "en-subscription",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "fr",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "fr-subscription",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "es",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "jp",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "sustainability",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "subscription",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "thanksgiving",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "thanks-giving",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "es-subscription",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "jp-subscription",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "variations-subscription-var1",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "content-frescopa-es",
+          "selector": "main .cards.block"
+        },
+        {
+          "slug": "experiments-value-prop-headline-test-challenger-1",
+          "selector": "main .cards.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-98362e3",
+      "name": "offer",
+      "source": "EDS block class data-block-name=\"offer\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "main .offer.block"
+        },
+        {
+          "slug": "en",
+          "selector": "main .offer.block"
+        },
+        {
+          "slug": "fr",
+          "selector": "main .offer.block"
+        },
+        {
+          "slug": "es",
+          "selector": "main .offer.block"
+        },
+        {
+          "slug": "jp",
+          "selector": "main .offer.block"
+        },
+        {
+          "slug": "content-frescopa-es",
+          "selector": "main .offer.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-a4402e7",
+      "name": "reward",
+      "source": "EDS block class data-block-name=\"reward\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "index",
+          "selector": "main .reward.block"
+        },
+        {
+          "slug": "en",
+          "selector": "main .reward.block"
+        },
+        {
+          "slug": "fr",
+          "selector": "main .reward.block"
+        },
+        {
+          "slug": "es",
+          "selector": "main .reward.block"
+        },
+        {
+          "slug": "jp",
+          "selector": "main .reward.block"
+        },
+        {
+          "slug": "content-frescopa-es",
+          "selector": "main .reward.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-565cecd",
+      "name": "article",
+      "source": "EDS block class data-block-name=\"article\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-coffee",
+          "selector": "main .article.block"
+        },
+        {
+          "slug": "fr-coffee",
+          "selector": "main .article.block"
+        },
+        {
+          "slug": "coffee",
+          "selector": "main .article.block"
+        },
+        {
+          "slug": "es-coffee",
+          "selector": "main .article.block"
+        },
+        {
+          "slug": "jp-coffee",
+          "selector": "main .article.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-c7f7f02",
+      "name": "product-list-page",
+      "source": "EDS block class data-block-name=\"product-list-page\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "en-products",
+          "selector": "main .product-list-page.block"
+        },
+        {
+          "slug": "fr-products",
+          "selector": "main .product-list-page.block"
+        },
+        {
+          "slug": "es-products",
+          "selector": "main .product-list-page.block"
+        },
+        {
+          "slug": "jp-products",
+          "selector": "main .product-list-page.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-4f1b1db",
+      "name": "columns",
+      "source": "EDS block class data-block-name=\"columns\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "fr-footer",
+          "selector": "main .columns.block"
+        },
+        {
+          "slug": "footer",
+          "selector": "main .columns.block"
+        },
+        {
+          "slug": "es-footer",
+          "selector": "main .columns.block"
+        },
+        {
+          "slug": "jp-footer",
+          "selector": "main .columns.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-d501d3e",
+      "name": "quiz",
+      "source": "EDS block class data-block-name=\"quiz\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "heading",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "fr-quiz",
+          "selector": "main .quiz.block"
+        },
+        {
+          "slug": "quiz",
+          "selector": "main .quiz.block"
+        },
+        {
+          "slug": "es-quiz",
+          "selector": "main .quiz.block"
+        },
+        {
+          "slug": "jp-quiz",
+          "selector": "main .quiz.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-ffbaf58",
+      "name": "video",
+      "source": "EDS block class data-block-name=\"video\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "body",
+          "type": "richtext",
+          "required": false
+        },
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "media",
+          "type": "embed",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "fr-sustainability",
+          "selector": "main .video.block"
+        },
+        {
+          "slug": "es-sustainability",
+          "selector": "main .video.block"
+        },
+        {
+          "slug": "jp-sustainability",
+          "selector": "main .video.block"
+        }
+      ],
+      "status": "candidate"
+    },
+    {
+      "id": "candidate-05608fa",
+      "name": "sticky-cta",
+      "source": "EDS block class data-block-name=\"sticky-cta\" on the source (signal 5, componentsByLandmark)",
+      "slots": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": false
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "required": false
+        }
+      ],
+      "instances": [
+        {
+          "slug": "machines",
+          "selector": "main .sticky-cta.block"
+        },
+        {
+          "slug": "variations-machines",
+          "selector": "main .sticky-cta.block"
+        }
+      ],
+      "status": "candidate"
+    }
+  ]
+}

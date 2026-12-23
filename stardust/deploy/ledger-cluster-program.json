@@ -1,0 +1,110 @@
+{
+  "/business": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:20.635Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/subscription": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:26.432Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/business": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:32.502Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/subscription": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:37.795Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/experiments/value-prop-headline-test/challenger-1": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:42.758Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/business": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:47.348Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/subscription": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:52.689Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/business": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:43:57.710Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/subscription": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:44:02.667Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/thanks-giving": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:44:07.945Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/thanksgiving": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:44:13.515Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/variations/subscription-var1": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:44:18.601Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

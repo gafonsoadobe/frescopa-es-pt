@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-22T23:41:48.411Z",
+          "verdict": "fail",
+          "kind": "first",
+          "overflow": true
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-22T23:45:33.732Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-22T23:47:46.116Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.01%, Δh 0, Clipped 0, overflow fixed via R-01, same hidden-panel icon-box red as 1440 (content-diff-iter3.txt); chrome-parity EXTRA 'Sign in' is the off-viewport header link at x380 (source header overflows at 360; live side unseen) — chrome-parity-iter3.txt",
+          "at": "2026-12-22T23:49:01.528Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T03-47-17-084Z",
+          "at": "2026-12-23T03:48:09.402Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T04-18-55-539Z",
+          "at": "2026-12-23T04:19:47.869Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-23T05-09-24-382Z",
+          "at": "2026-12-23T05:22:36.438Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

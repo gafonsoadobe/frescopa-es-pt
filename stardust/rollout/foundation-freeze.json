@@ -1,0 +1,33 @@
+{
+  "frozenAt": "2026-12-23T04:41:55.950Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "1cc3ad79e29d4cfe06e739fb87a8c132b58315c6fbdc38309232389877184ad8",
+    "blocks/footer/footer.js": "3edafbce7b4d4e44446b36cfe3784b08e043342f6471318aaff5fed8889742bb",
+    "blocks/header/header.css": "53d890aa75787d2e824fd3fb33e940d929162542942d9f54906513a51c077243",
+    "blocks/header/header.js": "8a03ac05e940f4d7335daaf0de95690e4d90323434f869cb519b9f48f0e4768e",
+    "fonts/roboto-bold.woff2": "0f53e8b0a717ca4ce313eec62b90d41db62c2f4946259a65c93bf8e84c5b0c44",
+    "fonts/roboto-condensed-bold.woff2": "d4f912f1374a9019d4c71868af13ea4d93c0f17d6f1dc73d68e80a7461dec274",
+    "fonts/roboto-light.woff2": "299f10a52fe1423dd5579ff7e83db8dbea312f1e924f3e06e55839286b4d1c1d",
+    "fonts/roboto-medium.woff2": "3310766b8f58538d07abded74a2babe1acbe1a3ee820d5b8c8265da666f4fb0c",
+    "fonts/roboto-regular.woff2": "796de064b8d80eba7ccacb8ba67d77fdbcdf4b385c844645d452c24537b3108f",
+    "head.html": "0baaff0f55e47242b3a393346340033a9ee4d9f407c3c15444808afb7ea4a65b",
+    "scripts/aem.js": "f92b7a20c6853d5033a34d6f96ddd00eb6053bdc63d253cda3e9728b693ffeb3",
+    "scripts/consent-check.js": "8fbaaef68843e00a19a3e131559411737a081fc058971cfafe2c191a5ba39beb",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "850aaaf84ce8c3a3d7b77e9d8246fe782119e366f15e2e079ae04a21eb2ac74c",
+    "scripts/scripts.js": "ef3c564eae66673eb7df3e75764b48011838b1904b0774ebfcf1047590a78c13",
+    "styles/fonts.css": "400f63edf37b2401c4ea8f530115f007089b62292a692624de1b94ece26bff75",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "3b4dde9287cf06f5dcea7398d66614015fb06eb409db60046912b122f76057ce",
+    "styles/tokens.css": "f48ec6e895867e5df025ae7a6c102cd6bbf39a42770a20aee41b41c394fac4e2"
+  }
+}

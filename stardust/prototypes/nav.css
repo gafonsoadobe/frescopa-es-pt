@@ -1,0 +1,84 @@
+/*
+ * nav (chrome type) — the nav source document served at /nav renders as an
+ * ordinary page: the header and footer around its raw default content
+ * (announce paragraphs, a logo link decorated as a button, the nav list) and
+ * one empty trailing section. Values lifted from the source styles.css
+ * (p / ul rhythm .5em / 1.5625em, p + p 0 / 1em; `main a.button:any-link`;
+ * `.icon { 2.4rem }`) and stardust/replica/spec/nav-*.json.
+ * Shared layers: canon.css + canon.js.
+ */
+
+/* No Roboto Light on this template: weight 300 resolves to the regular face
+   (same as about-us/coffee/machines — canon back-port note). */
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('assets/fonts/roboto-regular.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* styles.css paragraph rhythm: `p, ul { margin: .5em 0 1.5625em }`, `p + p { 0 / 1em }` */
+.section--nav-doc .section__inner p,
+.section--nav-doc .section__inner ul {
+  margin: 0.5em 0 1.5625em;
+}
+
+.section--nav-doc .section__inner p + p {
+  margin-top: 0;
+  margin-bottom: 1em;
+}
+
+.section--nav-doc .section__inner ul {
+  padding-left: 40px;
+}
+
+/* `main a.button:any-link` — the logo link is decorated as a button by the source */
+.nav-doc__logo-btn {
+  box-sizing: border-box;
+  display: inline-block;
+  max-width: 100%;
+  margin: var(--space-small) 0;
+  border: 2px solid transparent;
+  border-radius: var(--radius-pill);
+  padding: 0.5em 1.2em;
+  font: 500 16px/1.25 var(--font-base);
+  letter-spacing: var(--ls-button);
+  text-align: center;
+  text-decoration: none;
+  background-color: var(--c-primary);
+  color: #fff;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* styles.css `.icon { inline-block; 2.4rem }` is overridden by header.css's global
+   `.icon-frescopa_logo { width: 75%; height: 75% }` (100% from 900px); the img keeps
+   `main img { max-width: 100%; width: auto; height: auto }` */
+.nav-doc__logo-btn .icon {
+  display: inline-block;
+  width: 75%;
+  height: 75%;
+}
+
+@media (width >= 900px) {
+  .nav-doc__logo-btn .icon {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.nav-doc__logo-btn .icon img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+}
+
+/* footer.css leaks `.footer p, li { margin: 0 0 10px; font-size: 13px }` onto every li */
+.section--nav-doc .section__inner li {
+  margin: 0 0 10px;
+  font-size: 13px;
+}

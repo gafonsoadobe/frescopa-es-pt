@@ -1,0 +1,135 @@
+/*
+ * video — values from the gated sustainability prototype (lifted from the source
+ * dm-video.css: 16:9 black frame, radius 8, absolute iframe) and the source video.css
+ * (inline card grid) as measured on the live fr/es/jp siblings (1440/360).
+ */
+.video {
+  display: block;
+}
+
+/* source styles.css: `main > .section + .numbered { margin: 20px }` (video section) */
+main > .section + .section.numbered.video-container {
+  margin: 20px;
+}
+
+.video .video-iframe-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #000;
+}
+
+.video .video-iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video .video-player {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: #000;
+}
+
+/* ---------- inline: the source video card grid ---------- */
+
+/* the source's global ul rhythm (.5em / 1.5625em) and the footer.css li leak (0 0 10px) */
+.video.inline .video-card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 0.5em 0 1.5625em;
+  padding: 0;
+  list-style: none;
+}
+
+.video.inline .video-card-grid-item {
+  margin: 0 0 10px;
+}
+
+.video.inline .video-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: #f7f7f7;
+}
+
+.video.inline .video-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background-color: #000;
+}
+
+/* the poster: 3:2, top-aligned, overflowing the 16:9 frame (clipped by the card) */
+.video.inline .video-container > picture {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  display: block;
+  width: 100%;
+}
+
+.video.inline .video-container > img,
+.video.inline .video-container > picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.video.inline .video-container > .video-iframe-wrap {
+  position: absolute;
+  inset: 0;
+  border-radius: 0;
+  aspect-ratio: auto;
+}
+
+.video.inline .video-container > .video-player {
+  height: 100%;
+  border-radius: 0;
+}
+
+.video.inline .video-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+  padding: 24px 34px;
+}
+
+.video.inline .video-card-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.video.inline .video-card-description {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #53565a;
+}
+
+@media (width >= 768px) {
+  .video.inline .video-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .video.inline .video-card-grid-item:nth-child(odd):last-child {
+    grid-column: 1 / -1;
+  }
+}

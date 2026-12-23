@@ -1,0 +1,133 @@
+{
+  "slug": "es-machines",
+  "type": "machines",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-aa7debd",
+    "candidate-d00b398"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "4cf4729551ca",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Máquinas",
+    "description": "",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Máquinas",
+    "description": "",
+    "url": "https://frescopa.coffee/es/machines"
+  },
+  "migratedAt": "2026-12-23T02:40:50Z",
+  "designSha": "7e2c209340e0",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8fa71e9ac33d",
+  "sourceProposedSha": "3fb9fbbf2110",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "content-count",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-machines/cd-es-machines.txt); verbatim teaser, product snapshot, source form definition; h1 deviation logged",
+    "content-count": "content-diff.mjs --profile generic: 0 red / 0 nothing-lost (cd-es-machines.txt)",
+    "variance-probe": "sibling-variance.mjs exit 2 (stardust/rollout/units/cluster-machines.variance.json): content-driven deltas only (source form definition per page, no sticky-cta); variants: form narrow (variations), section columns (jalagari)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "heading-level",
+      "source": "h3 Cafeteras Frescopa",
+      "target": "h1 Cafeteras Frescopa",
+      "reason": "delivery contract needs exactly one h1 and the source page has none (only an empty one from the product list); the teaser styles every heading level alike, 0 px change"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fes%2Fmachines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5125/csm5125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5125/csm5125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5125/csm5125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5131/csm5131",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5131/csm5131",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5131/csm5131",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5148/csm5148",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5148/csm5148",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5148/csm5148",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es/machines/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "es/machines/_meta.json",
+  "driverVersion": "1"
+}

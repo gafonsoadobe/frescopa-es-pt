@@ -1,0 +1,39 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "sticky-cta",
+  "title": "Sticky CTA",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Fixed at bottom 5% / left 50px: brand-blue 14px-radius link, #ffbb63 Baskerville 18px label with a 28px icon."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".sticky-cta-bar",
+      "description": "Holds the moved CTA paragraph."
+    },
+    {
+      "part": "link",
+      "selector": ".sticky-cta a",
+      "description": "The CTA link with the icon moved inside it."
+    }
+  ],
+  "properties": [
+    {
+      "name": "icon",
+      "type": "image",
+      "required": false,
+      "part": "link",
+      "description": "Row 1: icon picture."
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": true,
+      "part": "link",
+      "description": "Row 2: the CTA link."
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "archetype": "https://frescopa.coffee/search",
+  "width": 1440,
+  "tolerance": 2,
+  "probes": {
+    "section": "main .section"
+  },
+  "archetypeRaw": {
+    "sections": [
+      {
+        "label": "div[0]",
+        "h": 0
+      }
+    ],
+    "probes": {
+      "section": {
+        "sel": "main .section",
+        "count": 1,
+        "first": {
+          "rect": {
+            "w": 1440,
+            "h": 0
+          },
+          "backgroundLayers": [],
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "color": "rgb(88, 24, 29)",
+          "padding": "0px 0px 0px 0px",
+          "font": "roboto 18px/24px 400",
+          "borderRadius": "0px",
+          "heading": null,
+          "image": null,
+          "listStyle": "disc",
+          "before": null
+        },
+        "clusters": 1,
+        "text": ""
+      }
+    }
+  },
+  "siblings": [
+    {
+      "url": "https://frescopa.coffee/en/locations/locationslist",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/fr/placeholders",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/fr/search",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/locations/locationlist",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/es/placeholders",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/es/search",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/jp/placeholders",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/jp/search",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/es/products/default/metadata",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-type",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/feel-type",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-profile",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/roast-type",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/taste-type",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/3-4-cups",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/1-cup",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/coffee-profile",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/2-cups",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/5-cups",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/beach",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/cabin",
+      "findings": [],
+      "raw": {
+        "sections": [
+          {
+            "label": "div[0]",
+            "h": 0
+          }
+        ],
+        "probes": {
+          "section": {
+            "sel": "main .section",
+            "count": 1,
+            "first": {
+              "rect": {
+                "w": 1440,
+                "h": 0
+              },
+              "backgroundLayers": [],
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(88, 24, 29)",
+              "padding": "0px 0px 0px 0px",
+              "font": "roboto 18px/24px 400",
+              "borderRadius": "0px",
+              "heading": null,
+              "image": null,
+              "listStyle": "disc",
+              "before": null
+            },
+            "clusters": 1,
+            "text": ""
+          }
+        }
+      }
+    }
+  ],
+  "summary": {
+    "siblings": 22,
+    "varying": 0,
+    "probesVarying": []
+  }
+}

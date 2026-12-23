@@ -1,0 +1,57 @@
+{
+ "url": "https://main--d83ff13f--aemcoder.aem.page/jp/",
+ "at": "2026-12-23T05:22:26.180Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 1,
+  "textNodes": 77,
+  "controls": 28,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.reward.light",
+   "path": "div.reward-content > div.reward-copy > div.reward-title > h6#まだ受け取っていない特典ありませんか",
+   "text": "まだ受け取っていない特典、ありませんか？",
+   "cutMin": 63,
+   "cutMax": 63
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.reward.light",
+   "path": "div.reward-content > div.reward-copy > div.reward-detail > p",
+   "text": "大切な人に、究極のコーヒー体験をプレゼントしませんか？最高級のコーヒーマシンで淹れたての一杯の喜びを、ギフトカードで分か",
+   "cutMin": 57,
+   "cutMax": 57
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 1,
+   "textNodes": 77,
+   "controls": 28,
+   "total": 0
+  }
+ }
+}

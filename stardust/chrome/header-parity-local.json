@@ -1,0 +1,88 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-23T06:59:13.866Z",
+ "source": "https://frescopa.coffee/",
+ "build": "http://localhost:3001/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "local-build",
+ "round": {
+  "label": "compare-1",
+  "kind": "first"
+ },
+ "counts": {
+  "error": 4,
+  "warn": 3,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "link-href@390 Open navigation [click]",
+   "width": 390,
+   "path": "Open navigation",
+   "action": "click",
+   "id": "link-href",
+   "severity": "warn",
+   "detail": "1 link(s) point elsewhere: Tea: /tea → /en/tea"
+  },
+  {
+   "key": "state-missing@390 search [type]",
+   "width": 390,
+   "path": "search",
+   "id": "state-missing",
+   "action": "type",
+   "severity": "error",
+   "detail": "typing \"free\" shows 4 suggestion(s) on the source, none on the build"
+  },
+  {
+   "key": "link-href@390 search [submit]",
+   "width": 390,
+   "path": "search",
+   "id": "link-href",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "submits to /search?q={q} on the source, /{q}?q={q} on the build"
+  },
+  {
+   "key": "state-missing@1440 search [type]",
+   "width": 1440,
+   "path": "search",
+   "id": "state-missing",
+   "action": "type",
+   "severity": "error",
+   "detail": "typing \"free\" shows 4 suggestion(s) on the source, none on the build"
+  },
+  {
+   "key": "link-href@1440 search [submit]",
+   "width": 1440,
+   "path": "search",
+   "id": "link-href",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "submits to /search?q={q} on the source, /{q}?q={q} on the build"
+  },
+  {
+   "key": "panel-visual@390 Search [click]",
+   "width": 390,
+   "path": "Search",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 2.6% (bar 2%; source 390×78, build 390×78; texture 0% thick, thin-edge: glyph antialiasing, a font substitution the site owner can accept)"
+  },
+  {
+   "key": "panel-visual@1440 Search [click]",
+   "width": 1440,
+   "path": "Search",
+   "action": "click",
+   "id": "panel-visual",
+   "severity": "error",
+   "detail": "open-state crop differs by 2.6% (bar 2%; source 398×78, build 398×78; texture 0% thick, thin-edge: glyph antialiasing, a font substitution the site owner can accept)"
+  }
+ ]
+}

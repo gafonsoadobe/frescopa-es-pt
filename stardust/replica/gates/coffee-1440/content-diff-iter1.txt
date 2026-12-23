@@ -1,0 +1,62 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/coffee-1440/live-snapshot.json (frozen 2026-12-23T00:00:23.643Z) — no live navigation
+root "main"
+  source: 56 text nodes — 4 headings, 1 eyebrows, 20 CTAs, 31 body; 8 img
+  build: 28 text nodes — 4 headings, 1 eyebrows, 12 CTAs, 11 body; 8 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 7
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header"
+  source: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  build: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 16 / build 18; icons: source 5 / build 4
+root "footer"
+  source: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  build: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 15 / build 15
+  attributes (placeholder/aria-label/title): source 9 / build 1; icons: source 0 / build 0
+
+Findings: 41 (9 structural 🔴)
+Tiers: looks-same 🔴 9 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 32
+  🔴 MISSING CTA [main]: source cta "Price: High to Low" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Price: Low to High" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Product Name" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Relevance" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Price: High to Low" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Price: Low to High" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Product Name" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [main]: source cta "Relevance" → # has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "password" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 FONT FORK [header]: 1 matched line(s) render a DIFFERENT face: body "Sign in": source roboto-condensed vs build roboto (11%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING BODY [main]: source body "( 3 Products )"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Sort By: Relevance"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Close"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Show:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "12 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "24 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "36 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Page:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "1"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "of 1"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "( 3 Products )"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Sort By: Relevance"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Close"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Show:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "12 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "24 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "36 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "Page:"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "1"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [main]: source body "of 1"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EDITABLE COUNT [main]: build has 7 outermost editable element(s) vs 9 in the source — fewer outermost editable elements after decoration usually means authored elements were rebuilt/merged — see deploy SKILL.md § Experience Workspace editability contract (run ew-editability-probe.mjs on the build URL for the per-block verdict).
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 MISSING TITLE [footer]: source <a> title="info@frescopa.coffee" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Bagged Coffee" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Coffee Pods" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="About Us" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Find a Retailer" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Fréscopa Enterprise" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Sustainability" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [footer]: source <a> title="Blog" has no build <a> with that title. Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.

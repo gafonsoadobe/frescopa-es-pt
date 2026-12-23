@@ -1,0 +1,47 @@
+{
+  "/content/frescopa/es/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T04:03:02.577Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T04:03:09.655Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T04:03:15.630Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T04:03:21.374Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/index": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T04:03:25.643Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

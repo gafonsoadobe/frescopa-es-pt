@@ -1,0 +1,141 @@
+{
+  "a": "stardust/replica/gates/wide-2560/fr-signup/origin.png",
+  "b": "stardust/replica/gates/wide-2560/fr-signup/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1543,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 29250,
+  "pct": 0.74,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/fr-signup/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2.3
+    },
+    {
+      "y0": 1500,
+      "y1": 1543,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.74,
+    "differingPixels": 29250,
+    "compared": {
+      "width": 2560,
+      "height": 1543,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.3,
+        "unaligned": 2.3
+      },
+      {
+        "y0": 1500,
+        "y1": 1543,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.74,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/signup",
+    "key": {
+      "v": 3,
+      "build": "https://main--d83ff13f--aemcoder.aem.page/fr/signup",
+      "source": "https://frescopa.coffee/fr/signup",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "00c9e1b84624a8ae",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "63f22bbefc4c16c8",
+      "instruments": "be3e1bc62c49e389",
+      "page content": "6da759b64739024c",
+      "shared code": "f4acedd27df6ef28",
+      "block form": "0c5c1e4a168ed68d"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 53,
+          "controls": 19,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-23T06:09:08.235Z"
+  }
+}

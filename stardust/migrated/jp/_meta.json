@@ -1,0 +1,97 @@
+{
+  "slug": "jp",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-98362e3",
+    "candidate-73b2cc0",
+    "candidate-c8d3756",
+    "candidate-a4402e7"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "495f4f7f6f6d",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン",
+    "description": "挽きたての香りと一杯のぬくもりをお届けする Fréscopa。厳選したコーヒー、コーヒーマシン、アクセサリーで、毎朝のひとときを豊かに彩ります。",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン",
+    "description": "挽きたての香りと一杯のぬくもりをお届けする Fréscopa。厳選したコーヒー、コーヒーマシン、アクセサリーで、毎朝のひとときを豊かに彩ります。",
+    "url": "https://frescopa.coffee/jp/"
+  },
+  "migratedAt": "2026-12-23T03:59:34Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "47c6b39b964c",
+  "sourceProposedSha": "5388291dd1eb",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "cards-background"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture (source CSS mirror) vs render (stardust/.work/rollout/cluster-landing/cd-jp.txt): main 0 red / 0 nothing-lost; header/footer reds are canon chrome (frozen foundation) + the known hidden sign-in icon residual"
+  },
+  "contentDeviations": [
+    {
+      "kind": "cta-href",
+      "source": "reward CTA renders href /signup (source reward.js hard-codes it, ignoring the authored /jp/signup)",
+      "target": "reward CTA keeps the authored href /jp/signup",
+      "reason": "the block honours the authored link; label and position unchanged"
+    }
+  ],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2F",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/index.html",
+  "outputPathDefault": null,
+  "sidecar": "jp/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/locations",
+  "width": 1440,
+  "vh": 900,
+  "height": 930,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 2,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/locations-1440/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T00:36:25.124Z",
+    "contentHash": "sha256:20fc73216fccf88d4e271bcc60ba096df29dcaeb245d239c7d433c1a20870065"
+  },
+  "at": "2026-12-23T00:36:26.965Z"
+}

@@ -1,0 +1,141 @@
+{
+  "slug": "es-accessories",
+  "type": "category",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-aa7debd"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "4f7f3c74041a",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Accesorios",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Accesorios",
+    "url": "https://frescopa.coffee/es/accessories"
+  },
+  "migratedAt": "2026-12-23T03:15:37Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9152458ebe43",
+  "sourceProposedSha": "5c9d47990b02",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "frescopa-background-black"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: 0 looks-same red, 0 nothing-lost yellow (stardust/.work/cluster-category/cd-es-accessories.txt); block-roundtrip closed"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fes%2Faccessories",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc341/acc341",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc341/acc341",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc341/acc341",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc511/acc511",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc511/acc511",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc511/acc511",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc558/acc558",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc558/acc558",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc558/acc558",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc563/acc563",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc563/acc563",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/acc563/acc563",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/itt743/itt743",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/itt743/itt743",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/itt743/itt743",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es/accessories/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "es/accessories/_meta.json",
+  "driverVersion": "1"
+}

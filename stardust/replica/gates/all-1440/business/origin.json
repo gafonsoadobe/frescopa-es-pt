@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/business",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/business",
+    "capturedAt": "2026-12-23T03:56:42.171Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/business/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-23T04:47:45.959Z"
+}

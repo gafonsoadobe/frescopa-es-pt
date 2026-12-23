@@ -1,0 +1,94 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-23T04:46:39.678Z",
+ "liveSide": {
+  "source": "snapshot",
+  "file": "stardust/replica/gates/all-360/jp-accessories/live-snapshot.json",
+  "capturedAt": "2026-12-23T03:40:02.118Z"
+ },
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 0,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 0,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 0,
+   "findings": 0,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 1,
+   "horizontal": 4,
+   "offPage": 1,
+   "textNodes": 55,
+   "controls": 30,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "li.plp-product",
+    "path": "li.plp-product > div.plp-name > p > a",
+    "text": "compostable cups",
+    "cutMin": 27,
+    "cutMax": 43
+   },
+   {
+    "kind": "TEXT X-CUT",
+    "advisory": true,
+    "n": 2,
+    "clipper": "a",
+    "path": "li.plp-product > div.plp-name > p > a",
+    "text": "compostable cups",
+    "cutMin": 27,
+    "cutMax": 43
+   },
+   {
+    "kind": "TEXT SCROLL-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.teaser-content",
+    "path": "div.teaser-content > div.teaser-text > div.teaser-title > h3#frescopaアクセサリー",
+    "text": "frescopaアクセサリー",
+    "cutMin": 41,
+    "cutMax": 41
+   }
+  ],
+  "origin": {
+   "textClipped": 1,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 1,
+   "textNodes": 55,
+   "controls": 30,
+   "total": 1
+  },
+  "source": "content-presence"
+ }
+}

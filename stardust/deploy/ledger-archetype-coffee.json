@@ -1,0 +1,11 @@
+{
+  "/coffee": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:00:57.135Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

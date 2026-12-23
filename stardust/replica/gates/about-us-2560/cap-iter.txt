@@ -1,0 +1,23 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frescopa.coffee/about-us
+  shell     1424px  max-width body.appear > main > div.section > div.default-content-wrapper  (tier 2, holds 100% of the text)
+  modules  11 sections: none capped · full-bleed ×11
+  contentMaxWidth 1424px (shell) · shellMaxWidth 1424px · root body.appear > main
+build  http://localhost:8791/about-us-proposed.html
+  shell     1424px  max-width body > main > section.section.section--about > div.section__inner  (tier 2, holds 100% of the text)
+  modules  11 sections: none capped · full-bleed ×11
+  contentMaxWidth 1424px (shell) · shellMaxWidth 1424px · root body > main
+rows
+  ✓ wrapper cap: live 1424px = build 1424px (±20)
+  ✓ module 1/11: full-bleed on both
+  ✓ module 2/11: full-bleed on both
+  ✓ module 3/11: full-bleed on both
+  ✓ module 4/11: full-bleed on both
+  ✓ module 5/11: full-bleed on both
+  ✓ module 6/11: full-bleed on both
+  ✓ module 7/11: full-bleed on both
+  ✓ module 8/11: full-bleed on both
+  ✓ module 9/11: full-bleed on both
+  ✓ module 10/11: full-bleed on both
+  ✓ module 11/11: full-bleed on both
+cap-probe: PASS at 2560 — 0 of 12 rows failed (evidence stardust/replica/gates/about-us-2560/cap-iter.json)

@@ -1,0 +1,320 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-23T00:35:07.403Z",
+  "url": "https://frescopa.coffee/contact-us",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frescopa.coffee/contact-us",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 4131,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "roboto, roboto-fallback",
+    "n": 26
+   },
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 21
+   },
+   {
+    "stack": "roboto, sans-serif",
+    "n": 6
+   },
+   {
+    "stack": "Baskerville, serif",
+    "n": 5
+   }
+  ],
+  "loadedFaces": [
+   "roboto 700 normal",
+   "roboto 500 normal",
+   "roboto 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "13/20 300 roboto",
+    "fontSize": 13,
+    "lineHeight": 20,
+    "fontWeight": "300",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 23,
+    "roles": {
+     "li": 16,
+     "link": 7
+    },
+    "sample": "Espresso Machines"
+   },
+   {
+    "key": "18/24 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 15,
+    "roles": {
+     "p": 7,
+     "link": 2,
+     "label": 6
+    },
+    "sample": "We love hearing from our customers, so grab a cup and tell us what’s on your mi…"
+   },
+   {
+    "key": "15/24 500 roboto",
+    "fontSize": 15,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h6": 6
+    },
+    "sample": "Fréscopa Coffee & Tea"
+   },
+   {
+    "key": "15/24 400 Roboto",
+    "fontSize": 15,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "field": 5
+    },
+    "sample": "textinput1750946391905"
+   },
+   {
+    "key": "13/24 400 Roboto",
+    "fontSize": 13,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 4,
+     "link": 1
+    },
+    "sample": "Smiles one cup at a time."
+   },
+   {
+    "key": "48/52 400 Baskerville",
+    "fontSize": 48,
+    "lineHeight": 52,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "h2": 3
+    },
+    "sample": "Customer Service"
+   },
+   {
+    "key": "54/50 400 Baskerville",
+    "fontSize": 54,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h1": 1,
+     "h2": 1
+    },
+    "sample": "Contact Us"
+   },
+   {
+    "key": "18/24 700 Roboto",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "strong": 1
+    },
+    "sample": "Email:"
+   },
+   {
+    "key": "18/22.5 500 roboto",
+    "fontSize": 18,
+    "lineHeight": 22.5,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Submit"
+   },
+   {
+    "key": "16/20 500 roboto",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Visit the Help Center"
+   },
+   {
+    "key": "15/normal 400 Roboto",
+    "fontSize": 15,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "field": 1
+    },
+    "sample": "menú desplegable1750948167408"
+   },
+   {
+    "key": "0/24 400 roboto",
+    "fontSize": 0,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(88, 24, 29)",
+    "n": 57
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 6
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 24,
+   "right": 19,
+   "content": 317,
+   "leftCommon": {
+    "x": 29,
+    "n": 15
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":70,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.header-wrapper","firstText":"Search"},
+  {"i":1,"region":"main","y":100,"h":200,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.teaser-container","firstText":"Contact Us"},
+  {"i":2,"region":"main","y":340,"h":633,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section","firstText":"Customer Service"},
+  {"i":3,"region":"main","y":1013,"h":490,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.teaser-container","firstText":"FIND YOUR ANSWERS"},
+  {"i":4,"region":"main","y":1543,"h":1126,"background":"rgb(255, 255, 255)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.form-container","firstText":"Send us a message"},
+  {"i":5,"region":"footer","y":2709,"h":1423,"background":"rgb(244, 233, 220)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer-wrapper","firstText":"Fréscopa Coffee & Tea"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"","x":60,"y":16,"w":128,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"Cart","x":204,"y":15,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/cart.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"","x":260,"y":15,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/search.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":260,"y":15,"w":40,"h":40,"fontFamily":"roboto","fontSize":0,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":0,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"My Account","x":324,"y":23,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Contact Us","x":64,"y":170,"w":232,"h":100,"fontFamily":"Baskerville","fontSize":54,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"We love hearing from our customers, so grab a cup and tell us what’s on your mi…","x":64,"y":279,"w":232,"h":96,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Customer Service","x":24,"y":340,"w":312,"h":104,"fontFamily":"Baskerville","fontSize":48,"lineHeight":52,"fontWeight":"400","letterSpacing":1.92,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"For general questions and concerns, contact us at contact@frescopa.coffee","x":24,"y":456,"w":312,"h":72,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"contact@frescopa.coffee","x":44,"y":505,"w":220,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0.72,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"mailto:contact@frescopa.coffee"},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We’re here to help and will get back to you as soon as possible.","x":24,"y":556,"w":312,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Media Contacts","x":24,"y":643,"w":312,"h":104,"fontFamily":"Baskerville","fontSize":48,"lineHeight":52,"fontWeight":"400","letterSpacing":1.92,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"For media inquiries, email your detailed request along with your response deadl…","x":24,"y":759,"w":312,"h":72,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"strong","role":null,"text":"Email:","x":24,"y":860,"w":50,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"press@frescopa.coffee","x":78,"y":860,"w":202,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0.72,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":""},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"For inquiries related to Asia or Canada, visit their respective Frescopa Storie…","x":24,"y":901,"w":312,"h":72,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":3,"region":"main","kind":"image","tag":"picture","role":null,"text":"Contact Background","x":24,"y":1013,"w":312,"h":490,"fit":"cover","shape":{"pos":"50% 50%","r":"12px","by":[312,490]},"natural":[750,265],"src":"https://frescopa.coffee/media_1c2b38ba805ce302c8f667f398f0ff4cebca85d40.png?width=750&format=webply&optimize=medium"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"FIND YOUR ANSWERS","x":64,"y":1083,"w":258,"h":150,"fontFamily":"Baskerville","fontSize":54,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Your question might already be answered. Have a look in the Help Center; you ju…","x":64,"y":1242,"w":258,"h":144,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":6},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Visit the Help Center","x":64,"y":1430,"w":213,"h":36,"fontFamily":"roboto","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":1.28,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"/"},
+  {"section":4,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Send us a message","x":29,"y":1586,"w":302,"h":104,"fontFamily":"Baskerville","fontSize":48,"lineHeight":52,"fontWeight":"400","letterSpacing":1.92,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2},
+  {"section":4,"region":"main","kind":"text","tag":"label","role":null,"text":"First Name","x":29,"y":1743,"w":88,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"input","role":"field","text":"textinput1750946391905","x":29,"y":1771,"w":302,"h":42,"fontFamily":"Roboto","fontSize":15,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"label","role":null,"text":"Last Name","x":29,"y":1864,"w":87,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"input","role":"field","text":"textinput_5359301461750946497074","x":29,"y":1892,"w":302,"h":42,"fontFamily":"Roboto","fontSize":15,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"label","role":null,"text":"Email","x":29,"y":1985,"w":45,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"input","role":"field","text":"emailinput1750946502275","x":29,"y":2013,"w":302,"h":42,"fontFamily":"Roboto","fontSize":15,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"label","role":null,"text":"Phone Number (optional)","x":29,"y":2106,"w":202,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"input","role":"field","text":"teléfonoentrada1750946905124","x":29,"y":2134,"w":302,"h":42,"fontFamily":"Roboto","fontSize":15,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"label","role":null,"text":"Feedback Category","x":29,"y":2227,"w":154,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"select","role":"field","text":"menú desplegable1750948167408","x":29,"y":2255,"w":302,"h":42,"fontFamily":"Roboto","fontSize":15,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"label","role":null,"text":"How can we help you?","x":29,"y":2348,"w":178,"h":21,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"textarea","role":"field","text":"textinput_10290074611750946911583","x":29,"y":2376,"w":302,"h":100,"fontFamily":"Roboto","fontSize":15,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"text","tag":"p","role":null,"text":"Maximum 3500 characters.","x":29,"y":2492,"w":302,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"main","kind":"control","tag":"button","role":"button","text":"Submit","x":29,"y":2581,"w":312,"h":57,"fontFamily":"roboto","fontSize":18,"lineHeight":22.5,"fontWeight":"500","letterSpacing":1.44,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":5,"region":"footer","kind":"image","tag":"img","role":"link","text":"","x":24,"y":2749,"w":150,"h":41,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/"},
+  {"section":5,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Fréscopa Coffee & Tea","x":24,"y":2797,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"Smiles one cup at a time.","x":24,"y":2825,"w":312,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"3900 Adobe Way, Lehi, UT 84043 info@frescopa.coffee (385) 345-0000","x":24,"y":2859,"w":312,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"info@frescopa.coffee","x":24,"y":2887,"w":136,"h":15,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"mailto:info@frescopa.coffee"},
+  {"section":5,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Machines","x":24,"y":2953,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Espresso Machines","x":24,"y":2984,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Major","x":24,"y":3014,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Minor","x":24,"y":3044,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Autodrip Coffee Makers","x":24,"y":3074,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Coffee Grinders","x":24,"y":3104,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Coffee","x":24,"y":3178,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Bagged Coffee","x":24,"y":3211,"w":92,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coffee Pods","x":24,"y":3241,"w":77,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Find a Retailer","x":24,"y":3269,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Affiliate","x":24,"y":3299,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Tea","x":24,"y":3373,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Loose Leaf","x":24,"y":3404,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Pods","x":24,"y":3434,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Bundles","x":24,"y":3464,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Accessories","x":24,"y":3538,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Replacement Parts","x":24,"y":3569,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Cups & Mugs","x":24,"y":3599,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Travel Mugs","x":24,"y":3629,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Kettles & Carafs","x":24,"y":3659,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Carafs","x":24,"y":3689,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"About Fréscopa","x":24,"y":3763,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":24,"y":3796,"w":57,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/about-us"},
+  {"section":5,"region":"footer","kind":"text","tag":"li","role":null,"text":"Support","x":24,"y":3824,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Find a Retailer","x":24,"y":3856,"w":90,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/locations"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fréscopa Enterprise","x":24,"y":3886,"w":125,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/business.html"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainability","x":24,"y":3916,"w":85,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/sustainability"},
+  {"section":5,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":24,"y":3946,"w":28,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/blog"},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"© Fréscopa, Inc. All rights reserved.","x":24,"y":4025,"w":79,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":5,"region":"footer","kind":"text","tag":"p","role":null,"text":"Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social …","x":103,"y":4025,"w":233,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3}
+ ]
+}

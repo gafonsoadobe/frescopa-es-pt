@@ -1,0 +1,4287 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-23T04:45:43.977Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome",
+  "liveSnapshot": {
+   "file": "stardust/replica/gates/all-360/en-drafts-jalagari-machines/live-snapshot.json",
+   "capturedAt": "2026-12-23T02:52:00.529Z",
+   "contentHash": "sha256:d5c2730f3a8d7a17065ee0f6ef1e5ebb18369a6d08f527bf200c9a5ab71a19f0"
+  }
+ },
+ "origin": {
+  "url": "https://frescopa.coffee/en/drafts/jalagari/machines",
+  "at": "2026-12-23T02:52:00.529Z",
+  "status": 200,
+  "settlePasses": null,
+  "docH": 5979,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "nav#nav > div.nav-hamburger > button",
+    "x": 24,
+    "y": 24,
+    "w": 20,
+    "h": 22,
+    "n": 12,
+    "text": "open navigation"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 60,
+    "y": 34,
+    "w": 96,
+    "h": 21,
+    "n": 17,
+    "text": "home - frescopa",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 60,
+    "y": 16,
+    "w": 128,
+    "h": 35,
+    "n": 19,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.minicart-wrapper.nav-tools-wrapper > button.nav-cart-button",
+    "x": 204,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 37,
+    "text": "cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.search-wrapper.nav-tools-wrapper > button.nav-search-button",
+    "x": 260,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 40,
+    "text": "search"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.dropdown-wrapper.nav-tools-wrapper > button.nav-dropdown-button",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 46,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.nav-tools > div.dropdown-wrapper.nav-tools-wrapper > button.nav-dropdown-button",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "n": 46,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.text > div.title > h3#frescopa-coffee-machines",
+    "x": 64,
+    "y": 170,
+    "w": 232,
+    "h": 150,
+    "n": 95,
+    "level": 3,
+    "text": "frescopa coffee machines"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 0,
+    "y": 340,
+    "w": 360,
+    "h": 964,
+    "n": 110,
+    "text": "Fréscopa Deluxe Bundle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 197,
+    "y": 340,
+    "w": 139,
+    "h": 871,
+    "n": 111,
+    "text": "The perfect bundle to impress everyone in the office from the casual coffee drin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 197,
+    "y": 1225,
+    "w": 139,
+    "h": 79,
+    "n": 114,
+    "text": "Learn More Browse More Bundles"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-9b896f89a8 > p > h3",
+    "x": 29,
+    "y": 1458,
+    "w": 302,
+    "h": 42,
+    "n": 123,
+    "level": 3,
+    "text": "enquiry form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-9b896f89a8 > p > p",
+    "x": 29,
+    "y": 1509,
+    "w": 302,
+    "h": 24,
+    "n": 124,
+    "text": "Ask away, go on..."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > fieldset#panelcontainer-30c2895735 > legend.field-label",
+    "x": 29,
+    "y": 1582,
+    "w": 312,
+    "h": 24,
+    "n": 126,
+    "text": "Enquiry Form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-first-name > label.field-label",
+    "x": 34,
+    "y": 1622,
+    "w": 88,
+    "h": 21,
+    "n": 128,
+    "text": "First Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-middle-name > label.field-label",
+    "x": 34,
+    "y": 1743,
+    "w": 107,
+    "h": 21,
+    "n": 131,
+    "text": "Middle Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-last-name > label.field-label",
+    "x": 34,
+    "y": 1864,
+    "w": 87,
+    "h": 21,
+    "n": 134,
+    "text": "Last Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.email-wrapper.field-email-address > label.field-label",
+    "x": 34,
+    "y": 1985,
+    "w": 115,
+    "h": 21,
+    "n": 137,
+    "text": "Email Address"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-phone-number > label.field-label",
+    "x": 34,
+    "y": 2106,
+    "w": 120,
+    "h": 21,
+    "n": 140,
+    "text": "Phone Number"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-coffee-machine > label.field-label",
+    "x": 34,
+    "y": 2227,
+    "w": 205,
+    "h": 21,
+    "n": 143,
+    "text": "Preferred Coffee Machine"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-coffee-machine > select#dropdown-705c33d4c5",
+    "x": 34,
+    "y": 2255,
+    "w": 302,
+    "h": 42,
+    "n": 144,
+    "label": "preferred_coffee_machine",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-payment-method > label.field-label",
+    "x": 34,
+    "y": 2348,
+    "w": 215,
+    "h": 21,
+    "n": 146,
+    "text": "Preferred Payment Method"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-payment-method > select#dropdown-c62515c0de",
+    "x": 34,
+    "y": 2376,
+    "w": 302,
+    "h": 42,
+    "n": 147,
+    "label": "preferred_payment_method",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.number-wrapper.field-quantity-required > label.field-label",
+    "x": 34,
+    "y": 2469,
+    "w": 142,
+    "h": 21,
+    "n": 149,
+    "text": "Quantity Required"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.number-wrapper.field-budget-range > label.field-label",
+    "x": 34,
+    "y": 2590,
+    "w": 57,
+    "h": 21,
+    "n": 152,
+    "text": "Budget"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-purpose-of-purchase > label.field-label",
+    "x": 34,
+    "y": 2711,
+    "w": 167,
+    "h": 21,
+    "n": 155,
+    "text": "Purpose of Purchase"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#checkboxgroup-22ae6cd487 > div.checkbox-wrapper > label.field-label",
+    "x": 66,
+    "y": 2831,
+    "w": 263,
+    "h": 48,
+    "n": 161,
+    "text": "I agree to the Terms & Conditions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#checkboxgroup-22ae6cd487 > div.field-description > p",
+    "x": 29,
+    "y": 2904,
+    "w": 312,
+    "h": 216,
+    "n": 163,
+    "text": "I understand that my personal data will be processed in accordance with Nesté Pr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.products > div.mobile-menu > button#toggle-filters",
+    "x": 44,
+    "y": 3244,
+    "w": 101,
+    "h": 32,
+    "n": 186,
+    "text": "filters"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.products > div.mobile-menu > button#toggle-sortby",
+    "x": 206,
+    "y": 3244,
+    "w": 110,
+    "h": 32,
+    "n": 187,
+    "text": "sort by"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.picture > a",
+    "x": 44,
+    "y": 3301,
+    "w": 126,
+    "h": 113,
+    "n": 192,
+    "text": "fresco original",
+    "href": "/products/csm5125/csm5125"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.product-image-photo",
+    "x": 60,
+    "y": 3301,
+    "w": 95,
+    "h": 113,
+    "n": 196,
+    "text": "fresco original",
+    "file": "urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.name > a",
+    "x": 44,
+    "y": 3434,
+    "w": 126,
+    "h": 84,
+    "n": 198,
+    "text": "fresco original",
+    "href": "/products/csm5125/csm5125"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.description > a",
+    "x": 44,
+    "y": 3530,
+    "w": 126,
+    "h": 288,
+    "n": 200,
+    "text": "engineered for the discerning coffee devotee, the single-serve espresso unit mer",
+    "href": "/products/csm5125/csm5125"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.price > span.price-final",
+    "x": 44,
+    "y": 3826,
+    "w": 74,
+    "h": 24,
+    "n": 202,
+    "text": "$299.00"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.picture > a",
+    "x": 190,
+    "y": 3301,
+    "w": 126,
+    "h": 113,
+    "n": 205,
+    "text": "fresco deluxe",
+    "href": "/products/csm5131/csm5131"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.product-image-photo",
+    "x": 206,
+    "y": 3301,
+    "w": 95,
+    "h": 113,
+    "n": 209,
+    "text": "fresco deluxe",
+    "file": "urn:aaid:aem:59d0ace8-675f-43d9-a28d-0ad"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.name > a",
+    "x": 190,
+    "y": 3434,
+    "w": 126,
+    "h": 84,
+    "n": 211,
+    "text": "fresco deluxe",
+    "href": "/products/csm5131/csm5131"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.description > a",
+    "x": 190,
+    "y": 3530,
+    "w": 126,
+    "h": 264,
+    "n": 213,
+    "text": "triple nozzle capacity with advanced features such as timed brewing, adjustable ",
+    "href": "/products/csm5131/csm5131"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.price > span.price-final",
+    "x": 190,
+    "y": 3802,
+    "w": 74,
+    "h": 24,
+    "n": 215,
+    "text": "$499.00"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.picture > a",
+    "x": 44,
+    "y": 3908,
+    "w": 126,
+    "h": 113,
+    "n": 218,
+    "text": "fresco expresso",
+    "href": "/products/csm5148/csm5148"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img.product-image-photo",
+    "x": 60,
+    "y": 3908,
+    "w": 95,
+    "h": 113,
+    "n": 222,
+    "text": "fresco expresso",
+    "file": "urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e32"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.name > a",
+    "x": 44,
+    "y": 4042,
+    "w": 126,
+    "h": 84,
+    "n": 224,
+    "text": "fresco expresso",
+    "href": "/products/csm5148/csm5148"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.description > a",
+    "x": 44,
+    "y": 4138,
+    "w": 126,
+    "h": 312,
+    "n": 226,
+    "text": "designed for connoisseurs of refined taste, the dual-nozzle system unites aesthe",
+    "href": "/products/csm5148/csm5148"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > div.price > span.price-final",
+    "x": 44,
+    "y": 4458,
+    "w": 74,
+    "h": 24,
+    "n": 228,
+    "text": "$399.00"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p.button-container > a.button",
+    "x": 24,
+    "y": 4624,
+    "w": 150,
+    "h": 15,
+    "n": 244,
+    "text": "home - frescopa",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.button > span.icon.icon-frescopa_logo > img",
+    "x": 24,
+    "y": 4596,
+    "w": 150,
+    "h": 41,
+    "n": 246,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.columns-container > div.default-content-wrapper > h6#fréscopa-coffee--tea",
+    "x": 24,
+    "y": 4644,
+    "w": 312,
+    "h": 24,
+    "n": 247,
+    "level": 6,
+    "text": "fréscopa coffee & tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > em",
+    "x": 24,
+    "y": 4676,
+    "w": 145,
+    "h": 15,
+    "n": 249,
+    "text": "Smiles one cup at a time."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section.columns-container > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 4706,
+    "w": 312,
+    "h": 72,
+    "n": 250,
+    "text": "3900 Adobe Way, Lehi, UT 84043 (385) 345-0000"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 24,
+    "y": 4734,
+    "w": 136,
+    "h": 15,
+    "n": 252,
+    "text": "info@frescopa.coffee",
+    "href": "info@frescopa.coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#machines",
+    "x": 24,
+    "y": 4800,
+    "w": 312,
+    "h": 24,
+    "n": 258,
+    "level": 6,
+    "text": "machines"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 4831,
+    "w": 312,
+    "h": 20,
+    "n": 260,
+    "text": "Espresso Machines"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 4861,
+    "w": 312,
+    "h": 20,
+    "n": 261,
+    "text": "Fréscopa Major"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 4891,
+    "w": 312,
+    "h": 20,
+    "n": 262,
+    "text": "Fréscopa Minor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 4921,
+    "w": 312,
+    "h": 20,
+    "n": 263,
+    "text": "Autodrip Coffee Makers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 4951,
+    "w": 312,
+    "h": 20,
+    "n": 264,
+    "text": "Coffee Grinders"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#coffee",
+    "x": 24,
+    "y": 5025,
+    "w": 312,
+    "h": 24,
+    "n": 266,
+    "level": 6,
+    "text": "coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5058,
+    "w": 92,
+    "h": 15,
+    "n": 269,
+    "text": "bagged coffee",
+    "href": "/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5088,
+    "w": 77,
+    "h": 15,
+    "n": 271,
+    "text": "coffee pods",
+    "href": "/coffee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5116,
+    "w": 312,
+    "h": 20,
+    "n": 272,
+    "text": "Find a Retailer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5146,
+    "w": 312,
+    "h": 20,
+    "n": 273,
+    "text": "Fréscopa Affiliate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#tea",
+    "x": 24,
+    "y": 5220,
+    "w": 312,
+    "h": 24,
+    "n": 275,
+    "level": 6,
+    "text": "tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5251,
+    "w": 312,
+    "h": 20,
+    "n": 277,
+    "text": "Loose Leaf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5281,
+    "w": 312,
+    "h": 20,
+    "n": 278,
+    "text": "Pods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5311,
+    "w": 312,
+    "h": 20,
+    "n": 279,
+    "text": "Bundles"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#accessories",
+    "x": 24,
+    "y": 5385,
+    "w": 312,
+    "h": 24,
+    "n": 281,
+    "level": 6,
+    "text": "accessories"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5416,
+    "w": 312,
+    "h": 20,
+    "n": 283,
+    "text": "Replacement Parts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5446,
+    "w": 312,
+    "h": 20,
+    "n": 284,
+    "text": "Cups & Mugs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5476,
+    "w": 312,
+    "h": 20,
+    "n": 285,
+    "text": "Travel Mugs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5506,
+    "w": 312,
+    "h": 20,
+    "n": 286,
+    "text": "Kettles & Carafs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5536,
+    "w": 312,
+    "h": 20,
+    "n": 287,
+    "text": "Carafs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div > h6#about-fréscopa",
+    "x": 24,
+    "y": 5610,
+    "w": 312,
+    "h": 24,
+    "n": 289,
+    "level": 6,
+    "text": "about fréscopa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5643,
+    "w": 57,
+    "h": 15,
+    "n": 292,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > ul > li",
+    "x": 24,
+    "y": 5671,
+    "w": 312,
+    "h": 20,
+    "n": 293,
+    "text": "Support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5703,
+    "w": 90,
+    "h": 15,
+    "n": 295,
+    "text": "find a retailer",
+    "href": "/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5733,
+    "w": 125,
+    "h": 15,
+    "n": 297,
+    "text": "fréscopa enterprise",
+    "href": "/business.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5763,
+    "w": 85,
+    "h": 15,
+    "n": 299,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5793,
+    "w": 28,
+    "h": 15,
+    "n": 301,
+    "text": "blog",
+    "href": "/blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section > div.default-content-wrapper > p",
+    "x": 24,
+    "y": 5873,
+    "w": 79,
+    "h": 72,
+    "n": 304,
+    "text": "© Fréscopa, Inc. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.section > div.default-content-wrapper > p",
+    "x": 103,
+    "y": 5873,
+    "w": 233,
+    "h": 72,
+    "n": 305,
+    "text": "Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social R"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 68,
+    "controls": 28,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "div.teaser.left",
+     "path": "div.foreground > div.text > div.title > h3#frescopa-coffee-machines",
+     "text": "frescopa coffee machines",
+     "cutMin": 25,
+     "cutMax": 25
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines",
+  "at": "2026-12-23T04:45:43.910Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5979,
+  "root": "main",
+  "items": [
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav#nav > button.nav-hamburger",
+    "x": 24,
+    "y": 24,
+    "w": 20,
+    "h": 22,
+    "text": "open navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav#nav > button.nav-hamburger",
+    "x": 24,
+    "y": 24,
+    "w": 20,
+    "h": 22,
+    "label": "open navigation",
+    "value": "open navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a",
+    "x": 60,
+    "y": 16,
+    "w": 128,
+    "h": 38,
+    "text": "home - frescopa",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 60,
+    "y": 16,
+    "w": 128,
+    "h": 35,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-cart",
+    "x": 204,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "text": "cart"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-search",
+    "x": 260,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "text": "search"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-search",
+    "x": 260,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "label": "trigger",
+    "value": "search",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-account",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "text": ""
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-tools > div.nav-tool-wrap > button.nav-tool.nav-tool-account",
+    "x": 316,
+    "y": 15,
+    "w": 40,
+    "h": 40,
+    "label": "trigger",
+    "value": "",
+    "via": "trigger"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.teaser-text > div.teaser-title > h1#frescopa-coffee-machines",
+    "x": 64,
+    "y": 125,
+    "w": 232,
+    "h": 150,
+    "level": 1,
+    "text": "frescopa coffee machines"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > picture > img",
+    "x": -150,
+    "y": 340,
+    "w": 660,
+    "h": 964,
+    "text": "",
+    "file": "media_1e7e16c6041332616f40e4f8907d9b8141"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 0,
+    "y": 340,
+    "w": 360,
+    "h": 964,
+    "text": "Fréscopa Deluxe Bundle"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 197,
+    "y": 340,
+    "w": 139,
+    "h": 871,
+    "text": "The perfect bundle to impress everyone in the office from the casual coffee drin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div > p",
+    "x": 197,
+    "y": 1225,
+    "w": 139,
+    "h": 79,
+    "text": "Learn More Browse More Bundles"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-9b896f89a8 > p > h3",
+    "x": 29,
+    "y": 1458,
+    "w": 302,
+    "h": 42,
+    "level": 3,
+    "text": "enquiry form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#text-9b896f89a8 > p > p",
+    "x": 29,
+    "y": 1509,
+    "w": 302,
+    "h": 24,
+    "text": "Ask away, go on..."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form > fieldset#panelcontainer-30c2895735 > legend.field-label",
+    "x": 29,
+    "y": 1582,
+    "w": 312,
+    "h": 24,
+    "text": "Enquiry Form"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-first-name > label.field-label",
+    "x": 34,
+    "y": 1622,
+    "w": 88,
+    "h": 21,
+    "text": "First Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-middle-name > label.field-label",
+    "x": 34,
+    "y": 1743,
+    "w": 107,
+    "h": 21,
+    "text": "Middle Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-last-name > label.field-label",
+    "x": 34,
+    "y": 1864,
+    "w": 87,
+    "h": 21,
+    "text": "Last Name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.email-wrapper.field-email-address > label.field-label",
+    "x": 34,
+    "y": 1985,
+    "w": 115,
+    "h": 21,
+    "text": "Email Address"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-phone-number > label.field-label",
+    "x": 34,
+    "y": 2106,
+    "w": 120,
+    "h": 21,
+    "text": "Phone Number"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-coffee-machine > label.field-label",
+    "x": 34,
+    "y": 2227,
+    "w": 205,
+    "h": 21,
+    "text": "Preferred Coffee Machine"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-coffee-machine > select#dropdown-705c33d4c5",
+    "x": 34,
+    "y": 2255,
+    "w": 302,
+    "h": 42,
+    "label": "preferred coffee machine",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-payment-method > label.field-label",
+    "x": 34,
+    "y": 2348,
+    "w": 215,
+    "h": 21,
+    "text": "Preferred Payment Method"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.drop-down-wrapper.field-preferred-payment-method > select#dropdown-c62515c0de",
+    "x": 34,
+    "y": 2376,
+    "w": 302,
+    "h": 42,
+    "label": "preferred payment method",
+    "value": "",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.number-wrapper.field-quantity-required > label.field-label",
+    "x": 34,
+    "y": 2469,
+    "w": 142,
+    "h": 21,
+    "text": "Quantity Required"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.number-wrapper.field-budget-range > label.field-label",
+    "x": 34,
+    "y": 2590,
+    "w": 57,
+    "h": 21,
+    "text": "Budget"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#panelcontainer-30c2895735 > div.text-wrapper.field-purpose-of-purchase > label.field-label",
+    "x": 34,
+    "y": 2711,
+    "w": 167,
+    "h": 21,
+    "text": "Purpose of Purchase"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#checkboxgroup-22ae6cd487 > div.checkbox-wrapper > label.field-label",
+    "x": 66,
+    "y": 2831,
+    "w": 263,
+    "h": 48,
+    "text": "I agree to the Terms & Conditions"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "fieldset#checkboxgroup-22ae6cd487 > div.field-description > p",
+    "x": 29,
+    "y": 2904,
+    "w": 312,
+    "h": 216,
+    "text": "I understand that my personal data will be processed in accordance with Nesté Pr"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-products > div.plp-menu > button",
+    "x": 44,
+    "y": 3244,
+    "w": 101,
+    "h": 32,
+    "text": "filters"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-products > div.plp-menu > button",
+    "x": 206,
+    "y": 3244,
+    "w": 110,
+    "h": 32,
+    "text": "sort by"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.plp-product > div.plp-picture > a",
+    "x": 44,
+    "y": 3301,
+    "w": 126,
+    "h": 113,
+    "text": "fresco original",
+    "href": "/products/csm5125/csm5125"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 60,
+    "y": 3301,
+    "w": 95,
+    "h": 113,
+    "text": "fresco original",
+    "file": "media_143b6a68a2b167e460bc311b4b724e793d"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-name > p > a",
+    "x": 44,
+    "y": 3434,
+    "w": 126,
+    "h": 84,
+    "text": "fresco original",
+    "href": "/products/csm5125/csm5125"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-description > p > a",
+    "x": 44,
+    "y": 3530,
+    "w": 126,
+    "h": 288,
+    "text": "engineered for the discerning coffee devotee, the single-serve espresso unit mer",
+    "href": "/products/csm5125/csm5125"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.plp-product > div.plp-price > p",
+    "x": 44,
+    "y": 3826,
+    "w": 74,
+    "h": 24,
+    "text": "$299.00"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.plp-product > div.plp-picture > a",
+    "x": 190,
+    "y": 3301,
+    "w": 126,
+    "h": 113,
+    "text": "fresco deluxe",
+    "href": "/products/csm5131/csm5131"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 206,
+    "y": 3301,
+    "w": 95,
+    "h": 113,
+    "text": "fresco deluxe",
+    "file": "media_1cc8a0e53236693199b9da876e3bed474c"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-name > p > a",
+    "x": 190,
+    "y": 3434,
+    "w": 126,
+    "h": 84,
+    "text": "fresco deluxe",
+    "href": "/products/csm5131/csm5131"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-description > p > a",
+    "x": 190,
+    "y": 3530,
+    "w": 126,
+    "h": 264,
+    "text": "triple nozzle capacity with advanced features such as timed brewing, adjustable ",
+    "href": "/products/csm5131/csm5131"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.plp-product > div.plp-price > p",
+    "x": 190,
+    "y": 3802,
+    "w": 74,
+    "h": 24,
+    "text": "$499.00"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.plp-product > div.plp-picture > a",
+    "x": 44,
+    "y": 3908,
+    "w": 126,
+    "h": 113,
+    "text": "fresco expresso",
+    "href": "/products/csm5148/csm5148"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 60,
+    "y": 3908,
+    "w": 95,
+    "h": 113,
+    "text": "fresco expresso",
+    "file": "media_1c35f63f96e3dde184925a6ec5d98648ff"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-name > p > a",
+    "x": 44,
+    "y": 4042,
+    "w": 126,
+    "h": 84,
+    "text": "fresco expresso",
+    "href": "/products/csm5148/csm5148"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.plp-description > p > a",
+    "x": 44,
+    "y": 4138,
+    "w": 126,
+    "h": 312,
+    "text": "designed for connoisseurs of refined taste, the dual-nozzle system unites aesthe",
+    "href": "/products/csm5148/csm5148"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.plp-product > div.plp-price > p",
+    "x": 44,
+    "y": 4458,
+    "w": 74,
+    "h": 24,
+    "text": "$399.00"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-logo > p > a",
+    "x": 24,
+    "y": 4596,
+    "w": 150,
+    "h": 49,
+    "text": "home - frescopa",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > span.icon.icon-frescopa_logo > img",
+    "x": 24,
+    "y": 4596,
+    "w": 150,
+    "h": 41,
+    "text": "",
+    "file": "frescopa_logo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-brand > h6#fréscopa-coffee--tea",
+    "x": 24,
+    "y": 4644,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "fréscopa coffee & tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-brand > p > em",
+    "x": 24,
+    "y": 4676,
+    "w": 145,
+    "h": 15,
+    "text": "Smiles one cup at a time."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-top > div.site-footer-brand > p",
+    "x": 24,
+    "y": 4706,
+    "w": 312,
+    "h": 72,
+    "text": "3900 Adobe Way, Lehi, UT 84043 (385) 345-0000"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-brand > p > a",
+    "x": 24,
+    "y": 4734,
+    "w": 136,
+    "h": 15,
+    "text": "info@frescopa.coffee",
+    "href": "info@frescopa.coffee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#machines",
+    "x": 24,
+    "y": 4800,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "machines"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 4831,
+    "w": 312,
+    "h": 20,
+    "text": "Espresso Machines"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 4861,
+    "w": 312,
+    "h": 20,
+    "text": "Fréscopa Major"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 4891,
+    "w": 312,
+    "h": 20,
+    "text": "Fréscopa Minor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 4921,
+    "w": 312,
+    "h": 20,
+    "text": "Autodrip Coffee Makers"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 4951,
+    "w": 312,
+    "h": 20,
+    "text": "Coffee Grinders"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#coffee",
+    "x": 24,
+    "y": 5025,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5058,
+    "w": 92,
+    "h": 15,
+    "text": "bagged coffee",
+    "href": "/coffee"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5088,
+    "w": 77,
+    "h": 15,
+    "text": "coffee pods",
+    "href": "/coffee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5116,
+    "w": 312,
+    "h": 20,
+    "text": "Find a Retailer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5146,
+    "w": 312,
+    "h": 20,
+    "text": "Fréscopa Affiliate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#tea",
+    "x": 24,
+    "y": 5220,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "tea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5251,
+    "w": 312,
+    "h": 20,
+    "text": "Loose Leaf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5281,
+    "w": 312,
+    "h": 20,
+    "text": "Pods"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5311,
+    "w": 312,
+    "h": 20,
+    "text": "Bundles"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#accessories",
+    "x": 24,
+    "y": 5385,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "accessories"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5416,
+    "w": 312,
+    "h": 20,
+    "text": "Replacement Parts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5446,
+    "w": 312,
+    "h": 20,
+    "text": "Cups & Mugs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5476,
+    "w": 312,
+    "h": 20,
+    "text": "Travel Mugs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5506,
+    "w": 312,
+    "h": 20,
+    "text": "Kettles & Carafs"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5536,
+    "w": 312,
+    "h": 20,
+    "text": "Carafs"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-cols > div.site-footer-col > h6#about-fréscopa",
+    "x": 24,
+    "y": 5610,
+    "w": 312,
+    "h": 24,
+    "level": 6,
+    "text": "about fréscopa"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5643,
+    "w": 57,
+    "h": 15,
+    "text": "about us",
+    "href": "/about-us"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-col > ul > li",
+    "x": 24,
+    "y": 5671,
+    "w": 312,
+    "h": 20,
+    "text": "Support"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5703,
+    "w": 90,
+    "h": 15,
+    "text": "find a retailer",
+    "href": "/locations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5733,
+    "w": 125,
+    "h": 15,
+    "text": "fréscopa enterprise",
+    "href": "/business"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5763,
+    "w": 85,
+    "h": 15,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 24,
+    "y": 5793,
+    "w": 28,
+    "h": 15,
+    "text": "blog",
+    "href": "/blog"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-bottom > div.site-footer-bottom-row > p",
+    "x": 24,
+    "y": 5873,
+    "w": 79,
+    "h": 72,
+    "text": "© Fréscopa, Inc. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-footer-bottom > div.site-footer-bottom-row > p",
+    "x": 103,
+    "y": 5873,
+    "w": 233,
+    "h": 72,
+    "text": "Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social R"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 68,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "frescopa coffee machines",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "enquiry form",
+   "variable": false,
+   "origin": {
+    "link": 9,
+    "button": 2,
+    "text": 17,
+    "image": 3
+   },
+   "eds": {
+    "link": 9,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 17,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "CONTROL MISSING",
+    "CONTROL MISSING"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "preferred_coffee_machine = \"\" (band \"enquiry form\") has no served counterpart",
+   "band": 2,
+   "label": "preferred_coffee_machine",
+   "value": ""
+  },
+  {
+   "sev": "🟡",
+   "kind": "CONTROL MISSING",
+   "msg": "preferred_payment_method = \"\" (band \"enquiry form\") has no served counterpart",
+   "band": 2,
+   "label": "preferred_payment_method",
+   "value": ""
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 2,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 64,
+    "y": 165,
+    "w": 195,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 215,
+    "w": 146,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 265,
+    "w": 210,
+    "h": 60
+   },
+   {
+    "x": 0,
+    "y": 341,
+    "w": 192,
+    "h": 21
+   },
+   {
+    "x": 197,
+    "y": 340,
+    "w": 112,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 366,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 393,
+    "w": 79,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 419,
+    "w": 111,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 446,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 472,
+    "w": 83,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 498,
+    "w": 132,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 525,
+    "w": 129,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 551,
+    "w": 125,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 578,
+    "w": 110,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 604,
+    "w": 66,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 630,
+    "w": 89,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 657,
+    "w": 88,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 683,
+    "w": 58,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 709,
+    "w": 81,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 736,
+    "w": 56,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 762,
+    "w": 82,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 789,
+    "w": 102,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 815,
+    "w": 50,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 841,
+    "w": 117,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 868,
+    "w": 93,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 894,
+    "w": 132,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 921,
+    "w": 98,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 973,
+    "w": 113,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1000,
+    "w": 129,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1026,
+    "w": 90,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1053,
+    "w": 81,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1079,
+    "w": 76,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1105,
+    "w": 125,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1132,
+    "w": 122,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1158,
+    "w": 139,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1185,
+    "w": 67,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1225,
+    "w": 111,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1251,
+    "w": 129,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1278,
+    "w": 79,
+    "h": 25
+   },
+   {
+    "x": 29,
+    "y": 1459,
+    "w": 212,
+    "h": 40
+   },
+   {
+    "x": 29,
+    "y": 1510,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 1583,
+    "w": 107,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1622,
+    "w": 88,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1743,
+    "w": 107,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1864,
+    "w": 87,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1985,
+    "w": 115,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2106,
+    "w": 120,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2227,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2348,
+    "w": 215,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2469,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2590,
+    "w": 57,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2711,
+    "w": 167,
+    "h": 21
+   },
+   {
+    "x": 66,
+    "y": 2832,
+    "w": 175,
+    "h": 21
+   },
+   {
+    "x": 66,
+    "y": 2856,
+    "w": 86,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2905,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2929,
+    "w": 263,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2953,
+    "w": 286,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2977,
+    "w": 254,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3001,
+    "w": 293,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3025,
+    "w": 217,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3049,
+    "w": 273,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3073,
+    "w": 276,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3097,
+    "w": 170,
+    "h": 21
+   },
+   {
+    "x": 70,
+    "y": 3249,
+    "w": 49,
+    "h": 21
+   },
+   {
+    "x": 232,
+    "y": 3249,
+    "w": 58,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3437,
+    "w": 85,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 3479,
+    "w": 107,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 3531,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3555,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3579,
+    "w": 122,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3603,
+    "w": 126,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3627,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3651,
+    "w": 60,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3675,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3699,
+    "w": 110,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3723,
+    "w": 70,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3747,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3771,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3795,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3824,
+    "w": 74,
+    "h": 27
+   },
+   {
+    "x": 190,
+    "y": 3437,
+    "w": 85,
+    "h": 36
+   },
+   {
+    "x": 190,
+    "y": 3479,
+    "w": 92,
+    "h": 36
+   },
+   {
+    "x": 190,
+    "y": 3531,
+    "w": 101,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3555,
+    "w": 105,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3579,
+    "w": 77,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3603,
+    "w": 109,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3627,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3651,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3675,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3699,
+    "w": 41,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3723,
+    "w": 96,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3747,
+    "w": 95,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3771,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3800,
+    "w": 74,
+    "h": 27
+   },
+   {
+    "x": 44,
+    "y": 4045,
+    "w": 85,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 4087,
+    "w": 117,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 4139,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4163,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4187,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4211,
+    "w": 121,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4235,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4259,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4283,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4307,
+    "w": 111,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4331,
+    "w": 68,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4355,
+    "w": 81,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4379,
+    "w": 115,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4403,
+    "w": 51,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4427,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4456,
+    "w": 74,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 4647,
+    "w": 164,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4676,
+    "w": 145,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4710,
+    "w": 188,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4734,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4758,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4803,
+    "w": 70,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4833,
+    "w": 122,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4863,
+    "w": 98,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4893,
+    "w": 98,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4923,
+    "w": 149,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4953,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5028,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5058,
+    "w": 92,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5088,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5118,
+    "w": 91,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5148,
+    "w": 112,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5223,
+    "w": 26,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5253,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5283,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5313,
+    "w": 50,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5388,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5418,
+    "w": 119,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5448,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5478,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5508,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5538,
+    "w": 41,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5613,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5643,
+    "w": 57,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5673,
+    "w": 50,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5703,
+    "w": 90,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5733,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5763,
+    "w": 85,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5793,
+    "w": 28,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5877,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5901,
+    "w": 75,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5925,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 103,
+    "y": 5877,
+    "w": 229,
+    "h": 15
+   },
+   {
+    "x": 103,
+    "y": 5901,
+    "w": 218,
+    "h": 15
+   },
+   {
+    "x": 103,
+    "y": 5925,
+    "w": 147,
+    "h": 15
+   }
+  ],
+  "eds": [
+   {
+    "x": 64,
+    "y": 120,
+    "w": 195,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 170,
+    "w": 146,
+    "h": 60
+   },
+   {
+    "x": 64,
+    "y": 220,
+    "w": 210,
+    "h": 60
+   },
+   {
+    "x": 0,
+    "y": 340,
+    "w": 235,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 340,
+    "w": 112,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 366,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 393,
+    "w": 79,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 419,
+    "w": 111,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 446,
+    "w": 91,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 472,
+    "w": 83,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 498,
+    "w": 132,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 525,
+    "w": 129,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 551,
+    "w": 125,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 578,
+    "w": 110,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 604,
+    "w": 66,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 630,
+    "w": 89,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 657,
+    "w": 88,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 683,
+    "w": 58,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 709,
+    "w": 81,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 736,
+    "w": 56,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 762,
+    "w": 82,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 789,
+    "w": 102,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 815,
+    "w": 50,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 841,
+    "w": 117,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 868,
+    "w": 93,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 894,
+    "w": 132,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 921,
+    "w": 98,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 973,
+    "w": 113,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1000,
+    "w": 129,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1026,
+    "w": 90,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1053,
+    "w": 81,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1079,
+    "w": 76,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1105,
+    "w": 125,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1132,
+    "w": 122,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1158,
+    "w": 139,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1185,
+    "w": 67,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1225,
+    "w": 111,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1251,
+    "w": 129,
+    "h": 25
+   },
+   {
+    "x": 197,
+    "y": 1278,
+    "w": 79,
+    "h": 25
+   },
+   {
+    "x": 29,
+    "y": 1459,
+    "w": 212,
+    "h": 40
+   },
+   {
+    "x": 29,
+    "y": 1510,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 1583,
+    "w": 107,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1622,
+    "w": 88,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1743,
+    "w": 107,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1864,
+    "w": 87,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 1985,
+    "w": 115,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2106,
+    "w": 120,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2227,
+    "w": 205,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2348,
+    "w": 215,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2469,
+    "w": 142,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2590,
+    "w": 57,
+    "h": 21
+   },
+   {
+    "x": 34,
+    "y": 2711,
+    "w": 167,
+    "h": 21
+   },
+   {
+    "x": 66,
+    "y": 2832,
+    "w": 175,
+    "h": 21
+   },
+   {
+    "x": 66,
+    "y": 2856,
+    "w": 86,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2905,
+    "w": 310,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2929,
+    "w": 263,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2953,
+    "w": 286,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 2977,
+    "w": 254,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3001,
+    "w": 293,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3025,
+    "w": 217,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3049,
+    "w": 273,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3073,
+    "w": 276,
+    "h": 21
+   },
+   {
+    "x": 29,
+    "y": 3097,
+    "w": 170,
+    "h": 21
+   },
+   {
+    "x": 70,
+    "y": 3249,
+    "w": 49,
+    "h": 21
+   },
+   {
+    "x": 232,
+    "y": 3249,
+    "w": 58,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3437,
+    "w": 85,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 3479,
+    "w": 107,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 3531,
+    "w": 116,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3555,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3579,
+    "w": 122,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3603,
+    "w": 126,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3627,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3651,
+    "w": 60,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3675,
+    "w": 62,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3699,
+    "w": 110,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3723,
+    "w": 70,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3747,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3771,
+    "w": 90,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3795,
+    "w": 119,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 3824,
+    "w": 74,
+    "h": 27
+   },
+   {
+    "x": 190,
+    "y": 3437,
+    "w": 85,
+    "h": 36
+   },
+   {
+    "x": 190,
+    "y": 3479,
+    "w": 92,
+    "h": 36
+   },
+   {
+    "x": 190,
+    "y": 3531,
+    "w": 101,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3555,
+    "w": 105,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3579,
+    "w": 77,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3603,
+    "w": 109,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3627,
+    "w": 69,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3651,
+    "w": 67,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3675,
+    "w": 83,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3699,
+    "w": 41,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3723,
+    "w": 96,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3747,
+    "w": 95,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3771,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 190,
+    "y": 3800,
+    "w": 74,
+    "h": 27
+   },
+   {
+    "x": 44,
+    "y": 4045,
+    "w": 85,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 4087,
+    "w": 117,
+    "h": 36
+   },
+   {
+    "x": 44,
+    "y": 4139,
+    "w": 102,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4163,
+    "w": 108,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4187,
+    "w": 124,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4211,
+    "w": 121,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4235,
+    "w": 112,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4259,
+    "w": 74,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4283,
+    "w": 113,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4307,
+    "w": 111,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4331,
+    "w": 68,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4355,
+    "w": 81,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4379,
+    "w": 115,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4403,
+    "w": 51,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4427,
+    "w": 92,
+    "h": 21
+   },
+   {
+    "x": 44,
+    "y": 4456,
+    "w": 74,
+    "h": 27
+   },
+   {
+    "x": 24,
+    "y": 4647,
+    "w": 164,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4676,
+    "w": 145,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4710,
+    "w": 188,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4734,
+    "w": 136,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4758,
+    "w": 89,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4803,
+    "w": 70,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4833,
+    "w": 122,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4863,
+    "w": 98,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4893,
+    "w": 98,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4923,
+    "w": 149,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 4953,
+    "w": 99,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5028,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5058,
+    "w": 92,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5088,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5118,
+    "w": 91,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5148,
+    "w": 112,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5223,
+    "w": 26,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5253,
+    "w": 70,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5283,
+    "w": 32,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5313,
+    "w": 50,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5388,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5418,
+    "w": 119,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5448,
+    "w": 83,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5478,
+    "w": 77,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5508,
+    "w": 102,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5538,
+    "w": 41,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5613,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5643,
+    "w": 57,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5673,
+    "w": 50,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5703,
+    "w": 90,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5733,
+    "w": 125,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5763,
+    "w": 85,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5793,
+    "w": 28,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5877,
+    "w": 69,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5901,
+    "w": 75,
+    "h": 15
+   },
+   {
+    "x": 24,
+    "y": 5925,
+    "w": 53,
+    "h": 15
+   },
+   {
+    "x": 103,
+    "y": 5877,
+    "w": 229,
+    "h": 15
+   },
+   {
+    "x": 103,
+    "y": 5901,
+    "w": 218,
+    "h": 15
+   },
+   {
+    "x": 103,
+    "y": 5925,
+    "w": 147,
+    "h": 15
+   }
+  ]
+ }
+}

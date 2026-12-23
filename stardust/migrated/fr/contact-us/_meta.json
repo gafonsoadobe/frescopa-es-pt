@@ -1,0 +1,95 @@
+{
+  "slug": "fr-contact-us",
+  "type": "form",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-d00b398"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "abba4c7e6332",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Contactez-nous",
+    "description": "Pour toute question ou préoccupation d’ordre général, veuillez nous contacter à l’adresse contact@frescopa.coffee",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contactez-nous",
+    "description": "Pour toute question ou préoccupation d’ordre général, veuillez nous contacter à l’adresse contact@frescopa.coffee",
+    "url": "https://frescopa.coffee/fr/contact-us"
+  },
+  "migratedAt": "2026-12-23T03:05:39Z",
+  "designSha": "c7c8a30b67cc",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d35d345871b4",
+  "sourceProposedSha": "713c5038b54b",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity",
+    "delivery-lint"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-form/cd-fr-contact-us.txt); verbatim source cells + source form definition; 404 teaser image omission logged",
+    "delivery-lint": "0 P0 · 0 P1 · 1 P2 (delivery-lint --path /fr/contact-us)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "media-omitted",
+      "source": "teaser background: link to delivery-p149891-e1546481.adobeaemcloud.com/.../holdingcup.png (404; the source renders a broken image)",
+      "target": "teaser without background image (yellow ground)",
+      "reason": "asset answers 404 at the source; omit, never ship a broken image"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Ffr%2Fcontact-us",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "fr/contact-us/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "fr/contact-us/_meta.json",
+  "driverVersion": "1"
+}

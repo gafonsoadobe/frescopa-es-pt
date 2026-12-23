@@ -1,0 +1,11 @@
+{
+  "/sustainability": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T02:55:18.699Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

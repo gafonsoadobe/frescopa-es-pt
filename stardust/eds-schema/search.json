@@ -1,0 +1,14 @@
+{
+ "source": "http://localhost:3000/stardust/prototypes/search-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [],
+   "imgCount": 0,
+   "editableTexts": 0,
+   "repeats": []
+  }
+ ]
+}

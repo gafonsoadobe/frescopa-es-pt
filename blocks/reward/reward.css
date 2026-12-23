@@ -1,0 +1,70 @@
+/*
+ * reward — gift/rewards banner (source blocks/reward/reward.css; prototype index.css
+ * "reward banner"). Values lifted from stardust/prototypes/index.css.
+ */
+
+/* R-01 (inconsistency register): below 900px the source's copy column
+   (padding-left 220px + width 50%) runs past the viewport; clip it at the
+   band edge so the page does not scroll sideways — nothing else changes. */
+.reward {
+  overflow-x: clip;
+}
+
+.reward .reward-media {
+  display: none;
+}
+
+.reward .reward-content {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+  padding: 20px;
+  border-radius: var(--radius-card);
+  background: url('reward-banner-v1.svg') no-repeat 15% 0% / cover;
+}
+
+.reward .reward-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 10px;
+  width: 50%;
+  padding: 30px 0 0 220px;
+  color: #fff;
+}
+
+.reward .reward-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 25.6px 0 0;
+  font: 400 32px/32px var(--font-display);
+}
+
+.reward .reward-detail p {
+  margin: 18px 0 10px;
+}
+
+.reward .reward-action {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* the source anchor is the flex item itself (blockified, stretched): let the authored
+   paragraph drop out of the box tree so the anchor takes its place */
+.reward .reward-action p {
+  display: contents;
+}
+
+@media (width >= 900px) {
+  .reward .reward-content {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .reward .reward-copy {
+    padding: 10px 0 0 252px;
+  }
+
+  .reward .reward-detail p {
+    margin: 18px 0 46px;
+  }
+}

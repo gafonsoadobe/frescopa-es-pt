@@ -1,0 +1,854 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-22T23:48:21.622Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/",
+      "http://localhost:8791/index-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frescopa.coffee/",
+    "http://localhost:8791/index-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.variant-control.appear > main",
+      "isBody": false,
+      "leaves": 30,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.teaser-container > div.teaser-wrapper",
+        "tier": 2,
+        "share": 0.1,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 714,
+        "via": "max-width",
+        "selector": "div.section.teaser-container > div.teaser-wrapper > div.teaser.dark > div.foreground",
+        "tier": 4,
+        "share": 0.1,
+        "section": 0,
+        "w1": 714,
+        "maxWidth": "540px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.offer-container > div.offer-wrapper",
+        "tier": 2,
+        "share": 0.1,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 568,
+        "via": "fixed",
+        "selector": "div.offer-wrapper > div.offer.block > div.offer-content > div.offer-left",
+        "tier": 5,
+        "share": 0.07,
+        "section": 1,
+        "w1": 568,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.store-locator-container > div.store-locator-wrapper",
+        "tier": 2,
+        "share": 0.3,
+        "section": 2,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 480,
+        "via": "fixed",
+        "selector": "div.store-locator-wrapper > div.store-locator.block > div.shopfinder > div.sidepanel",
+        "tier": 5,
+        "share": 0.1,
+        "section": 2,
+        "w1": 480,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 265,
+        "via": "max-width",
+        "selector": "div.store-locator.block > div.shopfinder > div.sidepanel > h3.sidepanel__title",
+        "tier": 6,
+        "share": 0.03,
+        "section": 2,
+        "w1": 265,
+        "maxWidth": "265px"
+      },
+      {
+        "kind": "module",
+        "px": 880,
+        "via": "fixed",
+        "selector": "#locator-map",
+        "tier": 5,
+        "share": 0.2,
+        "section": 2,
+        "w1": 880,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 375,
+        "via": "max-width",
+        "selector": "#locator-map > div",
+        "tier": 6,
+        "share": 0.1,
+        "section": 2,
+        "w1": 375,
+        "maxWidth": "375px"
+      },
+      {
+        "kind": "module",
+        "px": 319,
+        "via": "fixed",
+        "selector": "#locator-map > div > table > tr",
+        "tier": 8,
+        "share": 0.07,
+        "section": 2,
+        "w1": 319,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1264,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.card-tiles > div.default-content-wrapper",
+        "tier": 2,
+        "share": 0.03,
+        "section": 3,
+        "w1": 1264,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1264,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.card-tiles > div.cards-wrapper",
+        "tier": 2,
+        "share": 0.17,
+        "section": 3,
+        "w1": 1264,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.home > div.cards-wrapper",
+        "tier": 2,
+        "share": 0.2,
+        "section": 4,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "fixed",
+        "selector": "div.cards-wrapper > div.cards.block > ul > li",
+        "tier": 5,
+        "share": 0.1,
+        "section": 4,
+        "w1": 660,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 580,
+        "via": "fixed",
+        "selector": "div.cards.block > ul > li > div.cards-card-body",
+        "tier": 6,
+        "share": 0.1,
+        "section": 4,
+        "w1": 580,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "fixed",
+        "selector": "div.cards-wrapper > div.cards.block > ul > li",
+        "tier": 5,
+        "share": 0.1,
+        "section": 4,
+        "w1": 660,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 580,
+        "via": "fixed",
+        "selector": "div.cards.block > ul > li > div.cards-card-body",
+        "tier": 6,
+        "share": 0.1,
+        "section": 4,
+        "w1": 580,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.variant-control.appear > main > div.section.reward-container > div.reward-wrapper",
+        "tier": 2,
+        "share": 0.1,
+        "section": 5,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 912,
+        "via": "fixed",
+        "selector": "div.reward-wrapper > div.reward.light > div.reward-content > div.reward-left",
+        "tier": 5,
+        "share": 0.07,
+        "section": 5,
+        "w1": 912,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.variant-control.appear > main > div.section.teaser-container",
+        "px": 1424,
+        "capSelector": "body.variant-control.appear > main > div.section.teaser-container > div.teaser-wrapper"
+      },
+      {
+        "index": 1,
+        "selector": "body.variant-control.appear > main > div.section.offer-container",
+        "px": 1424,
+        "capSelector": "body.variant-control.appear > main > div.section.offer-container > div.offer-wrapper"
+      },
+      {
+        "index": 2,
+        "selector": "body.variant-control.appear > main > div.section.store-locator-container",
+        "px": 1424,
+        "capSelector": "body.variant-control.appear > main > div.section.store-locator-container > div.store-locator-wrapper"
+      },
+      {
+        "index": 3,
+        "selector": "body.variant-control.appear > main > div.section.card-tiles",
+        "px": 1264,
+        "capSelector": "body.variant-control.appear > main > div.section.card-tiles > div.default-content-wrapper"
+      },
+      {
+        "index": 4,
+        "selector": "body.variant-control.appear > main > div.section.home",
+        "px": 1424,
+        "capSelector": "body.variant-control.appear > main > div.section.home > div.cards-wrapper"
+      },
+      {
+        "index": 5,
+        "selector": "body.variant-control.appear > main > div.section.reward-container",
+        "px": 1424,
+        "capSelector": "body.variant-control.appear > main > div.section.reward-container > div.reward-wrapper"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 137
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 30,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--teaser > div.section__inner",
+        "tier": 2,
+        "share": 0.1,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 714,
+        "via": "max-width",
+        "selector": "section.section.section--teaser > div.section__inner > div.teaser > div.teaser__content",
+        "tier": 4,
+        "share": 0.1,
+        "section": 0,
+        "w1": 714,
+        "maxWidth": "540px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--offer > div.section__inner",
+        "tier": 2,
+        "share": 0.1,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 568,
+        "via": "fixed",
+        "selector": "section.section.section--offer > div.section__inner > div.offer > div.offer__copy",
+        "tier": 4,
+        "share": 0.07,
+        "section": 1,
+        "w1": 568,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--locator > div.section__inner",
+        "tier": 2,
+        "share": 0.3,
+        "section": 2,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 480,
+        "via": "fixed",
+        "selector": "div.section__inner > div.locator > div.locator__frame > div.locator__panel",
+        "tier": 5,
+        "share": 0.1,
+        "section": 2,
+        "w1": 480,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 265,
+        "via": "max-width",
+        "selector": "div.locator > div.locator__frame > div.locator__panel > h3.locator__title",
+        "tier": 6,
+        "share": 0.03,
+        "section": 2,
+        "w1": 265,
+        "maxWidth": "265px"
+      },
+      {
+        "kind": "module",
+        "px": 880,
+        "via": "fixed",
+        "selector": "#locator-map",
+        "tier": 5,
+        "share": 0.2,
+        "section": 2,
+        "w1": 880,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 256,
+        "via": "fixed",
+        "selector": "div > div > div > div",
+        "tier": 12,
+        "share": 0,
+        "section": 2,
+        "w1": 256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 375,
+        "via": "max-width",
+        "selector": "#locator-map > div",
+        "tier": 6,
+        "share": 0.1,
+        "section": 2,
+        "w1": 375,
+        "maxWidth": "375px"
+      },
+      {
+        "kind": "module",
+        "px": 319,
+        "via": "fixed",
+        "selector": "#locator-map > div > table > tr",
+        "tier": 8,
+        "share": 0.07,
+        "section": 2,
+        "w1": 319,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1264,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--tiles > div.section__inner",
+        "tier": 2,
+        "share": 0.2,
+        "section": 3,
+        "w1": 1264,
+        "maxWidth": "1200px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--features > div.section__inner",
+        "tier": 2,
+        "share": 0.2,
+        "section": 4,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "fixed",
+        "selector": "section.section.section--features > div.section__inner > ul.features > li.feature",
+        "tier": 4,
+        "share": 0.1,
+        "section": 4,
+        "w1": 660,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 580,
+        "via": "fixed",
+        "selector": "div.section__inner > ul.features > li.feature > div.feature__body",
+        "tier": 5,
+        "share": 0.1,
+        "section": 4,
+        "w1": 580,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "fixed",
+        "selector": "section.section.section--features > div.section__inner > ul.features > li.feature",
+        "tier": 4,
+        "share": 0.1,
+        "section": 4,
+        "w1": 660,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 580,
+        "via": "fixed",
+        "selector": "div.section__inner > ul.features > li.feature > div.feature__body",
+        "tier": 5,
+        "share": 0.1,
+        "section": 4,
+        "w1": 580,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--reward > div.section__inner",
+        "tier": 2,
+        "share": 0.1,
+        "section": 5,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 912,
+        "via": "fixed",
+        "selector": "section.section.section--reward > div.section__inner > div.reward > div.reward__copy",
+        "tier": 4,
+        "share": 0.07,
+        "section": 5,
+        "w1": 912,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > section.section.section--teaser",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--teaser > div.section__inner"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section.section.section--offer",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--offer > div.section__inner"
+      },
+      {
+        "index": 2,
+        "selector": "body > main > section.section.section--locator",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--locator > div.section__inner"
+      },
+      {
+        "index": 3,
+        "selector": "body > main > section.section.section--tiles",
+        "px": 1264,
+        "capSelector": "body > main > section.section.section--tiles > div.section__inner"
+      },
+      {
+        "index": 4,
+        "selector": "body > main > section.section.section--features",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--features > div.section__inner"
+      },
+      {
+        "index": 5,
+        "selector": "body > main > section.section.section--reward",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--reward > div.section__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 126
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1424px = build 1424px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/6",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/6",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/6",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/6",
+        "detail": "1264px = 1264px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/6",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/6",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/index-2560/cap-iter.json"
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "jp-sustainability",
+  "type": "sustainability",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-ffbaf58"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "a5b0f78ade10",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "\u30b5\u30b9\u30c6\u30ca\u30d3\u30ea\u30c6\u30a3",
+    "description": "",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "\u30b5\u30b9\u30c6\u30ca\u30d3\u30ea\u30c6\u30a3",
+    "description": "",
+    "url": "https://frescopa.coffee/jp/sustainability"
+  },
+  "migratedAt": "2026-12-23T03:01:58Z",
+  "designSha": "09898aa5a4ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "8d467551a6f8",
+  "sourceProposedSha": "741408f9c74d",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [
+    "video-inline teaser-half-height"
+  ],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render (stardust/.work/cluster-sustainability/cd-jp.txt): 0 authored content lost; 2 red + yellow all VideoJS runtime chrome hidden under the poster on the source, logged as contentDeviation player-chrome"
+  },
+  "contentDeviations": [
+    {
+      "kind": "player-chrome",
+      "source": "VideoJS player UI (control bar, captions dialog, error modal 'The media could not be loaded', play/pause icons)",
+      "target": "video inline card: the poster only, no player chrome and no click behaviour (as visible on the source)",
+      "reason": "runtime player chrome, not authored content: on the source VideoJS fails on the DASH manifest (MEDIA_ERR_SRC_NOT_SUPPORTED) and every control, the error modal and the custom play/pause icons sit under the poster (z-index 1), so none of it is ever visible; content-diff jp: 2 red + ~110 yellow are all this chrome (stardust/.work/cluster-sustainability/cd-jp.txt)"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2Fsustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/sustainability/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "jp/sustainability/_meta.json",
+  "driverVersion": "1"
+}

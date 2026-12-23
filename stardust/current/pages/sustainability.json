@@ -1,0 +1,652 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-22T22:41:29.901Z",
+    "waitMode": "slow",
+    "waitMs": 5000,
+    "httpStatus": 200
+  },
+  "slug": "sustainability",
+  "url": "https://frescopa.coffee/sustainability",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-22T22:41:29.901Z",
+  "finalUrl": "https://frescopa.coffee/sustainability",
+  "title": "Frescopa & Sustainability",
+  "description": "From the farms we partner with, to the machines we build, to the way our coffee houses operate day to day, we are committed to ...",
+  "og": {
+    "title": "Frescopa & Sustainability",
+    "description": "From the farms we partner with, to the machines we build, to the way our coffee houses operate day to day, we are committed to ...",
+    "image": "https://frescopa.coffee/media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=1200&format=pjpg&optimize=medium",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h3",
+      "text": "Frescopa & Sustainability"
+    },
+    {
+      "tag": "h2",
+      "text": "Our sustainability focus covers these core areas:"
+    },
+    {
+      "tag": "h3",
+      "text": "Coffee and Tea Sourcing"
+    },
+    {
+      "tag": "h3",
+      "text": "Machine Manufacturing"
+    },
+    {
+      "tag": "h3",
+      "text": "Stores and Coffee Houses"
+    },
+    {
+      "tag": "h3",
+      "text": "Circularityand End-of-Life"
+    },
+    {
+      "tag": "h3",
+      "text": "Transparency & Goals"
+    },
+    {
+      "tag": "h6",
+      "text": "Fréscopa Coffee & Tea"
+    },
+    {
+      "tag": "h6",
+      "text": "Machines"
+    },
+    {
+      "tag": "h6",
+      "text": "Coffee"
+    },
+    {
+      "tag": "h6",
+      "text": "Tea"
+    },
+    {
+      "tag": "h6",
+      "text": "Accessories"
+    },
+    {
+      "tag": "h6",
+      "text": "About Fréscopa"
+    }
+  ],
+  "body": [
+    "At Frescopa, sustainability isn’t a side project.",
+    "It’s how we earn trust with every cup.",
+    "From the farms we partner with, to the machines we build,to the way our coffee houses operate day to day, we arecommitted to doing business responsibly and improvingover time.",
+    "Coffee and Tea Sourcing Ethical, transparent, and farmer-first. Great coffee and tea begin with the people and places that grow them. Frescopa is committed to responsible sourcing that supports farmers, protects ecosystems, and delivers consistent quality. Long-term partnerships We prioritise long-term supplier relationships wherever possible. Stable buying commitments help farmers invest in quality, their communities, and sustainable farming practices. Responsible farming practices We work with suppliers who can demonstrate responsible environmental and labour practices. These expectations are aligned with widely recognised industry standards focused on economic, social, and environmental responsibility. Continuous improvement Sustainability is a journey. Rather than claiming perfection, we focus on continuous improvement and learning from proven farmer-support and quality programs across the coffee and tea industry. Transparency for customers As Frescopa grows, we will continue to increase transparency around origin, seasonality, and sourcing practices so customers can make informed choices about what they drink.",
+    "Ethical, transparent, and farmer-first.",
+    "Great coffee and tea begin with the people and places that grow them. Frescopa is committed to responsible sourcing that supports farmers, protects ecosystems, and delivers consistent quality.",
+    "Long-term partnerships",
+    "We prioritise long-term supplier relationships wherever possible. Stable buying commitments help farmers invest in quality, their communities, and sustainable farming practices.",
+    "Responsible farming practices",
+    "We work with suppliers who can demonstrate responsible environmental and labour practices. These expectations are aligned with widely recognised industry standards focused on economic, social, and environmental responsibility.",
+    "Continuous improvement",
+    "Sustainability is a journey. Rather than claiming perfection, we focus on continuous improvement and learning from proven farmer-support and quality programs across the coffee and tea industry.",
+    "Transparency for customers",
+    "As Frescopa grows, we will continue to increase transparency around origin, seasonality, and sourcing practices so customers can make informed choices about what they drink.",
+    "Machine Manufacturing Built to last. Designed to be maintained. We believe the most sustainable machine is the one that doesn’t need to be replaced. Frescopa coffee machines are designed with longevity and responsible manufacturing in mind. Durability by design Our machines are engineered for long-term use, with robust components and quality control processes that reduce premature failure. Repairability and service We design for maintenance, not disposal. Machines are built with serviceability in mind, using modular components and replaceable parts to extend product life. Responsible materials and packaging Where possible, we prioritise responsibly sourced materials and work with manufacturing partners who meet high environmental and ethical standards. We continually review packaging choices to reduce waste and environmental impact.",
+    "Built to last. Designed to be maintained.",
+    "We believe the most sustainable machine is the one that doesn’t need to be replaced. Frescopa coffee machines are designed with longevity and responsible manufacturing in mind.",
+    "Durability by design",
+    "Our machines are engineered for long-term use, with robust components and quality control processes that reduce premature failure.",
+    "Repairability and service",
+    "We design for maintenance, not disposal. Machines are built with serviceability in mind, using modular components and replaceable parts to extend product life.",
+    "Responsible materials and packaging",
+    "Where possible, we prioritise responsibly sourced materials and work with manufacturing partners who meet high environmental and ethical standards. We continually review packaging choices to reduce waste and environmental impact.",
+    "Stores and Coffee Houses Lower impact, better experience. Our coffee houses are where sustainability becomes tangible. From cups and cleaning to water, energy, and waste, we aim to reduce environmental impact while maintaining a great customer experience. Reducing single-use waste We encourage the use of reusable cups and in-store serve-ware wherever practical. We continue to improve takeaway packaging choices in line with local recycling and composting capabilities. Water stewardship Water is a critical resource in coffee production and preparation. In our stores, we focus on efficient equipment, smart cleaning practices, and ongoing efforts to reduce unnecessary water use. Energy efficiency We work to improve energy efficiency across equipment, refrigeration, and store operations. Where feasible, we explore renewable energy options in line with local infrastructure and lease arrangements. Effective waste separation We design waste systems that are simple and practical for staff, improving recycling outcomes and reducing contamination.",
+    "Lower impact, better experience.",
+    "Our coffee houses are where sustainability becomes tangible. From cups and cleaning to water, energy, and waste, we aim to reduce environmental impact while maintaining a great customer experience.",
+    "Reducing single-use waste",
+    "We encourage the use of reusable cups and in-store serve-ware wherever practical. We continue to improve takeaway packaging choices in line with local recycling and composting capabilities.",
+    "Water stewardship",
+    "Water is a critical resource in coffee production and preparation. In our stores, we focus on efficient equipment, smart cleaning practices, and ongoing efforts to reduce unnecessary water use.",
+    "Energy efficiency",
+    "We work to improve energy efficiency across equipment, refrigeration, and store operations. Where feasible, we explore renewable energy options in line with local infrastructure and lease arrangements.",
+    "Effective waste separation",
+    "We design waste systems that are simple and practical for staff, improving recycling outcomes and reducing contamination.",
+    "Circularityand End-of-Life Nothing valuable should be thrown away. Frescopa is committed to building circular practices into our operations. This includes reducing waste, increasing reuse, and supporting recycling systems where local infrastructure exists. We continue to learn from established circular economy models within the coffee industry and apply those learnings to our own products and operations. Our commitment is to be clear about what can be recycled, reused, or returned — and to be transparent where limitations exist.",
+    "Nothing valuable should be thrown away.",
+    "Frescopa is committed to building circular practices into our operations. This includes reducing waste, increasing reuse, and supporting recycling systems where local infrastructure exists.",
+    "We continue to learn from established circular economy models within the coffee industry and apply those learnings to our own products and operations.",
+    "Our commitment is to be clear about what can be recycled, reused, or returned — and to be transparent where limitations exist.",
+    "Transparency & Goals Progress you can track. Sustainability should be measurable and visible. Over time, Frescopa will publish: • Clear coffee and tea sourcing standards • Updates on machine durability and repair initiatives • Store-level actions across waste, water, and energy We believe honest reporting and realistic goals matter more than bold claims.",
+    "Progress you can track.",
+    "Sustainability should be measurable and visible. Over time, Frescopa will publish:",
+    "• Clear coffee and tea sourcing standards",
+    "• Updates on machine durability and repair initiatives",
+    "• Store-level actions across waste, water, and energy",
+    "We believe honest reporting and realistic goals matter more than bold claims."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Coffee",
+      "href": "/coffee"
+    },
+    {
+      "label": "Tea",
+      "href": "/tea"
+    },
+    {
+      "label": "Machines",
+      "href": "/machines"
+    },
+    {
+      "label": "Accessories",
+      "href": "/accessories"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Sustainability",
+      "href": "/sustainability"
+    },
+    {
+      "label": "Search",
+      "href": null
+    },
+    {
+      "label": "Sign in",
+      "href": "/login?redirect=%2Fsustainability"
+    },
+    {
+      "label": "info@frescopa.coffee",
+      "href": "mailto:info@frescopa.coffee"
+    },
+    {
+      "label": "Bagged Coffee",
+      "href": "/coffee"
+    },
+    {
+      "label": "Coffee Pods",
+      "href": "/coffee"
+    },
+    {
+      "label": "About Us",
+      "href": "/about-us"
+    },
+    {
+      "label": "Find a Retailer",
+      "href": "/locations"
+    },
+    {
+      "label": "Fréscopa Enterprise",
+      "href": "/business.html"
+    },
+    {
+      "label": "Sustainability",
+      "href": "/sustainability"
+    },
+    {
+      "label": "Blog",
+      "href": "/blog"
+    }
+  ],
+  "links": [
+    "https://frescopa.coffee/",
+    "https://frescopa.coffee/coffee",
+    "https://frescopa.coffee/tea",
+    "https://frescopa.coffee/machines",
+    "https://frescopa.coffee/accessories",
+    "https://frescopa.coffee/locations",
+    "https://frescopa.coffee/sustainability",
+    "https://frescopa.coffee/customer/account",
+    "https://frescopa.coffee/login?redirect=%2Fsustainability",
+    "mailto:info@frescopa.coffee",
+    "https://frescopa.coffee/about-us",
+    "https://frescopa.coffee/business.html",
+    "https://frescopa.coffee/blog"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://frescopa.coffee/icons/frescopa_logo.svg",
+        "alt": "",
+        "w": 1391,
+        "h": 378
+      },
+      {
+        "src": "https://frescopa.coffee/media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=2000&format=webply&optimize=medium",
+        "alt": "",
+        "w": 1360,
+        "h": 480
+      },
+      {
+        "src": "https://frescopa.coffee/media_163a82d9343166a7c44ac2ad03e2dd2a3b2bc823d.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 501
+      },
+      {
+        "src": "https://frescopa.coffee/media_166a7e7ec686dcb440258a0313f190ad90477e641.png?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 500
+      },
+      {
+        "src": "https://frescopa.coffee/media_14db17c4c5ef8c5bc9632b947298be3e7991c608e.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 500
+      },
+      {
+        "src": "https://frescopa.coffee/media_1b360ae83dd1565b57e85b49407fa63eeea2e3b13.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 472
+      },
+      {
+        "src": "https://frescopa.coffee/media_15a0d10e7e609eb34ba7de516b7fbcfe3a02733c8.jpg?width=750&format=webply&optimize=medium",
+        "alt": "",
+        "w": 750,
+        "h": 500
+      },
+      {
+        "src": "https://frescopa.coffee/icons/frescopa_logo.svg",
+        "alt": "",
+        "w": 1391,
+        "h": 378
+      }
+    ],
+    "allImgCount": 8,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": [
+      {
+        "src": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/play?languageselected=eng%2Cfra%2Cita&mode=smartcrop&autoplay=true&muted=true&lang=eng&customcss=https://s7d1.scene7.com/is/content/demodmcompany/summitdemo/frescopa_logo.css",
+        "title": "Video"
+      }
+    ]
+  },
+  "customProps": {
+    "--color-brand-300": "#6d6d6d",
+    "--color-brand-500": "#454545",
+    "--color-brand-600": "#383838",
+    "--color-brand-700": "#2b2b2b",
+    "--color-neutral-50": "#fff",
+    "--color-neutral-100": "#fafafa",
+    "--color-neutral-200": "#f5f5f5",
+    "--color-neutral-300": "#e8e8e8",
+    "--color-neutral-400": "#d6d6d6",
+    "--color-neutral-500": "#b8b8b8",
+    "--color-neutral-600": "#8f8f8f",
+    "--color-neutral-700": "#666",
+    "--color-neutral-800": "#3d3d3d",
+    "--color-neutral-900": "#292929",
+    "--color-positive-200": "#eff5ef",
+    "--color-positive-500": "#7fb078",
+    "--color-positive-800": "#53824c",
+    "--color-informational-200": "#eeeffb",
+    "--color-informational-500": "#6978d9",
+    "--color-informational-800": "#5d6dd6",
+    "--color-warning-200": "#fdf3e9",
+    "--color-warning-500": "#e79f5c",
+    "--color-warning-800": "#cc7a2e",
+    "--color-alert-200": "#ffebeb",
+    "--color-alert-500": "#db7070",
+    "--color-alert-800": "#c35050",
+    "--color-button-active": "#2b2b2b",
+    "--color-button-focus": "#d6d6d6",
+    "--color-button-hover": "#383838",
+    "--color-action-button-active": "#fff",
+    "--color-action-button-hover": "#e8e8e8",
+    "--color-opacity-16": "rgb(255 255 255 / 16%)",
+    "--color-opacity-24": "rgb(255 255 255 / 24%)",
+    "--grid-1-columns": "4",
+    "--grid-1-margins": "0",
+    "--grid-1-gutters": "16px",
+    "--grid-2-columns": "12",
+    "--grid-2-margins": "0",
+    "--grid-2-gutters": "16px",
+    "--grid-3-columns": "12",
+    "--grid-3-margins": "0",
+    "--grid-3-gutters": "24px",
+    "--grid-4-columns": "12",
+    "--grid-4-margins": "0",
+    "--grid-4-gutters": "24px",
+    "--grid-5-columns": "12",
+    "--grid-5-margins": "0",
+    "--grid-5-gutters": "24px",
+    "--shape-border-radius-1": "3px",
+    "--shape-border-radius-2": "8px",
+    "--shape-border-radius-3": "24px",
+    "--shape-border-width-1": "1px",
+    "--shape-border-width-2": "1.5px",
+    "--shape-border-width-3": "2px",
+    "--shape-border-width-4": "4px",
+    "--shape-shadow-1": "0 0 16px 0 rgb(0 0 0 / 16%)",
+    "--shape-shadow-2": "0 2px 16px 0 rgb(0 0 0 / 16%)",
+    "--shape-shadow-3": "0 2px 3px 0 rgb(0 0 0 / 16%)",
+    "--shape-icon-stroke-1": "1px",
+    "--shape-icon-stroke-2": "1.5px",
+    "--shape-icon-stroke-3": "2px",
+    "--shape-icon-stroke-4": "4px",
+    "--spacing-xxsmall": "4px",
+    "--spacing-xsmall": "8px",
+    "--spacing-small": "16px",
+    "--spacing-medium": "24px",
+    "--spacing-big": "32px",
+    "--spacing-xbig": "40px",
+    "--spacing-xxbig": "48px",
+    "--spacing-large": "64px",
+    "--spacing-xlarge": "72px",
+    "--spacing-xxlarge": "96px",
+    "--spacing-huge": "120px",
+    "--spacing-xhuge": "144px",
+    "--spacing-xxhuge": "192px",
+    "--type-base-font-family": "roboto, roboto-fallback",
+    "--type-condensed-font-family": "roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-display-1-font": "normal normal 300 6.0rem/7.2rem roboto, roboto-fallback",
+    "--type-display-1-letter-spacing": "0.04em",
+    "--type-display-2-font": "normal normal 300 4.8rem/5.6rem\n    roboto, roboto-fallback",
+    "--type-display-2-letter-spacing": "0.04em",
+    "--type-display-3-font": "normal normal 300 3.4rem/4rem\n    roboto, roboto-fallback",
+    "--type-display-3-letter-spacing": "0.04em",
+    "--type-headline-1-font": "normal normal 400 2.4rem/3.2rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-1-letter-spacing": "0.04em",
+    "--type-headline-2-default-font": "normal normal 300 2.0rem/2.4rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-2-default-letter-spacing": "0.04em",
+    "--type-headline-2-strong-font": "normal normal 400 2.0rem/2.4rem roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "--type-headline-2-strong-letter-spacing": "0.04em",
+    "--type-body-1-default-font": "normal normal 300 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-default-letter-spacing": "0.04em",
+    "--type-body-1-strong-font": "normal normal 400 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-strong-letter-spacing": "0.04em",
+    "--type-body-1-emphasized-font": "normal normal 700 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-body-1-emphasized-letter-spacing": "0.04em",
+    "--type-body-2-default-font": "normal normal 300 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-default-letter-spacing": "0.04em",
+    "--type-body-2-strong-font": "normal normal 400 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-strong-letter-spacing": "0.04em",
+    "--type-body-2-emphasized-font": "normal normal 700 1.4rem/2rem\n    roboto, roboto-fallback",
+    "--type-body-2-emphasized-letter-spacing": "0.04em",
+    "--type-button-1-font": "normal normal 400 2rem/2.6rem\n    roboto, roboto-fallback",
+    "--type-button-1-letter-spacing": "0.08em",
+    "--type-button-2-font": "normal normal 400 1.6rem/2.4rem\n    roboto, roboto-fallback",
+    "--type-button-2-letter-spacing": "0.08em",
+    "--type-details-caption-1-font": "normal normal 400 1.2rem/1.6rem\n    roboto, roboto-fallback",
+    "--type-details-caption-1-letter-spacing": "0.08em",
+    "--type-details-caption-2-font": "normal normal 300 1.2rem/1.6rem\n    roboto, roboto-fallback",
+    "--type-details-caption-2-letter-spacing": "0.08em",
+    "--type-details-overline-font": "normal normal 400 1.2rem/2rem\n    roboto, roboto-fallback",
+    "--type-details-overline-letter-spacing": "0.16em",
+    "--type-fixed-font-family": "'Roboto Mono', menlo, consolas, 'Liberation Mono',\n    monospace",
+    "--background-color": "#fff",
+    "--nav-height": "70px",
+    "--site-width": "1360px",
+    "--frescopa-color-background": "#F4E9DC",
+    "--frescopa-color-brand": "#A33532",
+    "--frescopa-color-primary": "#00647D",
+    "--frescopa-color-secondary": "#DC6E52",
+    "--frescopa-color-tertiary": "#EBA439",
+    "--frescopa-color-text": "#58181D",
+    "--frescopa-color-black": "#2C2C2C"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 13,
+    "mainTextLen": 4263,
+    "realImageCount": 8,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 5208
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/config.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 520,
+        "hits": 1,
+        "example": "https://frescopa.coffee/config.json",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "www.aemshop.net",
+        "path": "/graphql",
+        "query": [
+          "query"
+        ],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 330,
+        "hits": 2,
+        "example": "https://www.aemshop.net/graphql",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/footer.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 722,
+        "hits": 1,
+        "example": "https://frescopa.coffee/footer.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/nav.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 200,
+        "bytes": 315,
+        "hits": 1,
+        "example": "https://frescopa.coffee/nav.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/auth/me",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": 1260,
+        "hits": 1,
+        "example": "https://frescopa.coffee/auth/me",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "frescopa.coffee",
+        "path": "/mini-cart.plain.html",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/html",
+        "status": 404,
+        "bytes": 1260,
+        "hits": 1,
+        "example": "https://frescopa.coffee/mini-cart.plain.html",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 238,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/metadata",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 2845,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/metadata",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Standard",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 190,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Standard",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Widescreen",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 185,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Widescreen",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/VerticalFeed",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 130610,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/VerticalFeed",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/assets/urn:aaid:aem:{uuid}/manifest.mpd",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp4",
+        "status": 200,
+        "bytes": 7505,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/manifest.mpd",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Vertical",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 133891,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Vertical",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:{uuid}/smartCrops/Square",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 189,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/experimental/advancedvideocapabilities-expires-20261130/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/smartCrops/Square",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "path": "/adobe/assets/urn:aaid:aem:{uuid}/manifest_2init.mp4",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "video/mp4",
+        "status": 200,
+        "bytes": 748,
+        "hits": 1,
+        "example": "https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/manifest_2init.mp4",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "delivery-p149891-e1546482.adobeaemcloud.com",
+        "count": 4
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 5,
+      "thirdPartyEndpoints": 10,
+      "thirdPartyScriptHosts": 1,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/sustainability.png",
+  "renderedHtml": "pages/sustainability.html",
+  "slots": {
+    "pageType": "sustainability",
+    "headline": "Our sustainability focus covers these core areas:",
+    "summary": "At Frescopa, sustainability isn’t a side project.",
+    "leadImage": {
+      "src": "./media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=png&optimize=medium",
+      "alt": ""
+    },
+    "modules": [
+      "teaser",
+      "cards",
+      "dm-video"
+    ],
+    "ctas": [],
+    "forms": 0
+  }
+}

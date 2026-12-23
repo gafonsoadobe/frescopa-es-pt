@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T00:55:00.316Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T01:16:09.791Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.00% (0/3288960), Δh 0, Clipped 0, no overflow (scrollWidth 1440), chrome-parity ✓, cap-probe PASS at 2560 (gates/quiz-2560/cap-iter.json); only red = invisible-only MISSING ICON [header] empty 0×0 icon box at 'password' in the hidden sign-in panel (canon svg vs source lock-icon class pairing, same as index/machines/subscription/contact-us) — content-diff-iter2.txt",
+          "at": "2026-12-23T01:16:57.467Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T02-27-08-052Z",
+          "at": "2026-12-23T02:27:49.623Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T04-47-45-819Z",
+          "at": "2026-12-23T05:07:28.869Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

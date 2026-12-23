@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://frescopa.coffee/contact-us",
+  "width": 360,
+  "at": "2026-12-23T00:43:33.367Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-23T00:43:33.367Z",
+    "height": 4131
+  }
+}

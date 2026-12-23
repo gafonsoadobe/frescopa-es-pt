@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "article",
+  "title": "Article",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Brand-red (--c-brand #a33532) rounded (12px) panel, 50px/250px padding, centred white headline and detail; 40px bottom margin. The section clips the fixed side padding's overflow at the viewport edge below ~800px (R-02)."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "panel",
+      "selector": ".article-content",
+      "description": "The red rounded flex panel holding the text column."
+    },
+    {
+      "part": "headline",
+      "selector": ".headline",
+      "description": "White heading (authored level kept; h4 on the source) — the fragment title."
+    },
+    {
+      "part": "detail",
+      "selector": ".detail",
+      "description": "White paragraph, margin 9px 0 28.125px — the fragment plain text."
+    }
+  ],
+  "properties": [
+    {
+      "name": "fragment",
+      "type": "link",
+      "required": true,
+      "description": "Row 1: link to the article content fragment (/content/dam/.../articles/<name>); data, never displayed."
+    },
+    {
+      "name": "variation",
+      "type": "text",
+      "required": false,
+      "description": "Row 2: content-fragment variation; empty = main. Never displayed."
+    },
+    {
+      "name": "headline",
+      "type": "text",
+      "required": true,
+      "part": "headline",
+      "description": "Row 3: snapshot headline heading (replaced by the fragment title when the persisted query answers)."
+    },
+    {
+      "name": "detail",
+      "type": "richtext",
+      "required": true,
+      "part": "detail",
+      "description": "Row 3: snapshot detail paragraph (replaced by the fragment plain text when the persisted query answers)."
+    }
+  ]
+}

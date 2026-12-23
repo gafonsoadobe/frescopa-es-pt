@@ -1,0 +1,295 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-23T06:32:49.544Z",
+    "input": "stardust/dynamic-features.md (15 curated rows)"
+  },
+  "method": "Captured snapshots for commerce/forms widgets with endpoint passthrough where the source endpoint is public; header chrome rebuilt native per the header contract; media kept as public URLs; martech carried over with every part disabled.",
+  "features": [
+    {
+      "id": "d-config-json",
+      "feature": "first-party /config.json (commerce config)",
+      "class": "D",
+      "pages": 98,
+      "disposition": "data-fed",
+      "reproducibility": "self",
+      "status": "interim",
+      "verifiedBy": "/config.json 404 on target (source 200, nested JSON not expressible as a sheet); product-list blocks fall back to the captured empty-result snapshot, which is what the source shows (gate 98/98)",
+      "owner": "Decide whether the new host should serve the commerce config (it switches product lists to live catalog calls from the new origin, which needs the catalog service to allow it)",
+      "checks": []
+    },
+    {
+      "id": "a-commerce-catalog",
+      "feature": "Adobe Commerce catalog product lists",
+      "class": "A",
+      "pages": 7,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "verifiedBy": "product-list-page renders the captured empty-result state on /coffee, /machines, /accessories",
+      "owner": "Allow the new host on the commerce catalog service / aemshop GraphQL",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/coffee",
+          "selector": ".product-list-page, .product-list-page-custom",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/machines",
+          "selector": ".product-list-page, .product-list-page-custom",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "a-aem-graphql-offers",
+      "feature": "AEM GraphQL offer/reward fragments",
+      "class": "A",
+      "pages": 3,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "verifiedBy": "offer and reward blocks render on the home page",
+      "owner": "Allow the new origin on the publish-p149891 persisted queries",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": ".offer",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": ".reward",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "a-dm-assets",
+      "feature": "Dynamic Media / delivery assets",
+      "class": "T→V",
+      "pages": 5,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "images rehosted on the content media bus; scene7 template block present on /coffee",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "main img",
+          "min": 3
+        },
+        {
+          "type": "dom-count",
+          "path": "/coffee",
+          "selector": ".dm-scene7-template",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "a-adobedatalayer",
+      "feature": "adobeDataLayer settings",
+      "class": "A",
+      "pages": 98,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "carried by scripts/martech.js, all parts off",
+      "owner": "Enable in stardust/martech-contract.json",
+      "checks": []
+    },
+    {
+      "id": "f-adaptive-forms",
+      "feature": "Adobe adaptive forms (enquire, signup, contact, machines wizard)",
+      "class": "F",
+      "pages": 17,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "verifiedBy": "form block renders its fields on /contact-us and /machines; no test submission sent to the owner's forms service",
+      "owner": "Confirm the AEM Forms submit endpoint accepts submissions from the new origin",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/contact-us",
+          "selector": ".form input, .form textarea, .form select",
+          "min": 2
+        },
+        {
+          "type": "dom-count",
+          "path": "/machines",
+          "selector": ".form",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "f-signin-form",
+      "feature": "header sign-in form",
+      "class": "F/X",
+      "pages": 98,
+      "disposition": "rebuild-native",
+      "reproducibility": "needs-backend",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "sign-in UI ships per the header contract",
+      "owner": "Which authentication service the account menu signs in to",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header .nav-tool",
+          "min": 2
+        }
+      ]
+    },
+    {
+      "id": "m-header-chrome",
+      "feature": "header drawer + account menu",
+      "class": "M",
+      "pages": 98,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "header contract; chrome parity gated at 1440/360 on every page",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header nav",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/fr/",
+          "selector": "header nav",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "s-site-search",
+      "feature": "header search + /search results page",
+      "class": "S",
+      "pages": 98,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "header search field present; /search?q=coffee renders an empty results main on source and target alike (0 images, 0 items, 0 text) — the source search is commerce-backed, not index-backed; no /query-index.json on either origin",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header input[name=\"q\"]",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/search",
+          "selector": "header input[name=\"q\"]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "cr-video-player",
+      "feature": "video player on sustainability pages",
+      "class": "CR/V",
+      "pages": 4,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "DM player iframe (lazy) on /sustainability: scrolled into view it issues 37 requests to delivery-p149891-e1546482, all 200 (probe 2026-12-23); autoplay muted per the authored player URL, as on the source",
+      "checks": [
+        {
+          "type": "video-plays",
+          "path": "/sustainability",
+          "iframeSelector": "main iframe.video-iframe",
+          "playbackHost": "delivery-p149891-e1546482.adobeaemcloud.com",
+          "trigger": "main .video"
+        }
+      ]
+    },
+    {
+      "id": "v-store-locator-map",
+      "feature": "Google Maps store locator",
+      "class": "V",
+      "pages": 20,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "store-locator block on /locations and / (source itself shows a Maps load-error dialog; replicated as captured)",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/locations",
+          "selector": ".store-locator",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "cr-empty-main",
+      "feature": "main empty at load (locations lists)",
+      "class": "CR",
+      "pages": 2,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "source and target both render header/footer only (gated 98/98)",
+      "checks": []
+    },
+    {
+      "id": "v-runtime-iframe",
+      "feature": "runtime-injected sustainability video iframe",
+      "class": "V",
+      "pages": 1,
+      "disposition": "embed-passthrough",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "covered by cr-video-player playback check",
+      "checks": []
+    },
+    {
+      "id": "x-commerce-cart",
+      "feature": "cart / prices",
+      "class": "X",
+      "pages": 7,
+      "disposition": "static-snapshot",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "verifiedBy": "cart icon and prices render as captured",
+      "owner": "Whether cart and checkout go live on the new site",
+      "checks": []
+    },
+    {
+      "id": "t-martech",
+      "feature": "analytics / tags (commerce events collector, adobeDataLayer, Adobe Analytics/ECID)",
+      "class": "T",
+      "pages": 98,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-business-decision",
+      "status": "scaffolded-awaiting-owner",
+      "verifiedBy": "scripts/martech.js ships, every contract part disabled: no tag host requested",
+      "owner": "Turn parts on in stardust/martech-contract.json",
+      "checks": [
+        {
+          "type": "martech",
+          "path": "/",
+          "mode": "gate",
+          "forbiddenHosts": [
+            "commerce.adobedc.net",
+            "omtrdc.net",
+            "demdex.net",
+            "adobedc.net"
+          ]
+        }
+      ]
+    }
+  ]
+}

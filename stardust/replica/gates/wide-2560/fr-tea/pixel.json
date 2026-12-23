@@ -1,0 +1,131 @@
+{
+  "a": "stardust/replica/gates/wide-2560/fr-tea/origin.png",
+  "b": "stardust/replica/gates/wide-2560/fr-tea/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1365,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 0,
+  "pct": 0,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/fr-tea/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1365,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0,
+    "differingPixels": 0,
+    "compared": {
+      "width": 2560,
+      "height": 1365,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1365,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/tea",
+    "key": {
+      "v": 3,
+      "build": "https://main--d83ff13f--aemcoder.aem.page/fr/tea",
+      "source": "https://frescopa.coffee/fr/tea",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "00da2efd9f3b6bfe",
+      "reference": "0ca243cb241c62c5",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "215aa5040e8e98cf",
+      "instruments": "be3e1bc62c49e389",
+      "page content": "c3ed56e24cca86e2",
+      "shared code": "f4acedd27df6ef28",
+      "block product-list-page-custom": "bdd7e00fa54f5b4a",
+      "block teaser": "f6ccd1919e9bae25"
+    },
+    "probes": {
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 0,
+          "offPage": 0,
+          "textNodes": 56,
+          "controls": 27,
+          "total": 0
+        },
+        "groups": [],
+        "source": "clip-probe",
+        "tier": "chrome"
+      }
+    },
+    "at": "2026-12-23T06:10:23.634Z"
+  }
+}

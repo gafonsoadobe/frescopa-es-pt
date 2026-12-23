@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frescopa.coffee/
+  modules  6 sections: capped 1424 ×5, 1264 ×1 · full-bleed ×0
+  contentMaxWidth 1424px (module) · shellMaxWidth fluid · root body.variant-control.appear > main
+build  http://localhost:8791/index-proposed.html
+  modules  6 sections: capped 1424 ×5, 1264 ×1 · full-bleed ×0
+  contentMaxWidth 1424px (module) · shellMaxWidth fluid · root body > main
+rows
+  ✓ content cap: live 1424px = build 1424px (±20, shared module cap)
+  ✓ module 1/6: 1424px = 1424px
+  ✓ module 2/6: 1424px = 1424px
+  ✓ module 3/6: 1424px = 1424px
+  ✓ module 4/6: 1264px = 1264px
+  ✓ module 5/6: 1424px = 1424px
+  ✓ module 6/6: 1424px = 1424px
+cap-probe: PASS at 2560 — 0 of 7 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)

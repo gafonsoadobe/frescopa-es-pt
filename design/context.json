@@ -1,0 +1,42 @@
+{
+  "$schema": "https://stardust/schema/context/1",
+  "schemaVersion": 1,
+  "pageTypes": [
+    {
+      "name": "catalog"
+    },
+    {
+      "name": "category"
+    },
+    {
+      "name": "chrome"
+    },
+    {
+      "name": "empty"
+    },
+    {
+      "name": "form"
+    },
+    {
+      "name": "landing"
+    },
+    {
+      "name": "locations"
+    },
+    {
+      "name": "machines"
+    },
+    {
+      "name": "program"
+    },
+    {
+      "name": "quiz"
+    },
+    {
+      "name": "static"
+    },
+    {
+      "name": "sustainability"
+    }
+  ]
+}

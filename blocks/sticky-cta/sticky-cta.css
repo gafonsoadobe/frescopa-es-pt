@@ -1,0 +1,50 @@
+/* sticky-cta — values from the gated machines prototype and the source sticky-cta.css */
+.sticky-cta {
+  position: fixed;
+  bottom: 5%;
+  left: 50px;
+  z-index: 1000;
+}
+
+.sticky-cta p {
+  margin: 0;
+}
+
+.sticky-cta a:any-link {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 100%;
+  margin: var(--space-small) 0;
+  padding: 16px 24px;
+  border: none;
+  border-radius: 14px;
+  background: var(--c-primary);
+  color: #ffbb63;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 100;
+  line-height: 1.25;
+  letter-spacing: var(--ls-button);
+  text-align: center;
+  text-decoration: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sticky-cta a:any-link:hover {
+  background: var(--c-primary);
+  color: #ffbb63;
+}
+
+.sticky-cta a picture {
+  display: contents;
+}
+
+.sticky-cta a img {
+  display: block;
+  width: 28px;
+  height: 28px;
+}

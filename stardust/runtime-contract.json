@@ -1,0 +1,19 @@
+{
+  "runtime": "vanilla-eds",
+  "probedFrom": ["scripts/scripts.js", "scripts/aem.js"],
+  "probedAt": "2026-12-23",
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "buttonizationNotes": "decorateButtons skips links containing an <img> (icon links) and URL-display links; <strong>/<em> is replaced by the classed anchor",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "emptySectionPolicy": "not collapsed in styles: the source renders empty sections (e.g. /nav's trailing tools section) with the 40px section margin; metadata blocks are authored inside the last content section so no metadata-only section is left",
+  "bodyGate": "body:not(.appear) { display: none } — body is display:grid (header/main/footer rows) once .appear lands",
+  "decorateOrder": "decorateIcons → buildAutoBlocks → decorateSections → decorateBlocks → decorateButtons",
+  "wrapTextNodes": true,
+  "widgetAutoBlocks": true,
+  "fontsLoading": "styles/fonts.css via loadFonts() (eager on desktop / fonts-loaded flag, always in loadLazy)",
+  "documentLang": "loadEager sets <html lang=\"en\"> on every page (scripts.js stock)"
+}

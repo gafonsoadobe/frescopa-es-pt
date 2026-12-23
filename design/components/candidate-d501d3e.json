@@ -1,0 +1,15 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-d501d3e",
+  "title": "quiz",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    }
+  ]
+}

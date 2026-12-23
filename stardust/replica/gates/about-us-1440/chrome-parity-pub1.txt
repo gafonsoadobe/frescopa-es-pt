@@ -1,0 +1,14 @@
+[live-session] waiting to pace live navigations to main--d83ff13f--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://frescopa.coffee/about-us (live side from the live snapshot stardust/replica/gates/about-us-1440/live-snapshot.json, frozen 2026-12-23T01:25:18.078Z — no live navigation)
+  build: https://main--d83ff13f--aemcoder.aem.page/about-us
+
+■ header: ✓ parity — 10 paired of 10/10 texts, 2/2 icons
+  region live:  header.header-wrapper — outermost <header>, box 0,0 1440×70; selector body > header
+  region build: header.header-wrapper — outermost <header>, box 0,0 1440×70; selector body > header
+
+■ footer: ✓ parity — 34 paired of 34/34 texts, 1/1 icons
+  region live:  footer.footer-wrapper — outermost <footer>, box 0,878 1440×359; selector body > footer
+  region build: footer.footer-wrapper — outermost <footer>, box 0,878 1440×359; selector body > footer
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

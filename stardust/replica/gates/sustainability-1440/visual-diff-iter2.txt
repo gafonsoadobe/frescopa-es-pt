@@ -1,0 +1,332 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/sustainability-1440/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/sustainability-1440/live-snapshot.json (frozen 2026-12-23T01:03:20.004Z) — no live navigation; proto-full.png = stardust/replica/gates/sustainability-1440/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4779,
+  "textLen": 4313,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=2000&format=webply&optimize=medium",
+    "natural": "1360x480",
+    "rendered": "1360x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_163a82d9343166a7c44ac2ad03e2dd2a3b2bc823d.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x501",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_166a7e7ec686dcb440258a0313f190ad90477e641.png?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_14db17c4c5ef8c5bc9632b947298be3e7991c608e.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b360ae83dd1565b57e85b49407fa63eeea2e3b13.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x472",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_15a0d10e7e609eb34ba7de516b7fbcfe3a02733c8.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Frescopa & Sustainability",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our sustainability focus covers ",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Coffee and Tea Sourcing",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Machine Manufacturing",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Stores and Coffee Houses",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Circularityand End-of-Life",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transparency & Goals",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "cards",
+    "width": 1180,
+    "left": 130
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 4779,
+  "textLen": 4313,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=2000&format=webply&optimize=medium",
+    "natural": "1360x480",
+    "rendered": "1360x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_163a82d9343166a7c44ac2ad03e2dd2a3b2bc823d.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x501",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_166a7e7ec686dcb440258a0313f190ad90477e641.png?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_14db17c4c5ef8c5bc9632b947298be3e7991c608e.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b360ae83dd1565b57e85b49407fa63eeea2e3b13.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x472",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_15a0d10e7e609eb34ba7de516b7fbcfe3a02733c8.jpg?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "468x351",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "200x54",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Frescopa & Sustainability",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Our sustainability focus covers ",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Coffee and Tea Sourcing",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Machine Manufacturing",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Stores and Coffee Houses",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Circularityand End-of-Life",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Transparency & Goals",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser",
+    "width": 1360,
+    "left": 40
+   },
+   {
+    "sel": "section__inner",
+    "width": 1400,
+    "left": 20
+   },
+   {
+    "sel": "step",
+    "width": 1148,
+    "left": 146
+   },
+   {
+    "sel": "step",
+    "width": 1148,
+    "left": 146
+   },
+   {
+    "sel": "step",
+    "width": 1148,
+    "left": 146
+   },
+   {
+    "sel": "step",
+    "width": 1148,
+    "left": 146
+   },
+   {
+    "sel": "step",
+    "width": 1148,
+    "left": 146
+   }
+  ]
+ }
+}

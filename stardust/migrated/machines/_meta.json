@@ -1,0 +1,131 @@
+{
+  "slug": "machines",
+  "type": "machines",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-aa7debd",
+    "candidate-d00b398",
+    "candidate-05608fa"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "f834af4975dc",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Machines",
+    "description": "Looking for a high-quality coffee machine to elevate your coffee experience? Whether you're a home barista or need a professional-grade machine for your business, we’ve ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Machines",
+    "description": "Looking for a high-quality coffee machine to elevate your coffee experience? Whether you're a home barista or need a professional-grade machine for your business, we’ve ...",
+    "url": "https://frescopa.coffee/machines"
+  },
+  "migratedAt": "2026-12-23T01:54:49Z",
+  "designSha": "1be9366dafbe",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "9e496dac4668",
+  "sourceProposedSha": "0335e712765a",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [
+    {
+      "kind": "heading-level",
+      "source": "h3 Frescopa Coffee Machines",
+      "target": "h1 Frescopa Coffee Machines",
+      "reason": "delivery contract needs exactly one h1; the source's only h1 is an empty one rendered by the product list; teaser styles every heading level alike, 0 px change"
+    }
+  ],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fmachines",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5125/csm5125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5125/csm5125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5125/csm5125",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5131/csm5131",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5131/csm5131",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5131/csm5131",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5148/csm5148",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5148/csm5148",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/csm5148/csm5148",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/event-registration",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "machines/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "machines/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,302 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-23T00:57:50.370Z",
+  "url": "https://frescopa.coffee/sustainability",
+  "width": 360,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frescopa.coffee/sustainability",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 9730,
+  "scrollWidth": 360,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 46
+   },
+   {
+    "stack": "roboto, roboto-fallback",
+    "n": 24
+   },
+   {
+    "stack": "Baskerville, serif",
+    "n": 7
+   },
+   {
+    "stack": "roboto, sans-serif",
+    "n": 6
+   }
+  ],
+  "loadedFaces": [
+   "roboto 700 normal",
+   "roboto 500 normal",
+   "roboto 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "18/24 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 25,
+    "roles": {
+     "p": 25
+    },
+    "sample": "At Frescopa, sustainability isn’t a side project."
+   },
+   {
+    "key": "13/20 300 roboto",
+    "fontSize": 13,
+    "lineHeight": 20,
+    "fontWeight": "300",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 23,
+    "roles": {
+     "li": 16,
+     "link": 7
+    },
+    "sample": "Espresso Machines"
+   },
+   {
+    "key": "18/24 700 Roboto",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 16,
+    "roles": {
+     "p": 16
+    },
+    "sample": "Ethical, transparent, and farmer-first."
+   },
+   {
+    "key": "15/24 500 roboto",
+    "fontSize": 15,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "h6": 6
+    },
+    "sample": "Fréscopa Coffee & Tea"
+   },
+   {
+    "key": "36/42 400 Baskerville",
+    "fontSize": 36,
+    "lineHeight": 42,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h3": 5
+    },
+    "sample": "Coffee and Tea Sourcing"
+   },
+   {
+    "key": "13/24 400 Roboto",
+    "fontSize": 13,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 4,
+     "link": 1
+    },
+    "sample": "Smiles one cup at a time."
+   },
+   {
+    "key": "54/50 400 Baskerville",
+    "fontSize": 54,
+    "lineHeight": 50,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Frescopa & Sustainability"
+   },
+   {
+    "key": "48/52 400 Baskerville",
+    "fontSize": 48,
+    "lineHeight": 52,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Our sustainability focus covers these core areas:"
+   },
+   {
+    "key": "0/24 400 roboto",
+    "fontSize": 0,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(88, 24, 29)",
+    "n": 78
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 4
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 44,
+   "right": 0,
+   "content": 316,
+   "leftCommon": {
+    "x": 92,
+    "n": 43
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":70,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.header-wrapper","firstText":"Search"},
+  {"i":1,"region":"main","y":100,"h":490,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.blog","firstText":"Frescopa & Sustainability"},
+  {"i":2,"region":"main","y":630,"h":7485,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.numbered","firstText":"Our sustainability focus covers these core areas:"},
+  {"i":3,"region":"main","y":8135,"h":153,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.numbered","firstText":""},
+  {"i":4,"region":"footer","y":8308,"h":1423,"background":"rgb(244, 233, 220)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer-wrapper","firstText":"Fréscopa Coffee & Tea"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"","x":60,"y":16,"w":128,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"Cart","x":204,"y":15,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/cart.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"","x":260,"y":15,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/search.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":260,"y":15,"w":40,"h":40,"fontFamily":"roboto","fontSize":0,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":0,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"My Account","x":324,"y":23,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":24,"y":100,"w":312,"h":490,"fit":"cover","shape":{"pos":"50% 50%","r":"12px","by":[312,490]},"natural":[750,265],"src":"https://frescopa.coffee/media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=webply&optimize=medium"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Frescopa & Sustainability","x":64,"y":170,"w":297,"h":100,"fontFamily":"Baskerville","fontSize":54,"lineHeight":50,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"At Frescopa, sustainability isn’t a side project.","x":64,"y":279,"w":297,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":2},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"It’s how we earn trust with every cup.","x":64,"y":355,"w":297,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"From the farms we partner with, to the machines we build, to the way our coffee…","x":64,"y":397,"w":297,"h":168,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Our sustainability focus covers these core areas:","x":44,"y":630,"w":272,"h":260,"fontFamily":"Baskerville","fontSize":48,"lineHeight":52,"fontWeight":"400","letterSpacing":1.92,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":5},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":76,"y":958,"w":208,"h":156,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[750,501],"src":"https://frescopa.coffee/media_163a82d9343166a7c44ac2ad03e2dd2a3b2bc823d.jpg?width=750&format=webply&optimize=medium"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Coffee and Tea Sourcing","x":92,"y":1183,"w":208,"h":84,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Ethical, transparent, and farmer-first.","x":92,"y":1285,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Great coffee and tea begin with the people and places that grow them. Frescopa …","x":92,"y":1361,"w":208,"h":216,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Long-term partnerships","x":92,"y":1595,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We prioritise long-term supplier relationships wherever possible. Stable buying…","x":92,"y":1637,"w":208,"h":192,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Responsible farming practices","x":92,"y":1847,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We work with suppliers who can demonstrate responsible environmental and labour…","x":92,"y":1913,"w":208,"h":264,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":11},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Continuous improvement","x":92,"y":2195,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Sustainability is a journey. Rather than claiming perfection, we focus on conti…","x":92,"y":2237,"w":208,"h":216,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Transparency for customers","x":92,"y":2471,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"As Frescopa grows, we will continue to increase transparency around origin, sea…","x":92,"y":2537,"w":208,"h":192,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":8},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":76,"y":2819,"w":208,"h":156,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[750,500],"src":"https://frescopa.coffee/media_166a7e7ec686dcb440258a0313f190ad90477e641.png?width=750&format=webply&optimize=medium"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Machine Manufacturing","x":92,"y":3044,"w":208,"h":84,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Built to last. Designed to be maintained.","x":92,"y":3146,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We believe the most sustainable machine is the one that doesn’t need to be repl…","x":92,"y":3222,"w":208,"h":192,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Durability by design","x":92,"y":3432,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our machines are engineered for long-term use, with robust components and quali…","x":92,"y":3474,"w":208,"h":144,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":6},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Repairability and service","x":92,"y":3636,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We design for maintenance, not disposal. Machines are built with serviceability…","x":92,"y":3678,"w":208,"h":192,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Responsible materials and packaging","x":92,"y":3888,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Where possible, we prioritise responsibly sourced materials and work with manuf…","x":92,"y":3954,"w":208,"h":240,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":10},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":76,"y":4284,"w":208,"h":156,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[750,500],"src":"https://frescopa.coffee/media_14db17c4c5ef8c5bc9632b947298be3e7991c608e.jpg?width=750&format=webply&optimize=medium"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Stores and Coffee Houses","x":92,"y":4509,"w":208,"h":126,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Lower impact, better experience.","x":92,"y":4653,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our coffee houses are where sustainability becomes tangible. From cups and clea…","x":92,"y":4729,"w":208,"h":216,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Reducing single-use waste","x":92,"y":4963,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We encourage the use of reusable cups and in-store serve-ware wherever practica…","x":92,"y":5029,"w":208,"h":216,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Water stewardship","x":92,"y":5263,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Water is a critical resource in coffee production and preparation. In our store…","x":92,"y":5305,"w":208,"h":216,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Energy efficiency","x":92,"y":5539,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We work to improve energy efficiency across equipment, refrigeration, and store…","x":92,"y":5581,"w":208,"h":216,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":9},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Effective waste separation","x":92,"y":5815,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We design waste systems that are simple and practical for staff, improving recy…","x":92,"y":5881,"w":208,"h":144,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":6},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":76,"y":6115,"w":208,"h":156,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[750,472],"src":"https://frescopa.coffee/media_1b360ae83dd1565b57e85b49407fa63eeea2e3b13.jpg?width=750&format=webply&optimize=medium"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Circularity and End-of-Life","x":92,"y":6340,"w":208,"h":126,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Nothing valuable should be thrown away.","x":92,"y":6484,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Frescopa is committed to building circular practices into our operations. This …","x":92,"y":6560,"w":208,"h":192,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":8},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We continue to learn from established circular economy models within the coffee…","x":92,"y":6770,"w":208,"h":168,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":7},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Our commitment is to be clear about what can be recycled, reused, or returned —…","x":92,"y":6956,"w":208,"h":144,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":6},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":null,"text":"","x":76,"y":7190,"w":208,"h":156,"fit":"cover","shape":{"pos":"50% 50%","r":"20px"},"natural":[750,500],"src":"https://frescopa.coffee/media_15a0d10e7e609eb34ba7de516b7fbcfe3a02733c8.jpg?width=750&format=webply&optimize=medium"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Transparency & Goals","x":92,"y":7414,"w":208,"h":84,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Progress you can track.","x":92,"y":7516,"w":208,"h":24,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"700","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Sustainability should be measurable and visible. Over time, Frescopa will publi…","x":92,"y":7569,"w":208,"h":96,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":4},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"• Clear coffee and tea sourcing standards","x":92,"y":7683,"w":208,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"• Updates on machine durability and repair initiatives","x":92,"y":7749,"w":208,"h":72,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"• Store-level actions across waste, water, and energy","x":92,"y":7839,"w":208,"h":72,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":3},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"We believe honest reporting and realistic goals matter more than bold claims.","x":92,"y":7929,"w":208,"h":96,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(88, 24, 29)","lines":4},
+  {"section":3,"region":"main","kind":"image","tag":"iframe","role":null,"text":"Video","x":44,"y":8135,"w":272,"h":153,"fit":"fill","shape":{"pos":"50% 50%","r":"8px","by":[272,153]},"src":"https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:61cdedd5-afd5-49d3-a45b-1ad1b29e294a/play?languageselected=eng%2Cfra%2Cita&mode=smartcrop&autoplay=true&muted=true&lang=e…"},
+  {"section":4,"region":"footer","kind":"image","tag":"img","role":"link","text":"","x":24,"y":8348,"w":150,"h":41,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/"},
+  {"section":4,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Fréscopa Coffee & Tea","x":24,"y":8396,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"Smiles one cup at a time.","x":24,"y":8424,"w":312,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"3900 Adobe Way, Lehi, UT 84043 info@frescopa.coffee (385) 345-0000","x":24,"y":8458,"w":312,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"info@frescopa.coffee","x":24,"y":8486,"w":136,"h":15,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"mailto:info@frescopa.coffee"},
+  {"section":4,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Machines","x":24,"y":8552,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Espresso Machines","x":24,"y":8583,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Major","x":24,"y":8613,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Minor","x":24,"y":8643,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Autodrip Coffee Makers","x":24,"y":8673,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Coffee Grinders","x":24,"y":8703,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Coffee","x":24,"y":8777,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Bagged Coffee","x":24,"y":8810,"w":92,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coffee Pods","x":24,"y":8840,"w":77,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Find a Retailer","x":24,"y":8868,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Affiliate","x":24,"y":8898,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Tea","x":24,"y":8972,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Loose Leaf","x":24,"y":9003,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Pods","x":24,"y":9033,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Bundles","x":24,"y":9063,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Accessories","x":24,"y":9137,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Replacement Parts","x":24,"y":9168,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Cups & Mugs","x":24,"y":9198,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Travel Mugs","x":24,"y":9228,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Kettles & Carafs","x":24,"y":9258,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Carafs","x":24,"y":9288,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"About Fréscopa","x":24,"y":9362,"w":312,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":24,"y":9395,"w":57,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/about-us"},
+  {"section":4,"region":"footer","kind":"text","tag":"li","role":null,"text":"Support","x":24,"y":9423,"w":312,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Find a Retailer","x":24,"y":9455,"w":90,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/locations"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fréscopa Enterprise","x":24,"y":9485,"w":125,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/business.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainability","x":24,"y":9515,"w":85,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/sustainability"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":24,"y":9545,"w":28,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/blog"},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"© Fréscopa, Inc. All rights reserved.","x":24,"y":9624,"w":79,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social …","x":103,"y":9624,"w":233,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3}
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "store-locator",
+  "title": "Store locator",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Rounded coral frame: 400px translucent orange side panel (white display title, uppercase label, pill Post Code input with an overlapping white Search pill) beside a greyscale Google map; stacked map-over-panel below 769px."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "frame",
+      "selector": ".store-locator-frame",
+      "description": "Flex row capped at 450px, shopfinder.svg background; column-reverse at <=768px."
+    },
+    {
+      "part": "panel",
+      "selector": ".store-locator-panel",
+      "description": "Orange (#e05633, 0.8 opacity) side panel holding the title and the search form."
+    },
+    {
+      "part": "title",
+      "selector": ".store-locator-title",
+      "description": "Wrapper of the authored heading (32/36 display, white, 265px max)."
+    },
+    {
+      "part": "search",
+      "selector": ".store-locator-search",
+      "description": "Search form (role=search) to the locale's /locations: label wrapper, input and submit button."
+    },
+    {
+      "part": "map",
+      "selector": ".store-locator-map",
+      "description": "Google Maps canvas (embed passthrough, source key and options), loaded when it nears the viewport."
+    }
+  ],
+  "properties": [
+    {
+      "name": "media",
+      "type": "link",
+      "required": false,
+      "part": "frame",
+      "description": "Optional first row (the home page authors an image link there); not displayed, as on the source."
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "required": true,
+      "part": "title",
+      "description": "Panel heading, authored as an h3 (e.g. Try a new roast at a Fréscopa near you!)."
+    },
+    {
+      "name": "label",
+      "type": "text",
+      "required": true,
+      "part": "search",
+      "description": "Search label above the input (Find A Location / Find Another Location NOW)."
+    },
+    {
+      "name": "placeholder",
+      "type": "text",
+      "required": true,
+      "part": "search",
+      "description": "Input placeholder (Post Code); rendered as an attribute, EW-exempt."
+    },
+    {
+      "name": "button",
+      "type": "text",
+      "required": true,
+      "part": "search",
+      "description": "Submit button label (Search); EW-exempt form control text."
+    }
+  ]
+}

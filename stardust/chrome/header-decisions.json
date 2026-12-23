@@ -1,0 +1,8 @@
+{
+  "decisions": [
+    { "finding": "state-missing@390 search [type]", "class": "owner", "reason": "Type-ahead suggestions come from the source's Adobe Commerce catalog service (dynamic-features rows a-commerce-catalog / x-commerce-cart, interim); live catalog calls from the new origin are an owner decision (CORS / allow-list)." },
+    { "finding": "state-missing@1440 search [type]", "class": "owner", "reason": "Type-ahead suggestions come from the source's Adobe Commerce catalog service (dynamic-features rows a-commerce-catalog / x-commerce-cart, interim); live catalog calls from the new origin are an owner decision (CORS / allow-list)." },
+    { "finding": "panel-visual@390 Search [click]", "class": "accept-residual", "reason": "2.6% thin-edge glyph antialiasing only (texture 0% thick, boxes 390x78 identical); same self-hosted faces, rasterisation difference." },
+    { "finding": "panel-visual@1440 Search [click]", "class": "accept-residual", "reason": "2.6% thin-edge glyph antialiasing only (texture 0% thick, boxes 398x78 identical); same self-hosted faces, rasterisation difference." }
+  ]
+}

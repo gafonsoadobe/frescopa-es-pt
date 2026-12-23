@@ -1,0 +1,272 @@
+{
+ "source": "http://127.0.0.1:8795/migrated/en/index.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "MyBarista Coffee Quiz"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Your perfect coffee is four questions away!!!!!"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Take our Coffee Quiz",
+     "href": "../quiz/index.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Fall in love with rich aromas and bold flavors—every single day"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "With a MyBarista subscription, savor hand-selected coffees—each chosen for their unique taste and aroma—delivered right to your door every month. Experience new flavors, curated for your lifestyle."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Shop Now",
+     "href": "../subscription/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "3",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Try a new roast at a Fréscopa near you!"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "4",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Fréscopa top sellers."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "House Blend- Medium Roast"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "$14.99"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Shop Now",
+     "href": "../en/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Fréscopa Smart Machine"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "$249.99"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Show Now",
+     "href": "../en/machines/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Insulated Travel Thermos"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "$39.99"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Shop Now",
+     "href": "../accessories/index.html"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.seller",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "5",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Shop all Fréscopa products."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Coffee Machines"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Bagged Coffee"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Coffee Pods"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Bundles"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Accessories"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.tile",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "6",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Elevate Your Coffee Game"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Experience the bright, citrusy notes and smooth finish of Morning Muse Light Roast. A perfect start to any day."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Learn More",
+     "href": "../en/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Your coffee. On your doorstep."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Start a to get a carefully selected variety of coffees sent to you each month. As you rate the coffees you try, we’ll fine-tune your flavor profile to give you flavors we think you’ll love."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "MyBarista subscription"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Start Now",
+     "href": "../en/subscription/index.html"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.feature",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "7",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Rewards unclaimed is a Gift missed!"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Surprise your loved ones with the ultimate coffee experience. Our gift cards are the perfect way to share the joy of a freshly brewed cup from our top-of-the-line coffee machines."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Claim Rewards",
+     "href": "../signup/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

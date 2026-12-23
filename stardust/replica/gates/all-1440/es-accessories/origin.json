@@ -1,0 +1,23 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/es/accessories",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/es-accessories",
+    "capturedAt": "2026-12-23T03:19:31.805Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/es-accessories/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-condensed-fallback",
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal",
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T04:42:10.053Z"
+}

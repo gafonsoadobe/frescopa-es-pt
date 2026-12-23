@@ -1,0 +1,310 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/coffee-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/coffee-360/live-snapshot.json (frozen 2026-12-23T00:02:46.289Z) — no live navigation; proto-full.png = stardust/replica/gates/coffee-360/baseline.png
+
+build red flags (advisory): 
+  • CONTENT GAP: source 5 headings / 4 content-boxes / main 3790px vs build 3 / 2 / 3790px. Heading/box/height shortfall vs the source — likely dropped or duplicated content.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3790,
+  "textLen": 1090,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=webply&optimize=medium",
+    "natural": "750x265",
+    "rendered": "312x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:5f861728-7e97-4513-ab01-d6d174f244d6",
+    "natural": "341x341",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:dbeb9144-875c-4965-8af5-36c96c436c28",
+    "natural": "341x341",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:d6363ad1-7b18-4bf6-859c-899108e7fe5e",
+    "natural": "341x341",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TimeSensitiveOffer?wid=2000&hei=2000&qlt=100&fit=constrain",
+    "natural": "2000x267",
+    "rendered": "312x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+    "natural": "341x192",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+    "natural": "341x192",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+    "natural": "341x192",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Frescopa Coffee",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bagged Coffee",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "56px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Coffee Pods",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "56px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "THERE'S NOTHING QUITE LI",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "title",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "title",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "title",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "article-content",
+    "width": 500,
+    "left": 24
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3790,
+  "textLen": 1090,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=webply&optimize=medium",
+    "natural": "750x265",
+    "rendered": "312x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:5f861728-7e97-4513-ab01-d6d174f244d6",
+    "natural": "1024x1024",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:dbeb9144-875c-4965-8af5-36c96c436c28",
+    "natural": "1024x1024",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:d6363ad1-7b18-4bf6-859c-899108e7fe5e",
+    "natural": "1024x1024",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "TimeSensitiveOffer?wid=2000&hei=2000&qlt=100&fit=constrain",
+    "natural": "2000x267",
+    "rendered": "312x42",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+    "natural": "1024x578",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+    "natural": "1024x578",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da",
+    "natural": "1024x578",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Frescopa Coffee",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Bagged Coffee",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Coffee Pods",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "THERE'S NOTHING QUITE LI",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser__text",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "article__content",
+    "width": 500,
+    "left": 24
+   }
+  ]
+ }
+}

@@ -1,0 +1,219 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/quiz-360/vdiff-iter1/
+source side: the live snapshot stardust/replica/gates/quiz-360/live-snapshot.json (frozen 2026-12-23T00:55:57.989Z) — no live navigation; proto-full.png = stardust/replica/gates/quiz-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2352,
+  "textLen": 245,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=webply&optimize=medium",
+    "natural": "750x265",
+    "rendered": "312x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_301744771?wid=520",
+    "natural": "520x328",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_269475201?wid=520",
+    "natural": "520x347",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_229550022?wid=520",
+    "natural": "520x347",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_249790077?wid=520",
+    "natural": "520x347",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Give us the skinny (or the breve",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Where would you choose to enjoy ",
+    "color": "rgb(122, 74, 47)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "MYBARISTA COFFEE QUIZ",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "title",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "quiz-inner-container",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2352,
+  "textLen": 245,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=750&format=webply&optimize=medium",
+    "natural": "750x265",
+    "rendered": "312x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_301744771?wid=520",
+    "natural": "520x328",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_269475201?wid=520",
+    "natural": "520x347",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_229550022?wid=520",
+    "natural": "520x347",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "AdobeStock_249790077?wid=520",
+    "natural": "520x347",
+    "rendered": "267x200",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Give us the skinny (or the breve",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Where would you choose to enjoy ",
+    "color": "rgb(122, 74, 47)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "MYBARISTA COFFEE QUIZ",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser__text",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "quiz__step",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ }
+}

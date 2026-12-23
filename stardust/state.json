@@ -1,0 +1,3485 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-12-23T04:25:25Z",
+    "stardustVersion": "1.1.5"
+  },
+  "site": {
+    "originUrl": "https://frescopa.coffee",
+    "deployUrl": null,
+    "extractedAt": "2026-12-22T22:33:45.161Z",
+    "pageCap": null,
+    "totalDiscovered": 100,
+    "crawled": 98,
+    "captureGaps": [
+      {
+        "root": "/en",
+        "slug": "en",
+        "linked": 3,
+        "uncaptured": []
+      },
+      {
+        "root": "/en/tea",
+        "slug": "en-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/es",
+        "slug": "es",
+        "linked": 8,
+        "uncaptured": [
+          "/es/about-us.html",
+          "/es/blog.html"
+        ]
+      },
+      {
+        "root": "/es/nav",
+        "slug": "es-nav",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/es/tea",
+        "slug": "es-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/fr",
+        "slug": "fr",
+        "linked": 6,
+        "uncaptured": []
+      },
+      {
+        "root": "/fr/nav",
+        "slug": "fr-nav",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/fr/tea",
+        "slug": "fr-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/jp",
+        "slug": "jp",
+        "linked": 8,
+        "uncaptured": []
+      },
+      {
+        "root": "/jp/nav",
+        "slug": "jp-nav",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/jp/tea",
+        "slug": "jp-tea",
+        "linked": 0,
+        "uncaptured": []
+      },
+      {
+        "root": "/nav",
+        "slug": "nav",
+        "linked": 0,
+        "uncaptured": []
+      }
+    ],
+    "redirects": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-22T22:33:45.161Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://frescopa.coffee/",
+      "title": "Frescopa - Coffee, Tea & Accessories",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:31:06.002Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-22T23:49:27Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en",
+      "url": "https://frescopa.coffee/en/",
+      "title": "Frescopa - Coffee, Tea & Accessories",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:47.647Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:03:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/index.html"
+    },
+    {
+      "slug": "en-coffee",
+      "url": "https://frescopa.coffee/en/coffee",
+      "title": "Frescopa Coffee",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:49.538Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-coffee.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/coffee/index.html"
+    },
+    {
+      "slug": "en-machines",
+      "url": "https://frescopa.coffee/en/machines",
+      "title": "Machines",
+      "type": "machines",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:53.266Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:44:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-machines.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/machines/index.html"
+    },
+    {
+      "slug": "en-tea",
+      "url": "https://frescopa.coffee/en/tea",
+      "title": "Tea",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:54.055Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-tea.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/tea/index.html"
+    },
+    {
+      "slug": "en-products",
+      "url": "https://frescopa.coffee/en/products",
+      "title": "Products",
+      "type": "catalog",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:55.147Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T00:33:41Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-products.json",
+      "prototypePath": "stardust/prototypes/en-products-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "en-subscription",
+      "url": "https://frescopa.coffee/en/subscription",
+      "title": "Subscription",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:58.790Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-subscription.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/subscription/index.html"
+    },
+    {
+      "slug": "en-locations",
+      "url": "https://frescopa.coffee/en/locations",
+      "title": "Locations",
+      "type": "locations",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:27:59.677Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:29:13Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-locations.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/locations/index.html"
+    },
+    {
+      "slug": "en-locations-locationslist",
+      "url": "https://frescopa.coffee/en/locations/locationslist",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:04.109Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-locations-locationslist.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/locations/locationslist/index.html"
+    },
+    {
+      "slug": "en-drafts-jalagari-signup",
+      "url": "https://frescopa.coffee/en/drafts/jalagari/signup",
+      "title": "signup",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:05.134Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-drafts-jalagari-signup.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/drafts/jalagari/signup/index.html"
+    },
+    {
+      "slug": "en-drafts-jalagari-signup1",
+      "url": "https://frescopa.coffee/en/drafts/jalagari/signup1",
+      "title": "Frescopa - Coffee, Tea & Accessories",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:06.168Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-drafts-jalagari-signup1.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/drafts/jalagari/signup1/index.html"
+    },
+    {
+      "slug": "en-drafts-jalagari-machines",
+      "url": "https://frescopa.coffee/en/drafts/jalagari/machines",
+      "title": "Machines",
+      "type": "machines",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:09.680Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:44:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/en-drafts-jalagari-machines.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/en/drafts/jalagari/machines/index.html"
+    },
+    {
+      "slug": "fr",
+      "url": "https://frescopa.coffee/fr/",
+      "title": "Frescopa - Café, thé et accessoires",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:11.499Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:03:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/index.html"
+    },
+    {
+      "slug": "fr-accessories",
+      "url": "https://frescopa.coffee/fr/accessories",
+      "title": "Accessoires",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:11.748Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-accessories.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/accessories/index.html"
+    },
+    {
+      "slug": "fr-footer",
+      "url": "https://frescopa.coffee/fr/footer",
+      "title": "Pied de page",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:15.282Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-footer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/footer/index.html"
+    },
+    {
+      "slug": "fr-machines",
+      "url": "https://frescopa.coffee/fr/machines",
+      "title": "Machines",
+      "type": "machines",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:17.094Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:44:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-machines.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/machines/index.html"
+    },
+    {
+      "slug": "fr-business",
+      "url": "https://frescopa.coffee/fr/business",
+      "title": "Affaire",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:17.856Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-business.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/business/index.html"
+    },
+    {
+      "slug": "fr-contact-us",
+      "url": "https://frescopa.coffee/fr/contact-us",
+      "title": "Contactez-nous",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:20.657Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-contact-us.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/contact-us/index.html"
+    },
+    {
+      "slug": "fr-coffee",
+      "url": "https://frescopa.coffee/fr/coffee",
+      "title": "Café Frescopa",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:22.708Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-coffee.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/coffee/index.html"
+    },
+    {
+      "slug": "fr-locations",
+      "url": "https://frescopa.coffee/fr/locations",
+      "title": "Lieux",
+      "type": "locations",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:23.338Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:29:13Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-locations.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/locations/index.html"
+    },
+    {
+      "slug": "fr-products",
+      "url": "https://frescopa.coffee/fr/products",
+      "title": "Produits",
+      "type": "catalog",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:25.940Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:49:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:49:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-products.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/products/index.html"
+    },
+    {
+      "slug": "fr-quiz",
+      "url": "https://frescopa.coffee/fr/quiz",
+      "title": "Quiz sur le café",
+      "type": "quiz",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:28.460Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:31:02Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:41:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:41:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-quiz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/quiz/index.html"
+    },
+    {
+      "slug": "fr-sustainability",
+      "url": "https://frescopa.coffee/fr/sustainability",
+      "title": "Durabilité",
+      "type": "sustainability",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:29.640Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:04:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:05:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-sustainability.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/sustainability/index.html"
+    },
+    {
+      "slug": "fr-nav",
+      "url": "https://frescopa.coffee/fr/nav",
+      "title": "En-tête",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:31.457Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-nav.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/nav/index.html"
+    },
+    {
+      "slug": "fr-tea",
+      "url": "https://frescopa.coffee/fr/tea",
+      "title": "Thé",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:33.928Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-tea.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/tea/index.html"
+    },
+    {
+      "slug": "fr-placeholders",
+      "url": "https://frescopa.coffee/fr/placeholders",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:35.014Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-placeholders.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/placeholders/index.html"
+    },
+    {
+      "slug": "fr-search",
+      "url": "https://frescopa.coffee/fr/search",
+      "title": "Rechercher",
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:36.832Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-search.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/search/index.html"
+    },
+    {
+      "slug": "fr-signup",
+      "url": "https://frescopa.coffee/fr/signup",
+      "title": "Frescopa - Café, thé et accessoires",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:39.281Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-signup.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/signup/index.html"
+    },
+    {
+      "slug": "fr-subscription",
+      "url": "https://frescopa.coffee/fr/subscription",
+      "title": "Abonnement",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:40.480Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/fr-subscription.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/fr/subscription/index.html"
+    },
+    {
+      "slug": "es",
+      "url": "https://frescopa.coffee/es/",
+      "title": "Frescopa - Café, Té y Accesorios",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:42.627Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:03:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/index.html"
+    },
+    {
+      "slug": "jp",
+      "url": "https://frescopa.coffee/jp/",
+      "title": "Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:45.165Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:03:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/index.html"
+    },
+    {
+      "slug": "footer",
+      "url": "https://frescopa.coffee/footer",
+      "title": "Footer",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:46.064Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/footer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/footer/index.html"
+    },
+    {
+      "slug": "nav",
+      "url": "https://frescopa.coffee/nav",
+      "title": "Header",
+      "type": "chrome",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:47.940Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T01:53:49Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/nav.json",
+      "prototypePath": "stardust/prototypes/nav-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "coffee",
+      "url": "https://frescopa.coffee/coffee",
+      "title": "Frescopa Coffee",
+      "type": "category",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:50.607Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T00:08:58Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/coffee.json",
+      "prototypePath": "stardust/prototypes/coffee-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "accessories",
+      "url": "https://frescopa.coffee/accessories",
+      "title": "Accessories",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:51.564Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/accessories.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/accessories/index.html"
+    },
+    {
+      "slug": "business",
+      "url": "https://frescopa.coffee/business",
+      "title": "Business",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:53.219Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/business.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/business/index.html"
+    },
+    {
+      "slug": "search",
+      "url": "https://frescopa.coffee/search",
+      "title": "Search",
+      "type": "empty",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:55.941Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T01:45:25Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/search.json",
+      "prototypePath": "stardust/prototypes/search-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "sustainability",
+      "url": "https://frescopa.coffee/sustainability",
+      "title": "Frescopa & Sustainability",
+      "type": "sustainability",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:57.384Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T01:13:26Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/sustainability.json",
+      "prototypePath": "stardust/prototypes/sustainability-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "machines",
+      "url": "https://frescopa.coffee/machines",
+      "title": "Machines",
+      "type": "machines",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:28:58.778Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T00:09:14Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/machines.json",
+      "prototypePath": "stardust/prototypes/machines-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "about-us",
+      "url": "https://frescopa.coffee/about-us",
+      "title": "About Us",
+      "type": "static",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:01.285Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T01:32:50Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-us.json",
+      "prototypePath": "stardust/prototypes/about-us-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "locations",
+      "url": "https://frescopa.coffee/locations",
+      "title": "Locations",
+      "type": "locations",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:02.779Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T00:53:13Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/locations.json",
+      "prototypePath": "stardust/prototypes/locations-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "subscription",
+      "url": "https://frescopa.coffee/subscription",
+      "title": "Subscription",
+      "type": "program",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:04.384Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T00:28:04Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/subscription.json",
+      "prototypePath": "stardust/prototypes/subscription-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "quiz",
+      "url": "https://frescopa.coffee/quiz",
+      "title": "Coffee Quiz",
+      "type": "quiz",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:06.902Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T01:17:45Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/quiz.json",
+      "prototypePath": "stardust/prototypes/quiz-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "contact-us",
+      "url": "https://frescopa.coffee/contact-us",
+      "title": "Contact Us - Frescopa",
+      "type": "form",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:08.336Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-23T00:48:30Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/contact-us.json",
+      "prototypePath": "stardust/prototypes/contact-us-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "thanksgiving",
+      "url": "https://frescopa.coffee/thanksgiving",
+      "title": "Thanksgiving",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:09.963Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/thanksgiving.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/thanksgiving/index.html"
+    },
+    {
+      "slug": "thanks-giving",
+      "url": "https://frescopa.coffee/thanks-giving",
+      "title": "Thanksgiving",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:12.419Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/thanks-giving.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/thanks-giving/index.html"
+    },
+    {
+      "slug": "locations-locationlist",
+      "url": "https://frescopa.coffee/locations/locationlist",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:13.705Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/locations-locationlist.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/locations/locationlist/index.html"
+    },
+    {
+      "slug": "es-nav",
+      "url": "https://frescopa.coffee/es/nav",
+      "title": "Encabezado",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:15.238Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-nav.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/nav/index.html"
+    },
+    {
+      "slug": "es-footer",
+      "url": "https://frescopa.coffee/es/footer",
+      "title": "Pie de página",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:17.911Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-footer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/footer/index.html"
+    },
+    {
+      "slug": "es-coffee",
+      "url": "https://frescopa.coffee/es/coffee",
+      "title": "Café Frescopa",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:19.075Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-coffee.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/coffee/index.html"
+    },
+    {
+      "slug": "es-accessories",
+      "url": "https://frescopa.coffee/es/accessories",
+      "title": "Accesorios",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:20.546Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-accessories.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/accessories/index.html"
+    },
+    {
+      "slug": "es-business",
+      "url": "https://frescopa.coffee/es/business",
+      "title": "Negocio",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:23.257Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-business.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/business/index.html"
+    },
+    {
+      "slug": "es-contact-us",
+      "url": "https://frescopa.coffee/es/contact-us",
+      "title": "Contáctanos",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:24.520Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-contact-us.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/contact-us/index.html"
+    },
+    {
+      "slug": "es-locations",
+      "url": "https://frescopa.coffee/es/locations",
+      "title": "Ubicaciones",
+      "type": "locations",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:25.808Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:29:13Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-locations.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/locations/index.html"
+    },
+    {
+      "slug": "es-machines",
+      "url": "https://frescopa.coffee/es/machines",
+      "title": "Máquinas",
+      "type": "machines",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:28.633Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:44:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-machines.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/machines/index.html"
+    },
+    {
+      "slug": "es-placeholders",
+      "url": "https://frescopa.coffee/es/placeholders",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:29.905Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-placeholders.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/placeholders/index.html"
+    },
+    {
+      "slug": "es-products",
+      "url": "https://frescopa.coffee/es/products",
+      "title": "Productos",
+      "type": "catalog",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:31.062Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:49:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:49:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-products.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/products/index.html"
+    },
+    {
+      "slug": "es-quiz",
+      "url": "https://frescopa.coffee/es/quiz",
+      "title": "Cuestionario de café",
+      "type": "quiz",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:34.310Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:31:02Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:41:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:41:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-quiz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/quiz/index.html"
+    },
+    {
+      "slug": "es-search",
+      "url": "https://frescopa.coffee/es/search",
+      "title": "Buscar",
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:35.188Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-search.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/search/index.html"
+    },
+    {
+      "slug": "es-signup",
+      "url": "https://frescopa.coffee/es/signup",
+      "title": "Frescopa - Café, Té y Accesorios",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:36.470Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-signup.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/signup/index.html"
+    },
+    {
+      "slug": "es-subscription",
+      "url": "https://frescopa.coffee/es/subscription",
+      "title": "Suscripción",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:39.972Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-subscription.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/subscription/index.html"
+    },
+    {
+      "slug": "es-sustainability",
+      "url": "https://frescopa.coffee/es/sustainability",
+      "title": "Sostenibilidad",
+      "type": "sustainability",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:40.919Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:04:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:05:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-sustainability.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/sustainability/index.html"
+    },
+    {
+      "slug": "es-tea",
+      "url": "https://frescopa.coffee/es/tea",
+      "title": "Té",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:41.869Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-tea.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/tea/index.html"
+    },
+    {
+      "slug": "jp-accessories",
+      "url": "https://frescopa.coffee/jp/accessories",
+      "title": "小物",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:45.574Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-accessories.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/accessories/index.html"
+    },
+    {
+      "slug": "jp-business",
+      "url": "https://frescopa.coffee/jp/business",
+      "title": "事",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:46.631Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-business.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/business/index.html"
+    },
+    {
+      "slug": "jp-coffee",
+      "url": "https://frescopa.coffee/jp/coffee",
+      "title": "フレスコパコーヒー",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:47.506Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-coffee.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/coffee/index.html"
+    },
+    {
+      "slug": "jp-contact-us",
+      "url": "https://frescopa.coffee/jp/contact-us",
+      "title": "お問い合わせ",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:51.126Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-contact-us.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/contact-us/index.html"
+    },
+    {
+      "slug": "jp-footer",
+      "url": "https://frescopa.coffee/jp/footer",
+      "title": "フッター",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:52.227Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-footer.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/footer/index.html"
+    },
+    {
+      "slug": "jp-locations",
+      "url": "https://frescopa.coffee/jp/locations",
+      "title": "場所",
+      "type": "locations",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:52.965Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:29:13Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:36:40Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-locations.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/locations/index.html"
+    },
+    {
+      "slug": "jp-machines",
+      "url": "https://frescopa.coffee/jp/machines",
+      "title": "マシン",
+      "type": "machines",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:56.598Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:44:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-machines.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/machines/index.html"
+    },
+    {
+      "slug": "jp-nav",
+      "url": "https://frescopa.coffee/jp/nav",
+      "title": "ヘッダ",
+      "type": "chrome",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:57.641Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-nav.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/nav/index.html"
+    },
+    {
+      "slug": "jp-placeholders",
+      "url": "https://frescopa.coffee/jp/placeholders",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:29:58.749Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-placeholders.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/placeholders/index.html"
+    },
+    {
+      "slug": "jp-products",
+      "url": "https://frescopa.coffee/jp/products",
+      "title": "プロダクツ",
+      "type": "catalog",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:01.899Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:49:35Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:49:39Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-products.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/products/index.html"
+    },
+    {
+      "slug": "jp-quiz",
+      "url": "https://frescopa.coffee/jp/quiz",
+      "title": "コーヒークイズ",
+      "type": "quiz",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:03.518Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-23T02:31:02Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:41:10Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:41:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-quiz.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/quiz/index.html"
+    },
+    {
+      "slug": "jp-search",
+      "url": "https://frescopa.coffee/jp/search",
+      "title": "捜索",
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:04.453Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-search.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/search/index.html"
+    },
+    {
+      "slug": "jp-signup",
+      "url": "https://frescopa.coffee/jp/signup",
+      "title": "Frescopa - コーヒー、紅茶、アクセサリー",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:07.562Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:09:05Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-signup.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/signup/index.html"
+    },
+    {
+      "slug": "jp-subscription",
+      "url": "https://frescopa.coffee/jp/subscription",
+      "title": "予約",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:09.274Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-subscription.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/subscription/index.html"
+    },
+    {
+      "slug": "jp-sustainability",
+      "url": "https://frescopa.coffee/jp/sustainability",
+      "title": "サステナビリティ",
+      "type": "sustainability",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:10.482Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:04:56Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:05:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-sustainability.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/sustainability/index.html"
+    },
+    {
+      "slug": "jp-tea",
+      "url": "https://frescopa.coffee/jp/tea",
+      "title": "茶",
+      "type": "category",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:13.092Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:17:21Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/jp-tea.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/jp/tea/index.html"
+    },
+    {
+      "slug": "variations-subscription-var1",
+      "url": "https://frescopa.coffee/variations/subscription-var1",
+      "title": "subscription-var1",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:14.878Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/variations-subscription-var1.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/variations/subscription-var1/index.html"
+    },
+    {
+      "slug": "variations-machines",
+      "url": "https://frescopa.coffee/variations/machines",
+      "title": "Machines",
+      "type": "machines",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:15.872Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T02:44:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/variations-machines.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/variations/machines/index.html"
+    },
+    {
+      "slug": "content-frescopa-es",
+      "url": "https://frescopa.coffee/content/frescopa/es/",
+      "title": "Frescopa - Café, Té y Accesorios",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:18.840Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:03:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-frescopa-es.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/frescopa/es/index.html"
+    },
+    {
+      "slug": "experiments-value-prop-headline-test-challenger-1",
+      "url": "https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1",
+      "title": "Subscription",
+      "type": "program",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:21.434Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:44:46Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/experiments-value-prop-headline-test-challenger-1.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/experiments/value-prop-headline-test/challenger-1/index.html"
+    },
+    {
+      "slug": "es-products-default-metadata",
+      "url": "https://frescopa.coffee/es/products/default/metadata",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:24.146Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/es-products-default-metadata.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/es/products/default/metadata/index.html"
+    },
+    {
+      "slug": "content-forms-af-frescopa-enquire",
+      "url": "https://frescopa.coffee/content/forms/af/frescopa/enquire",
+      "title": "enquire",
+      "type": "form",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:25.829Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T03:10:24Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-forms-af-frescopa-enquire.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/forms/af/frescopa/enquire/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:26.823Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-type",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-type",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:29.472Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-flavour-type.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/flavour-type/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-feel-type",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/feel-type",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:31.143Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-feel-type.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/feel-type/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-profile",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:32.172Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-flavour-profile.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/flavour-profile/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-roast-type",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/roast-type",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:34.776Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-roast-type.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/roast-type/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-taste-type",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/taste-type",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:36.473Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-taste-type.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/taste-type/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/3-4-cups",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:37.547Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:00Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-3-4-cups.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/3-4-cups/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-1-cup",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/1-cup",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:40.093Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-1-cup.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/1-cup/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/coffee-profile",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:41.870Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-coffee-profile.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/coffee-profile/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-2-cups",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/2-cups",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:42.853Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-2-cups.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/2-cups/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-5-cups",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/5-cups",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:45.385Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-5-cups.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/5-cups/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-beach",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/beach",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:47.162Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-beach.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/beach/index.html"
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-cabin",
+      "url": "https://frescopa.coffee/content/dam/frescopa/en/quiz/cabin",
+      "title": null,
+      "type": "empty",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-22T22:30:48.189Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-12-23T04:25:01Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-cabin.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/content/dam/frescopa/en/quiz/cabin/index.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-23T04:24:11Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/",
+        "outputPath": "en/index.html",
+        "slug": "en",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/en/coffee",
+        "outputPath": "en/coffee/index.html",
+        "slug": "en-coffee",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/machines",
+        "outputPath": "en/machines/index.html",
+        "slug": "en-machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/tea",
+        "outputPath": "en/tea/index.html",
+        "slug": "en-tea",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/products",
+        "outputPath": "en/products/index.html",
+        "slug": "en-products",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/subscription",
+        "outputPath": "en/subscription/index.html",
+        "slug": "en-subscription",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/locations",
+        "outputPath": "en/locations/index.html",
+        "slug": "en-locations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/locations/locationslist",
+        "outputPath": "en/locations/locationslist/index.html",
+        "slug": "en-locations-locationslist",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/drafts/jalagari/signup",
+        "outputPath": "en/drafts/jalagari/signup/index.html",
+        "slug": "en-drafts-jalagari-signup",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/drafts/jalagari/signup1",
+        "outputPath": "en/drafts/jalagari/signup1/index.html",
+        "slug": "en-drafts-jalagari-signup1",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/en/drafts/jalagari/machines",
+        "outputPath": "en/drafts/jalagari/machines/index.html",
+        "slug": "en-drafts-jalagari-machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/",
+        "outputPath": "fr/index.html",
+        "slug": "fr",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/fr/accessories",
+        "outputPath": "fr/accessories/index.html",
+        "slug": "fr-accessories",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/footer",
+        "outputPath": "fr/footer/index.html",
+        "slug": "fr-footer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/machines",
+        "outputPath": "fr/machines/index.html",
+        "slug": "fr-machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/business",
+        "outputPath": "fr/business/index.html",
+        "slug": "fr-business",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/contact-us",
+        "outputPath": "fr/contact-us/index.html",
+        "slug": "fr-contact-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/coffee",
+        "outputPath": "fr/coffee/index.html",
+        "slug": "fr-coffee",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/locations",
+        "outputPath": "fr/locations/index.html",
+        "slug": "fr-locations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/products",
+        "outputPath": "fr/products/index.html",
+        "slug": "fr-products",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/quiz",
+        "outputPath": "fr/quiz/index.html",
+        "slug": "fr-quiz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/sustainability",
+        "outputPath": "fr/sustainability/index.html",
+        "slug": "fr-sustainability",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/nav",
+        "outputPath": "fr/nav/index.html",
+        "slug": "fr-nav",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/tea",
+        "outputPath": "fr/tea/index.html",
+        "slug": "fr-tea",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/placeholders",
+        "outputPath": "fr/placeholders/index.html",
+        "slug": "fr-placeholders",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/search",
+        "outputPath": "fr/search/index.html",
+        "slug": "fr-search",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/signup",
+        "outputPath": "fr/signup/index.html",
+        "slug": "fr-signup",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/fr/subscription",
+        "outputPath": "fr/subscription/index.html",
+        "slug": "fr-subscription",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/",
+        "outputPath": "es/index.html",
+        "slug": "es",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/jp/",
+        "outputPath": "jp/index.html",
+        "slug": "jp",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/footer",
+        "outputPath": "footer/index.html",
+        "slug": "footer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/nav",
+        "outputPath": "nav/index.html",
+        "slug": "nav",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/coffee",
+        "outputPath": "coffee/index.html",
+        "slug": "coffee",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/accessories",
+        "outputPath": "accessories/index.html",
+        "slug": "accessories",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/business",
+        "outputPath": "business/index.html",
+        "slug": "business",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/search",
+        "outputPath": "search/index.html",
+        "slug": "search",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/sustainability",
+        "outputPath": "sustainability/index.html",
+        "slug": "sustainability",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/machines",
+        "outputPath": "machines/index.html",
+        "slug": "machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/about-us",
+        "outputPath": "about-us/index.html",
+        "slug": "about-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/locations",
+        "outputPath": "locations/index.html",
+        "slug": "locations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/subscription",
+        "outputPath": "subscription/index.html",
+        "slug": "subscription",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/quiz",
+        "outputPath": "quiz/index.html",
+        "slug": "quiz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/contact-us",
+        "outputPath": "contact-us/index.html",
+        "slug": "contact-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/thanksgiving",
+        "outputPath": "thanksgiving/index.html",
+        "slug": "thanksgiving",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/thanks-giving",
+        "outputPath": "thanks-giving/index.html",
+        "slug": "thanks-giving",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/locations/locationlist",
+        "outputPath": "locations/locationlist/index.html",
+        "slug": "locations-locationlist",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/nav",
+        "outputPath": "es/nav/index.html",
+        "slug": "es-nav",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/footer",
+        "outputPath": "es/footer/index.html",
+        "slug": "es-footer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/coffee",
+        "outputPath": "es/coffee/index.html",
+        "slug": "es-coffee",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/accessories",
+        "outputPath": "es/accessories/index.html",
+        "slug": "es-accessories",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/business",
+        "outputPath": "es/business/index.html",
+        "slug": "es-business",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/contact-us",
+        "outputPath": "es/contact-us/index.html",
+        "slug": "es-contact-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/locations",
+        "outputPath": "es/locations/index.html",
+        "slug": "es-locations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/machines",
+        "outputPath": "es/machines/index.html",
+        "slug": "es-machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/placeholders",
+        "outputPath": "es/placeholders/index.html",
+        "slug": "es-placeholders",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/products",
+        "outputPath": "es/products/index.html",
+        "slug": "es-products",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/quiz",
+        "outputPath": "es/quiz/index.html",
+        "slug": "es-quiz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/search",
+        "outputPath": "es/search/index.html",
+        "slug": "es-search",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/signup",
+        "outputPath": "es/signup/index.html",
+        "slug": "es-signup",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/subscription",
+        "outputPath": "es/subscription/index.html",
+        "slug": "es-subscription",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/sustainability",
+        "outputPath": "es/sustainability/index.html",
+        "slug": "es-sustainability",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/tea",
+        "outputPath": "es/tea/index.html",
+        "slug": "es-tea",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/accessories",
+        "outputPath": "jp/accessories/index.html",
+        "slug": "jp-accessories",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/business",
+        "outputPath": "jp/business/index.html",
+        "slug": "jp-business",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/coffee",
+        "outputPath": "jp/coffee/index.html",
+        "slug": "jp-coffee",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/contact-us",
+        "outputPath": "jp/contact-us/index.html",
+        "slug": "jp-contact-us",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/footer",
+        "outputPath": "jp/footer/index.html",
+        "slug": "jp-footer",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/locations",
+        "outputPath": "jp/locations/index.html",
+        "slug": "jp-locations",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/machines",
+        "outputPath": "jp/machines/index.html",
+        "slug": "jp-machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/nav",
+        "outputPath": "jp/nav/index.html",
+        "slug": "jp-nav",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/placeholders",
+        "outputPath": "jp/placeholders/index.html",
+        "slug": "jp-placeholders",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/products",
+        "outputPath": "jp/products/index.html",
+        "slug": "jp-products",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/quiz",
+        "outputPath": "jp/quiz/index.html",
+        "slug": "jp-quiz",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/search",
+        "outputPath": "jp/search/index.html",
+        "slug": "jp-search",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/signup",
+        "outputPath": "jp/signup/index.html",
+        "slug": "jp-signup",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/subscription",
+        "outputPath": "jp/subscription/index.html",
+        "slug": "jp-subscription",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/sustainability",
+        "outputPath": "jp/sustainability/index.html",
+        "slug": "jp-sustainability",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/jp/tea",
+        "outputPath": "jp/tea/index.html",
+        "slug": "jp-tea",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/variations/subscription-var1",
+        "outputPath": "variations/subscription-var1/index.html",
+        "slug": "variations-subscription-var1",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/variations/machines",
+        "outputPath": "variations/machines/index.html",
+        "slug": "variations-machines",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/frescopa/es/",
+        "outputPath": "content/frescopa/es/index.html",
+        "slug": "content-frescopa-es",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/experiments/value-prop-headline-test/challenger-1",
+        "outputPath": "experiments/value-prop-headline-test/challenger-1/index.html",
+        "slug": "experiments-value-prop-headline-test-challenger-1",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/es/products/default/metadata",
+        "outputPath": "es/products/default/metadata/index.html",
+        "slug": "es-products-default-metadata",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/forms/af/frescopa/enquire",
+        "outputPath": "content/forms/af/frescopa/enquire/index.html",
+        "slug": "content-forms-af-frescopa-enquire",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+        "outputPath": "content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription/index.html",
+        "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/flavour-type",
+        "outputPath": "content/dam/frescopa/en/quiz/flavour-type/index.html",
+        "slug": "content-dam-frescopa-en-quiz-flavour-type",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/feel-type",
+        "outputPath": "content/dam/frescopa/en/quiz/feel-type/index.html",
+        "slug": "content-dam-frescopa-en-quiz-feel-type",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/flavour-profile",
+        "outputPath": "content/dam/frescopa/en/quiz/flavour-profile/index.html",
+        "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/roast-type",
+        "outputPath": "content/dam/frescopa/en/quiz/roast-type/index.html",
+        "slug": "content-dam-frescopa-en-quiz-roast-type",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/taste-type",
+        "outputPath": "content/dam/frescopa/en/quiz/taste-type/index.html",
+        "slug": "content-dam-frescopa-en-quiz-taste-type",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/3-4-cups",
+        "outputPath": "content/dam/frescopa/en/quiz/3-4-cups/index.html",
+        "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/1-cup",
+        "outputPath": "content/dam/frescopa/en/quiz/1-cup/index.html",
+        "slug": "content-dam-frescopa-en-quiz-1-cup",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/coffee-profile",
+        "outputPath": "content/dam/frescopa/en/quiz/coffee-profile/index.html",
+        "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/2-cups",
+        "outputPath": "content/dam/frescopa/en/quiz/2-cups/index.html",
+        "slug": "content-dam-frescopa-en-quiz-2-cups",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/5-cups",
+        "outputPath": "content/dam/frescopa/en/quiz/5-cups/index.html",
+        "slug": "content-dam-frescopa-en-quiz-5-cups",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/beach",
+        "outputPath": "content/dam/frescopa/en/quiz/beach/index.html",
+        "slug": "content-dam-frescopa-en-quiz-beach",
+        "outputPathDefault": "trailing-slash"
+      },
+      {
+        "sourceUrl": "/content/dam/frescopa/en/quiz/cabin",
+        "outputPath": "content/dam/frescopa/en/quiz/cabin/index.html",
+        "slug": "content-dam-frescopa-en-quiz-cabin",
+        "outputPathDefault": "trailing-slash"
+      }
+    ],
+    "totalAssetsBundled": 30,
+    "bundledAssets": [
+      "about-us.css",
+      "backgrounds/reward-banner-v1.svg",
+      "backgrounds/shopfinder.svg",
+      "backgrounds/small.svg",
+      "canon.css",
+      "canon.js",
+      "coffee.css",
+      "contact-us.css",
+      "contact-us.js",
+      "en-products.css",
+      "fonts/roboto-bold.woff2",
+      "fonts/roboto-condensed-bold.woff2",
+      "fonts/roboto-light.woff2",
+      "fonts/roboto-medium.woff2",
+      "fonts/roboto-regular.woff2",
+      "icons/cart.svg",
+      "icons/frescopa_logo.svg",
+      "icons/search.svg",
+      "index.css",
+      "index.js",
+      "locations.css",
+      "locations.js",
+      "machines.css",
+      "machines.js",
+      "nav.css",
+      "quiz.css",
+      "quiz.js",
+      "search.css",
+      "subscription.css",
+      "sustainability.css"
+    ],
+    "pages": [
+      {
+        "slug": "index",
+        "file": "stardust/migrated/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "en-products",
+        "file": "stardust/migrated/en/products/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "nav",
+        "file": "stardust/migrated/nav/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "coffee",
+        "file": "stardust/migrated/coffee/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "search",
+        "file": "stardust/migrated/search/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "sustainability",
+        "file": "stardust/migrated/sustainability/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "machines",
+        "file": "stardust/migrated/machines/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "about-us",
+        "file": "stardust/migrated/about-us/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "locations",
+        "file": "stardust/migrated/locations/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "subscription",
+        "file": "stardust/migrated/subscription/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "quiz",
+        "file": "stardust/migrated/quiz/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "contact-us",
+        "file": "stardust/migrated/contact-us/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "en-locations",
+        "file": "stardust/migrated/en/locations/index.html",
+        "assetsBundled": 13
+      },
+      {
+        "slug": "fr-locations",
+        "file": "stardust/migrated/fr/locations/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "es-locations",
+        "file": "stardust/migrated/es/locations/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "jp-locations",
+        "file": "stardust/migrated/jp/locations/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "fr-quiz",
+        "file": "stardust/migrated/fr/quiz/index.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "es-quiz",
+        "file": "stardust/migrated/es/quiz/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "jp-quiz",
+        "file": "stardust/migrated/jp/quiz/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "en-machines",
+        "file": "stardust/migrated/en/machines/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "en-drafts-jalagari-machines",
+        "file": "stardust/migrated/en/drafts/jalagari/machines/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-machines",
+        "file": "stardust/migrated/fr/machines/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-machines",
+        "file": "stardust/migrated/es/machines/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-machines",
+        "file": "stardust/migrated/jp/machines/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "variations-machines",
+        "file": "stardust/migrated/variations/machines/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-products",
+        "file": "stardust/migrated/fr/products/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "es-products",
+        "file": "stardust/migrated/es/products/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-products",
+        "file": "stardust/migrated/jp/products/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-sustainability",
+        "file": "stardust/migrated/fr/sustainability/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "es-sustainability",
+        "file": "stardust/migrated/es/sustainability/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-sustainability",
+        "file": "stardust/migrated/jp/sustainability/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "en-drafts-jalagari-signup",
+        "file": "stardust/migrated/en/drafts/jalagari/signup/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "en-drafts-jalagari-signup1",
+        "file": "stardust/migrated/en/drafts/jalagari/signup1/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-contact-us",
+        "file": "stardust/migrated/fr/contact-us/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-signup",
+        "file": "stardust/migrated/fr/signup/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-contact-us",
+        "file": "stardust/migrated/es/contact-us/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-signup",
+        "file": "stardust/migrated/es/signup/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-contact-us",
+        "file": "stardust/migrated/jp/contact-us/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-signup",
+        "file": "stardust/migrated/jp/signup/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "en-coffee",
+        "file": "stardust/migrated/en/coffee/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "en-tea",
+        "file": "stardust/migrated/en/tea/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-accessories",
+        "file": "stardust/migrated/fr/accessories/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-coffee",
+        "file": "stardust/migrated/fr/coffee/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-tea",
+        "file": "stardust/migrated/fr/tea/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "accessories",
+        "file": "stardust/migrated/accessories/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-coffee",
+        "file": "stardust/migrated/es/coffee/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-accessories",
+        "file": "stardust/migrated/es/accessories/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-tea",
+        "file": "stardust/migrated/es/tea/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-accessories",
+        "file": "stardust/migrated/jp/accessories/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-coffee",
+        "file": "stardust/migrated/jp/coffee/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-tea",
+        "file": "stardust/migrated/jp/tea/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "content-forms-af-frescopa-enquire",
+        "file": "stardust/migrated/content/forms/af/frescopa/enquire/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "en-subscription",
+        "file": "stardust/migrated/en/subscription/index.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "fr-business",
+        "file": "stardust/migrated/fr/business/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-subscription",
+        "file": "stardust/migrated/fr/subscription/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "business",
+        "file": "stardust/migrated/business/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "thanksgiving",
+        "file": "stardust/migrated/thanksgiving/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "thanks-giving",
+        "file": "stardust/migrated/thanks-giving/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-business",
+        "file": "stardust/migrated/es/business/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "es-subscription",
+        "file": "stardust/migrated/es/subscription/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-business",
+        "file": "stardust/migrated/jp/business/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "jp-subscription",
+        "file": "stardust/migrated/jp/subscription/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "variations-subscription-var1",
+        "file": "stardust/migrated/variations/subscription-var1/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "experiments-value-prop-headline-test-challenger-1",
+        "file": "stardust/migrated/experiments/value-prop-headline-test/challenger-1/index.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "fr-search",
+        "file": "stardust/migrated/fr/search/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "es-search",
+        "file": "stardust/migrated/es/search/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "jp-search",
+        "file": "stardust/migrated/jp/search/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en-locations-locationslist",
+        "file": "stardust/migrated/en/locations/locationslist/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "fr-placeholders",
+        "file": "stardust/migrated/fr/placeholders/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "locations-locationlist",
+        "file": "stardust/migrated/locations/locationlist/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "es-placeholders",
+        "file": "stardust/migrated/es/placeholders/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "jp-placeholders",
+        "file": "stardust/migrated/jp/placeholders/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "es-products-default-metadata",
+        "file": "stardust/migrated/es/products/default/metadata/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+        "file": "stardust/migrated/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-flavour-type",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/flavour-type/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-feel-type",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/feel-type/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/flavour-profile/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-roast-type",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/roast-type/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-taste-type",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/taste-type/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/3-4-cups/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-1-cup",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/1-cup/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/coffee-profile/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-2-cups",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/2-cups/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-5-cups",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/5-cups/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-beach",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/beach/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "content-dam-frescopa-en-quiz-cabin",
+        "file": "stardust/migrated/content/dam/frescopa/en/quiz/cabin/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "en",
+        "file": "stardust/migrated/en/index.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "fr",
+        "file": "stardust/migrated/fr/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "es",
+        "file": "stardust/migrated/es/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "jp",
+        "file": "stardust/migrated/jp/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "content-frescopa-es",
+        "file": "stardust/migrated/content/frescopa/es/index.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "fr-footer",
+        "file": "stardust/migrated/fr/footer/index.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "fr-nav",
+        "file": "stardust/migrated/fr/nav/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "footer",
+        "file": "stardust/migrated/footer/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "es-nav",
+        "file": "stardust/migrated/es/nav/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "es-footer",
+        "file": "stardust/migrated/es/footer/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "jp-footer",
+        "file": "stardust/migrated/jp/footer/index.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "jp-nav",
+        "file": "stardust/migrated/jp/nav/index.html",
+        "assetsBundled": 1
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-23T04:24:11Z",
+      "rendered": [
+        "fr-footer",
+        "fr-nav",
+        "footer",
+        "es-nav",
+        "es-footer",
+        "jp-footer",
+        "jp-nav"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

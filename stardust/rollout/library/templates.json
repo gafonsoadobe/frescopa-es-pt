@@ -1,0 +1,84 @@
+{
+  "total": 19,
+  "limit": 19,
+  "offset": 0,
+  "data": [
+    {
+      "key": "About us",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/about-us"
+    },
+    {
+      "key": "Catalog",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/catalog"
+    },
+    {
+      "key": "Category",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/category"
+    },
+    {
+      "key": "Chrome",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/chrome"
+    },
+    {
+      "key": "Coffee",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/coffee"
+    },
+    {
+      "key": "Contact us",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/contact-us"
+    },
+    {
+      "key": "Empty",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/empty"
+    },
+    {
+      "key": "En products",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/en-products"
+    },
+    {
+      "key": "Form",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/form"
+    },
+    {
+      "key": "Index",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/index"
+    },
+    {
+      "key": "Landing",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/landing"
+    },
+    {
+      "key": "Locations",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/locations"
+    },
+    {
+      "key": "Machines",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/machines"
+    },
+    {
+      "key": "Nav",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/nav"
+    },
+    {
+      "key": "Program",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/program"
+    },
+    {
+      "key": "Quiz",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/quiz"
+    },
+    {
+      "key": "Search",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/search"
+    },
+    {
+      "key": "Subscription",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/subscription"
+    },
+    {
+      "key": "Sustainability",
+      "value": "https://content.da.live/aemcoder/d83ff13f/library/templates/sustainability"
+    }
+  ],
+  ":type": "sheet"
+}

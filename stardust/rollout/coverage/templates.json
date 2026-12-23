@@ -1,0 +1,408 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-23T01:55:33.819Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-23T06:46:13.576Z",
+  "templates": [
+    {
+      "id": "about-us",
+      "representativeSlug": "about-us",
+      "pages": [
+        "about-us"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "catalog",
+      "representativeSlug": "es-products",
+      "pages": [
+        "es-products",
+        "fr-products",
+        "jp-products"
+      ],
+      "pageCount": 3,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 3,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "category",
+      "representativeSlug": "accessories",
+      "pages": [
+        "accessories",
+        "en-coffee",
+        "en-tea",
+        "es-accessories",
+        "es-coffee",
+        "es-tea",
+        "fr-accessories",
+        "fr-coffee",
+        "fr-tea",
+        "jp-accessories",
+        "jp-coffee",
+        "jp-tea"
+      ],
+      "pageCount": 12,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 12,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "chrome",
+      "representativeSlug": "es-footer",
+      "pages": [
+        "es-footer",
+        "es-nav",
+        "footer",
+        "fr-footer",
+        "fr-nav",
+        "jp-footer",
+        "jp-nav"
+      ],
+      "pageCount": 7,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 7,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "coffee",
+      "representativeSlug": "coffee",
+      "pages": [
+        "coffee"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "candidate-aa7debd",
+        "candidate-c2b4fe1"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "contact-us",
+      "representativeSlug": "contact-us",
+      "pages": [
+        "contact-us"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-d00b398"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "empty",
+      "representativeSlug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "pages": [
+        "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+        "content-dam-frescopa-en-quiz-1-cup",
+        "content-dam-frescopa-en-quiz-2-cups",
+        "content-dam-frescopa-en-quiz-3-4-cups",
+        "content-dam-frescopa-en-quiz-5-cups",
+        "content-dam-frescopa-en-quiz-beach",
+        "content-dam-frescopa-en-quiz-cabin",
+        "content-dam-frescopa-en-quiz-coffee-profile",
+        "content-dam-frescopa-en-quiz-feel-type",
+        "content-dam-frescopa-en-quiz-flavour-profile",
+        "content-dam-frescopa-en-quiz-flavour-type",
+        "content-dam-frescopa-en-quiz-roast-type",
+        "content-dam-frescopa-en-quiz-taste-type",
+        "en-locations-locationslist",
+        "es-placeholders",
+        "es-products-default-metadata",
+        "es-search",
+        "fr-placeholders",
+        "fr-search",
+        "jp-placeholders",
+        "jp-search",
+        "locations-locationlist"
+      ],
+      "pageCount": 22,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 22,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "en-products",
+      "representativeSlug": "en-products",
+      "pages": [
+        "en-products"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "candidate-c7f7f02"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "form",
+      "representativeSlug": "content-forms-af-frescopa-enquire",
+      "pages": [
+        "content-forms-af-frescopa-enquire",
+        "en-drafts-jalagari-signup",
+        "en-drafts-jalagari-signup1",
+        "es-contact-us",
+        "es-signup",
+        "fr-contact-us",
+        "fr-signup",
+        "jp-contact-us",
+        "jp-signup"
+      ],
+      "pageCount": 9,
+      "blocks": [],
+      "delivery": {
+        "verified": 3,
+        "deployed": 6,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "candidate-73b2cc0",
+        "candidate-98362e3",
+        "candidate-a4402e7",
+        "candidate-c2b4fe1",
+        "candidate-c8d3756"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "landing",
+      "representativeSlug": "content-frescopa-es",
+      "pages": [
+        "content-frescopa-es",
+        "en",
+        "es",
+        "fr",
+        "jp"
+      ],
+      "pageCount": 5,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 5,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "locations",
+      "representativeSlug": "locations",
+      "pages": [
+        "en-locations",
+        "es-locations",
+        "fr-locations",
+        "jp-locations",
+        "locations"
+      ],
+      "pageCount": 5,
+      "blocks": [
+        "candidate-73b2cc0"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 5,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "machines",
+      "representativeSlug": "machines",
+      "pages": [
+        "en-drafts-jalagari-machines",
+        "en-machines",
+        "es-machines",
+        "fr-machines",
+        "jp-machines",
+        "machines",
+        "variations-machines"
+      ],
+      "pageCount": 7,
+      "blocks": [
+        "candidate-05608fa",
+        "candidate-aa7debd",
+        "candidate-c2b4fe1",
+        "candidate-d00b398"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 7,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "nav",
+      "representativeSlug": "nav",
+      "pages": [
+        "nav"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "program",
+      "representativeSlug": "business",
+      "pages": [
+        "business",
+        "en-subscription",
+        "es-business",
+        "es-subscription",
+        "experiments-value-prop-headline-test-challenger-1",
+        "fr-business",
+        "fr-subscription",
+        "jp-business",
+        "jp-subscription",
+        "thanks-giving",
+        "thanksgiving",
+        "variations-subscription-var1"
+      ],
+      "pageCount": 12,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 12,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "quiz",
+      "representativeSlug": "quiz",
+      "pages": [
+        "es-quiz",
+        "fr-quiz",
+        "jp-quiz",
+        "quiz"
+      ],
+      "pageCount": 4,
+      "blocks": [
+        "candidate-d501d3e"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 4,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "search",
+      "representativeSlug": "search",
+      "pages": [
+        "search"
+      ],
+      "pageCount": 1,
+      "blocks": [],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "subscription",
+      "representativeSlug": "subscription",
+      "pages": [
+        "subscription"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 1,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "sustainability",
+      "representativeSlug": "sustainability",
+      "pages": [
+        "es-sustainability",
+        "fr-sustainability",
+        "jp-sustainability",
+        "sustainability"
+      ],
+      "pageCount": 4,
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756",
+        "candidate-ffbaf58"
+      ],
+      "delivery": {
+        "verified": 0,
+        "deployed": 4,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

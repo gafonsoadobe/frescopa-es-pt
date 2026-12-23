@@ -1,0 +1,87 @@
+{
+  "slug": "nav",
+  "type": "chrome",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "4d7148c7990c",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Header",
+    "description": "FREE SHIPPING FROM $35 &amp; FREE COFFEE SAMPLES with code Frescopa.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Header",
+    "description": "FREE SHIPPING FROM $35 &amp; FREE COFFEE SAMPLES with code Frescopa.",
+    "url": "https://frescopa.coffee/nav"
+  },
+  "migratedAt": "2026-12-23T01:54:49Z",
+  "designSha": "1be9366dafbe",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "347ed76b5ad4",
+  "sourceProposedSha": "9fdd4c2b7f6d",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fnav",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "nav/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "nav/_meta.json",
+  "driverVersion": "1"
+}

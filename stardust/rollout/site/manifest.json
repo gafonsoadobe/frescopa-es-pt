@@ -1,0 +1,33 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/assemble",
+    "writtenAt": "2026-12-23T06:30:53.909Z",
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-23T06:30:53.909Z",
+  "host": "https://main--d83ff13f--aemcoder.aem.live",
+  "sitemap": "stardust/rollout/site/sitemap.xml",
+  "robots": "stardust/rollout/site/robots.txt",
+  "fragments": [],
+  "servedSitemap": {
+    "origin": "https://main--d83ff13f--aemcoder.aem.live",
+    "url": "https://main--d83ff13f--aemcoder.aem.live/sitemap.xml",
+    "checkedAt": "2026-12-23T06:30:53.909Z",
+    "match": false,
+    "error": null,
+    "count": 89,
+    "assembled": 98,
+    "extra": [],
+    "missing": [
+      "/content/forms/af/frescopa/enquire",
+      "/es/footer",
+      "/es/nav",
+      "/footer",
+      "/fr/footer",
+      "/fr/nav",
+      "/jp/footer",
+      "/jp/nav",
+      "/nav"
+    ]
+  }
+}

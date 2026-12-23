@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/es/sustainability",
+  "width": 2560,
+  "vh": 900,
+  "height": 1554,
+  "chunks": 2,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/wide-2560/es-sustainability/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T05:57:36.444Z",
+    "contentHash": "sha256:8e89ee217fda5b8417b91ffaea3cb981cd44ac5f72fa4ed070d82619555adb8f"
+  },
+  "at": "2026-12-23T05:57:38.326Z"
+}

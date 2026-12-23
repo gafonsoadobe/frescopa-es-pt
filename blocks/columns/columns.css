@@ -19,9 +19,16 @@
   display: block;
 }
 
+/* source footer.css `.footer p,li` leaks to every li (the default-content rule lives in
+   styles.css); the footer documents' columns lists render with it on the source */
+main .columns li {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+
 @media (width >= 900px) {
   .columns > div {
-    align-items: center;
+    align-items: start;
     flex-direction: unset;
     gap: 24px;
   }

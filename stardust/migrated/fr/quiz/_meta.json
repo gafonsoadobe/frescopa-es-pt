@@ -1,0 +1,81 @@
+{
+  "slug": "fr-quiz",
+  "type": "quiz",
+  "renderBranch": "A'",
+  "template": "quiz",
+  "modules": [
+    "candidate-d501d3e"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "3eeb0360b4f6",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Quiz sur le café",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Quiz sur le café",
+    "url": "https://frescopa.coffee/fr/quiz"
+  },
+  "migratedAt": "2026-12-23T02:31:02Z",
+  "designSha": "eb727c395615",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "d1f25970134b",
+  "sourceProposedSha": "a7052dbc1bf9",
+  "fidelityTier": "sibling",
+  "archetypeSource": "quiz",
+  "archetypeSha": "bc756baf664d",
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff.mjs https://frescopa.coffee/fr/quiz vs migrated render (main): Findings none, 0 red / 0 nothing-lost (stardust/.work/replica/bg/quiz-cd-fr.log); deployed .plain.html 200, 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 12,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Ffr%2Fquiz",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "fr/quiz/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "fr/quiz/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "variations-subscription-var1",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-c8d3756"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "4243894aa66c",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section (archetype /subscription encoder): a metadata-only section would deliver as an empty section with the shell margin"
+    },
+    {
+      "kind": "media-rehost",
+      "reason": "source pictures (frescopa.coffee media bus) and image-link cells (delivery-tier Dynamic Media URLs) rehosted to DA media/subscription/* and authored as <img> (DA media protocol)"
+    }
+  ],
+  "metadata": {
+    "title": "subscription-var1",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "subscription-var1",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "url": "https://frescopa.coffee/variations/subscription-var1"
+  },
+  "migratedAt": "2026-12-23T03:30:05Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "dbf3564365a5",
+  "sourceProposedSha": "f7f0d2a1fe13",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "verbatim structural clone of capture via archetype /subscription encoder; content-diff capture vs render main root 0 drops (only teaser eyebrow ROLE SWAP classifier note: source div.eyebrow authored as eyebrow cell); chrome findings foundation-owned (stardust/.work/rollout/cluster-program/cdiff-variations-subscription-var1.txt)",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /variations/subscription-var1)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "role-classification",
+      "source": "teaser eyebrow row: bare text cell \"MyBarista Subscription\" (content-diff classifies it body)",
+      "target": "teaser-eyebrow wrapper, same text, uppercase via CSS as on the source teaser",
+      "reason": "classifier role swap only: text, position and rendering identical (the archetype prototype slots the same row as the eyebrow); nothing lost"
+    },
+    {
+      "kind": "broken-image",
+      "source": "cards row 2 image cell: <img src=\"about:error\"> (the source document lost its image; renders as an empty box)",
+      "target": "image cell left empty (no image)",
+      "reason": "about:error cannot be delivered (deploy protocol: 0 about:error); there is no image to rehost"
+    },
+    {
+      "kind": "source-broken-image",
+      "source": "cards item 2 image cell <img src=\"about:error\"> on frescopa.coffee/variations/subscription-var1 (renders a broken-image box that the numbered cards treat as its own item: 3 numbered rows, +209px at 1440)",
+      "target": "image cell left empty: 2 numbered rows, text only on the right (as the archetype's image-less item)",
+      "reason": "a source authoring defect (dead image) is not reproduced; shipping a deliberately broken image is not content"
+    }
+  ],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fvariations%2Fsubscription-var1",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "variations/subscription-var1/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "variations/subscription-var1/_meta.json",
+  "driverVersion": "1"
+}

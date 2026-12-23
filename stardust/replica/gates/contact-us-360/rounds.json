@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T00:44:31.230Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T00:47:25.431Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "pixel 0.00%, Δh 0, Clipped 0 with R-05 applied (half-height teaser text column scrolls inside its 200px box; scroll-hidden 1 advisory), no overflow (scrollWidth 360); sole structural red is the hidden account-panel icon-box fingerprint at 'password'; chrome-parity EXTRA 'Sign in' = off-viewport tools row (same as index/machines/subscription) — content-diff-iter2.txt chrome-parity-iter2.txt clip-iter2.txt",
+          "at": "2026-12-23T00:47:36.204Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T03-00-05-839Z",
+          "at": "2026-12-23T03:00:50.795Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T03-30-45-997Z",
+          "at": "2026-12-23T03:31:33.485Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-23T05-09-24-382Z",
+          "at": "2026-12-23T05:10:32.179Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

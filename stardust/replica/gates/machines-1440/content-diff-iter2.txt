@@ -1,0 +1,27 @@
+
+Content diff @ 1440px (profile "generic", roots: main, header, footer)
+source side: the live snapshot stardust/replica/gates/machines-1440/live-snapshot.json (frozen 2026-12-22T23:58:48.015Z) — no live navigation
+root "main"
+  source: 58 text nodes — 2 headings, 0 eyebrows, 11 CTAs, 45 body; 4 img
+  build: 58 text nodes — 2 headings, 0 eyebrows, 11 CTAs, 45 body; 4 img
+  editable texts (outermost h*/p/ul/ol): source 7 / build 7
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 1 / build 1
+root "header"
+  source: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  build: 17 text nodes — 0 headings, 1 eyebrows, 8 CTAs, 8 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 4 / build 4
+  attributes (placeholder/aria-label/title): source 16 / build 18; icons: source 5 / build 4
+root "footer"
+  source: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  build: 34 text nodes — 6 headings, 0 eyebrows, 8 CTAs, 20 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 15 / build 15
+  attributes (placeholder/aria-label/title): source 9 / build 9; icons: source 0 / build 0
+
+Findings: 6 (1 structural 🔴)
+Tiers: looks-same 🔴 1 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 5
+  🔴 MISSING ICON [header]: source empty icon box (0×0) at "password" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.
+  🟠 FONT FORK [header]: 1 matched line(s) render a DIFFERENT face: body "Sign in": source roboto-condensed vs build roboto (11%). A matched line renders a different typeface. A "→sys" on the source side means it named a font it never loaded; confirm the substitution is intended, else load the missing face.
+  🟡 MISSING BODY [main]: source body "12 Items"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [main]: build body "6 Items" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA ARIA-LABEL [header]: build <nav> aria-label="Main" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [header]: build <input> aria-label="Search" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

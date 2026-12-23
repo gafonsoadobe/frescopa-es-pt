@@ -1,0 +1,295 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-23T01:29:32.545Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/about-us",
+      "http://localhost:8791/about-us-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frescopa.coffee/about-us",
+    "http://localhost:8791/about-us-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.appear > main",
+      "isBody": false,
+      "leaves": 18,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section > div.default-content-wrapper",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#about-us",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main > div.section > div.default-content-wrapper > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "main > div.section > div.default-content-wrapper > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#our-story",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 4,
+        "selector": "main > div.section > div.default-content-wrapper > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 5,
+        "selector": "#what-we-do",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 6,
+        "selector": "main > div.section > div.default-content-wrapper > ul",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 7,
+        "selector": "#why-frescopa",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 8,
+        "selector": "main > div.section > div.default-content-wrapper > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 9,
+        "selector": "main > div.section > div.default-content-wrapper > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 10,
+        "selector": "main > div.section > div.default-content-wrapper > p",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1424,
+    "contentMaxWidth": 1424,
+    "contentFrom": "shell",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 41
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 18,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--about > div.section__inner",
+        "tier": 2,
+        "share": 1,
+        "section": -1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#about-us",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 1,
+        "selector": "main > section.section.section--about > div.section__inner > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 2,
+        "selector": "main > section.section.section--about > div.section__inner > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 3,
+        "selector": "#our-story",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 4,
+        "selector": "main > section.section.section--about > div.section__inner > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 5,
+        "selector": "#what-we-do",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 6,
+        "selector": "main > section.section.section--about > div.section__inner > ul",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 7,
+        "selector": "#why-frescopa",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 8,
+        "selector": "main > section.section.section--about > div.section__inner > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 9,
+        "selector": "main > section.section.section--about > div.section__inner > p",
+        "px": null,
+        "capSelector": null
+      },
+      {
+        "index": 10,
+        "selector": "main > section.section.section--about > div.section__inner > p",
+        "px": null,
+        "capSelector": null
+      }
+    ],
+    "shellMaxWidth": 1424,
+    "contentMaxWidth": 1424,
+    "contentFrom": "shell",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 36
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1424px = build 1424px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 3/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 4/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 5/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 6/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 7/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 8/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 9/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 10/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 11/11",
+        "detail": "full-bleed on both",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/about-us-2560/cap-iter.json"
+}

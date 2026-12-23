@@ -1,0 +1,86 @@
+{
+ "source": "http://localhost:8791/subscription-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "MYBARISTA SUBSCRIPTION"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Open the door to a world of flavors."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Get fresh coffee delivered right to your door every month with a MyBarista subscription. We’ll curate a selection of flavors and blends we think you’ll really love, based on your flavor profile and preferences. The more you try, the closer you get to discovering that perfect cup."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Subscribe to MyBarista",
+     "href": "#"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Uncover your flavor profile."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you embark on your coffee journey."
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Your first order. So exciting!"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "After you complete your quiz and enroll in the MyBarista subscription program, we’ll ship your first curation to you within seven days. We can send it anywhere you’d like."
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Well, what did you think?"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "After trying the first coffees we send, rate them on your MyBarista Profile. This will help us fine-tune your flavor profile so we can serve up only the stuff that will blow your mind. The more you help us dial it in, the better that cup will be for you."
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.step",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

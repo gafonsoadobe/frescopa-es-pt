@@ -1,0 +1,363 @@
+{
+ "source": "http://127.0.0.1:8795/migrated/fr/index.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "eyebrow",
+     "order": 0,
+     "text": "Quiz sur le café MyBarista"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Votre café parfait est à quatre questions !"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Répondez à notre quiz sur le café",
+     "href": "../quiz/index.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Fall in love with rich aromas and bold flavors—every single day"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "With a MyBarista subscription, savor hand-selected coffees—each chosen for their unique taste and aroma—delivered right to your door every month. Experience new flavors, curated for your lifestyle."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Shop Now",
+     "href": "../subscription/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "3",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Essayez une nouvelle torréfaction dans une Fréscopa près de chez vous !"
+    },
+    {
+     "role": "eyebrow",
+     "order": 1,
+     "text": "Find another location"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Search"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Keyboard shortcuts"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Map Data"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Map data ©2026 Google"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Map data ©2026 Google"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "50 m"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Click to toggle between metric and imperial units"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Terms",
+     "href": "https://www.google.com/intl/en-US_US/help/terms_maps.html"
+    },
+    {
+     "role": "cta",
+     "order": 10,
+     "text": "Report a map error",
+     "href": "https://www.google.com/maps/@36.121,-115.17,17z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "This page can't load Google Maps correctly."
+    },
+    {
+     "role": "cta",
+     "order": 12,
+     "text": "Do you own this website?",
+     "href": "http://g.co/dev/maps-no-account"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "OK"
+    }
+   ],
+   "imgCount": 17,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "DIV.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 2,
+      "imgs": 16,
+      "textRuns": 8
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 0
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "4",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Fréscopa les meilleures ventes."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Mélange maison - Torréfaction moyenne"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "14,99 $"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Achetez maintenant",
+     "href": "../fr/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Fréscopa Smart Machine"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "249,99 $"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Afficher maintenant",
+     "href": "../fr/machines/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 7,
+     "text": "Thermos de voyage isolé"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "39,99 $"
+    },
+    {
+     "role": "cta",
+     "order": 9,
+     "text": "Achetez maintenant",
+     "href": "../accessories.html"
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.seller",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "5",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Magasinez tous les produits Fréscopa."
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Machines à café"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Café en sac"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Dosettes"
+    },
+    {
+     "role": "heading",
+     "order": 4,
+     "text": "Paquets"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Accessoires"
+    }
+   ],
+   "imgCount": 5,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.tile",
+     "count": 5,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 2,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "6",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Améliorez votre jeu de café"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Découvrez les notes vives et citronnées et la finale onctueuse de Morning Muse Light Roast. Un début de journée parfait."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Pour en savoir plus",
+     "href": "../fr/coffee/index.html"
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Votre café. À votre porte."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Commencez un pour recevoir une variété de cafés soigneusement sélectionnés qui vous sont envoyés chaque mois. Au fur et à mesure que vous évaluez les cafés que vous essayez, nous affinons votre profil de saveur pour vous donner des saveurs que nous pensons que vous adorerez."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "abonnement MyBarista"
+    },
+    {
+     "role": "cta",
+     "order": 6,
+     "text": "Commencer maintenant",
+     "href": "../fr/subscription/index.html"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "LI.feature",
+     "count": 2,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 2,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "7",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Les récompenses non réclamées sont un cadeau manqué !"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Surprise your loved ones with the ultimate coffee experience. Our gift cards are the perfect way to share the joy of a freshly brewed cup from our top-of-the-line coffee machines."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Claim Rewards",
+     "href": "../signup/index.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

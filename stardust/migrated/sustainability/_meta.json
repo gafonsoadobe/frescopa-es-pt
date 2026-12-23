@@ -1,0 +1,93 @@
+{
+  "slug": "sustainability",
+  "type": "sustainability",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-c8d3756",
+    "candidate-ffbaf58"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "676d68bd8930",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "block-model",
+      "source": "dm-video (rows: empty poster, /play link, \"blog\")",
+      "target": "video (one row: the /play link)",
+      "reason": "one video block serves the archetype dm-video and the siblings video inline models (plan candidate-ffbaf58 = video); the empty poster row and the never-rendered \"blog\" row carry nothing; the /play URL is passed through whole, so autoplay=true&muted=true autoplays muted as on the source"
+    },
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section: a metadata-only section delivers as an empty section with the shell margin (+20px page height measured at 360/1440)"
+    }
+  ],
+  "metadata": {
+    "title": "Frescopa &amp; Sustainability",
+    "description": "From the farms we partner with, to the machines we build, to the way our coffee houses operate day to day, we are committed to ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa &amp; Sustainability",
+    "description": "From the farms we partner with, to the machines we build, to the way our coffee houses operate day to day, we are committed to ...",
+    "url": "https://frescopa.coffee/sustainability"
+  },
+  "migratedAt": "2026-12-23T01:54:49Z",
+  "designSha": "1be9366dafbe",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "b1ec5fdfea2b",
+  "sourceProposedSha": "d5008d66a1a1",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fsustainability",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "sustainability/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "sustainability/_meta.json",
+  "driverVersion": "1"
+}

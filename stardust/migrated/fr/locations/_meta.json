@@ -1,0 +1,92 @@
+{
+  "slug": "fr-locations",
+  "type": "locations",
+  "renderBranch": "A'",
+  "template": "locations",
+  "modules": [
+    "candidate-73b2cc0"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "adbebbf2673b",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "empty-source-block",
+      "block": "store-locator",
+      "note": "source document authors the store-locator with empty rows; the source block renders empty (h 0, no map) - replicated: authored empty, block renders nothing (sibling-variance 2026-12-23: section 371->42px)"
+    }
+  ],
+  "metadata": {
+    "title": "Lieux",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Lieux",
+    "url": "https://frescopa.coffee/fr/locations"
+  },
+  "migratedAt": "2026-12-23T02:29:13Z",
+  "designSha": "eb727c395615",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "f887ae91b8b5",
+  "sourceProposedSha": "49584f6493c5",
+  "fidelityTier": "sibling",
+  "archetypeSource": "locations",
+  "archetypeSha": "da598adc8047",
+  "variants": [
+    "store-locator-empty"
+  ],
+  "gatesPassed": [
+    "content-fidelity",
+    "variance-probe"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render (main): 0 red / 0 nothing-lost (jp vs live URL: capture served without charset); gate-all 1440 0% / 360 0% content MISSING 0 HIDDEN 0",
+    "delivery-lint": "FAIL: 1 P0 · 0 P1 · 1 P2 (delivery-lint --path /fr/locations)",
+    "variance-probe": "■ https://frescopa.coffee/fr/locations: 5 delta(s) — variants [store-locator-empty] (loc-variance.log)"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Ffr%2Flocations",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "fr/locations/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "fr/locations/_meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,53 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/machines-360/diff-iter1.png",
+    "json": "stardust/replica/gates/machines-360/pixel-iter1.json",
+    "pct": 0,
+    "alignedPct": 0,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-23T00:01:11.165Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/machines-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/machines-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/machines-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/machines-360/clip-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/machines-360/live-snapshot.json",
+    "capturedAt": "2026-12-23T00:01:09.075Z",
+    "contentHash": "sha256:a616b86ba956d179717f5934df804e6f9a40f8ade8a69009b5bd85e1b7c7bcc0"
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-12-23T00:02:14.237Z"
+}

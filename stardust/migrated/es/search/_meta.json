@@ -1,0 +1,87 @@
+{
+  "slug": "es-search",
+  "type": "empty",
+  "renderBranch": "B",
+  "template": "search",
+  "modules": [],
+  "widgets": [],
+  "slotsFilled": [
+    "section"
+  ],
+  "canonShas": {
+    "header": "236fcc4e5774",
+    "footer": "a60595394cf2",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Buscar",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Buscar",
+    "url": "https://frescopa.coffee/es/search"
+  },
+  "migratedAt": "2026-12-23T03:53:25Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "fedd1cc11c7b",
+  "sourceProposedSha": "12047542edfb",
+  "fidelityTier": "thin",
+  "archetypeSource": "search",
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance.mjs exit 0 vs https://frescopa.coffee/search (stardust/rollout/units/cluster-empty.variance.json; variance-cluster-empty.log)",
+    "content-count": "content-diff.mjs capture vs render: looks-same 0 / nothing-lost 0 (cd-cluster-empty.log)",
+    "content-fidelity": "source .plain.html = one empty <div>; content encodes the same empty section (search pages: + Title metadata verbatim); 0 red / 0 nothing-lost"
+  },
+  "contentDeviations": [
+    {
+      "kind": "missing-h1",
+      "source": "no <h1> (source .plain.html is one empty <div>)",
+      "target": "no <h1>; delivery-lint P0 h1 accepted",
+      "reason": "source parity: the source page has no h1; never fabricated"
+    }
+  ],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fes%2Fsearch",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "es/search/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "es/search/_meta.json",
+  "driverVersion": "1",
+  "contentGap": "source body is empty: .plain.html is one empty <div> and main renders empty after settling (dynamic-features row 12 class); migrated as captured, no fabricated copy"
+}

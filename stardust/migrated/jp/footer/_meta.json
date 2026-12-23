@@ -1,0 +1,90 @@
+{
+  "slug": "jp-footer",
+  "type": "chrome",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "589e797268f9",
+    "footer": "a60595394cf2",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "フッター",
+    "description": "利用規約 | プライバシーポリシー | Cookieに関する通知 |ダイバーシティ&amp;インクルージョン | 社会的責任 | サイトマップ",
+    "canonical": null,
+    "lang": "ja"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "フッター",
+    "description": "利用規約 | プライバシーポリシー | Cookieに関する通知 |ダイバーシティ&amp;インクルージョン | 社会的責任 | サイトマップ",
+    "url": "https://frescopa.coffee/jp/footer"
+  },
+  "migratedAt": "2026-12-23T04:24:11Z",
+  "designSha": "34d96c48f1ce",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "48fcc37ddea5",
+  "sourceProposedSha": "f33a2fb7b821",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-count",
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-count": "content-diff.mjs capture vs render: looks-same 0 / nothing-lost 0 (stardust/.work/cluster-chrome/cd-cluster-chrome.log)",
+    "content-fidelity": "deployed in foundation unit (ledger-foundation.json); served .plain.html (aem.page = aem.live) vs source .plain.html: text, images, icons identical; hrefs identical except .html suffix localized (stardust/.work/cluster-chrome/verify.log)"
+  },
+  "contentDeviations": [
+    {
+      "kind": "missing-h1",
+      "source": "no <h1> (source chrome document; h6 headings only)",
+      "target": "no <h1>; source parity",
+      "reason": "source parity: the source document has no h1; never fabricated"
+    }
+  ],
+  "assetsBundled": 1,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fjp%2Ffooter",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "jp/footer/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "jp/footer/_meta.json",
+  "driverVersion": "1"
+}

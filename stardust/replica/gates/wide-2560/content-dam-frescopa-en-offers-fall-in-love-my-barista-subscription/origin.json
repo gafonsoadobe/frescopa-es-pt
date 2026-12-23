@@ -1,0 +1,21 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://frescopa.coffee/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+    "capturedAt": "2026-12-23T05:31:26.240Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "at": "2026-12-23T05:31:48.698Z"
+}

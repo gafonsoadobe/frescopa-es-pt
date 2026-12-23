@@ -1,0 +1,26 @@
+/* article — values from the gated coffee prototype (.article) and the source article.css. */
+.article .article-content {
+  display: flex;
+  gap: 120px;
+  margin-bottom: 40px;
+  padding: 50px 250px;
+  border-radius: var(--radius-card);
+  background: var(--c-brand);
+  text-align: center;
+}
+
+.article .headline {
+  color: #fff;
+}
+
+.article .detail {
+  margin: 9px 0 28.125px;
+  color: #fff;
+}
+
+/* R-02: the fixed 250px side padding overflows the viewport below ~800px on the source;
+   the section holding the article clips its own overflow at the viewport edge, as the
+   prototype's catalog section does (no size, wrap or position change). */
+main > .section:has(> .article-wrapper) {
+  overflow-x: clip;
+}

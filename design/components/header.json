@@ -1,0 +1,90 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Fixed white bar with the brand announcement strip (from 900px), logo, inline links and tools; below 900px a hamburger drawer."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "bar",
+      "selector": ".site-header-bar",
+      "description": "Fixed chrome surface holding both tiers."
+    },
+    {
+      "part": "announce",
+      "selector": ".announce .announce-inner",
+      "description": "Brand-red strip; the authored first /nav section (offer line, call to action)."
+    },
+    {
+      "part": "hamburger",
+      "selector": ".nav-hamburger",
+      "description": "Drawer toggle below 900px (aria-expanded on nav)."
+    },
+    {
+      "part": "brand",
+      "selector": ".nav-brand",
+      "description": "Authored logo link (icon frescopa_logo), second /nav section."
+    },
+    {
+      "part": "links",
+      "selector": ".nav-sections li",
+      "repeats": true,
+      "description": "Authored top-level links, third /nav section."
+    },
+    {
+      "part": "tools",
+      "selector": ".nav-tools",
+      "description": "Cart, search panel, account panel and sign-in link (code-generated UI; authored fourth /nav section items are appended first)."
+    },
+    {
+      "part": "search-panel",
+      "selector": "#nav-search-panel",
+      "description": "Search form, opened by the search tool (class nav-tools-panel--show)."
+    },
+    {
+      "part": "account-panel",
+      "selector": "#nav-account-panel",
+      "description": "Sign-in form, opened by the account tool."
+    }
+  ],
+  "properties": [
+    {
+      "name": "announcement",
+      "type": "richtext",
+      "part": "announce",
+      "description": "Section 1 of /nav: one or more short paragraphs (offer line, call to action)."
+    },
+    {
+      "name": "logo",
+      "type": "link",
+      "required": true,
+      "part": "brand",
+      "description": "Section 2 of /nav: a link to the locale home wrapping the :frescopa_logo: icon."
+    },
+    {
+      "name": "links",
+      "type": "list",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "One top-level nav link (text + href)."
+        }
+      ],
+      "required": true,
+      "part": "links",
+      "description": "Section 3 of /nav: a bulleted list of links."
+    },
+    {
+      "name": "tools",
+      "type": "richtext",
+      "part": "tools",
+      "description": "Section 4 of /nav: optional extra tool links; normally empty (it carries the page metadata)."
+    }
+  ]
+}

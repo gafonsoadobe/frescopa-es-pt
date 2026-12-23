@@ -1,0 +1,358 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-22T23:51:05.868Z",
+  "url": "https://frescopa.coffee/coffee",
+  "width": 1440,
+  "main": "main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://frescopa.coffee/coffee",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 2697,
+  "scrollWidth": 1440,
+  "root": "main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "roboto, roboto-fallback",
+    "n": 31
+   },
+   {
+    "stack": "Roboto, sans-serif",
+    "n": 15
+   },
+   {
+    "stack": "Baskerville, serif",
+    "n": 10
+   },
+   {
+    "stack": "roboto, sans-serif",
+    "n": 6
+   },
+   {
+    "stack": "roboto-condensed, roboto-condensed-fallback, sans-serif",
+    "n": 6
+   }
+  ],
+  "loadedFaces": [
+   "roboto-condensed 700 normal",
+   "roboto 700 normal",
+   "roboto 500 normal",
+   "roboto 400 normal"
+  ],
+  "textStyles": [
+   {
+    "key": "13/20 300 roboto",
+    "fontSize": 13,
+    "lineHeight": 20,
+    "fontWeight": "300",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 23,
+    "roles": {
+     "li": 16,
+     "link": 7
+    },
+    "sample": "Espresso Machines"
+   },
+   {
+    "key": "15/24 500 roboto",
+    "fontSize": 15,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 12,
+    "roles": {
+     "link": 6,
+     "h6": 6
+    },
+    "sample": "Coffee"
+   },
+   {
+    "key": "32/42 300 Baskerville",
+    "fontSize": 32,
+    "lineHeight": 42,
+    "fontWeight": "300",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "House Blend - Dark Roast"
+   },
+   {
+    "key": "20/24 400 roboto-condensed",
+    "fontSize": 20,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "roboto-condensed",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "span": 6
+    },
+    "sample": "$14.99"
+   },
+   {
+    "key": "18/24 300 Roboto",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "300",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 6,
+    "roles": {
+     "link": 6
+    },
+    "sample": "A bold blend of Arabica and Robusta beans, offering a deep taste with notes of …"
+   },
+   {
+    "key": "13/24 400 Roboto",
+    "fontSize": 13,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "p": 4,
+     "link": 1
+    },
+    "sample": "Smiles one cup at a time."
+   },
+   {
+    "key": "36/42 400 Baskerville",
+    "fontSize": 36,
+    "lineHeight": 42,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Bagged Coffee"
+   },
+   {
+    "key": "12/24 500 Roboto uppercase",
+    "fontSize": 12,
+    "lineHeight": 24,
+    "fontWeight": "500",
+    "fontFamily": "Roboto",
+    "textTransform": "uppercase",
+    "n": 2,
+    "roles": {
+     "p": 2
+    },
+    "sample": "FREE SHIPPING FROM $35 & FREE COFFEE SAMPLES with code Frescopa."
+   },
+   {
+    "key": "56/56 400 Baskerville",
+    "fontSize": 56,
+    "lineHeight": 56,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h3": 1
+    },
+    "sample": "Frescopa Coffee"
+   },
+   {
+    "key": "32/32 400 Baskerville",
+    "fontSize": 32,
+    "lineHeight": 32,
+    "fontWeight": "400",
+    "fontFamily": "Baskerville",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h4": 1
+    },
+    "sample": "The Magic of Espresso"
+   },
+   {
+    "key": "18/24 400 Roboto",
+    "fontSize": 18,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "Roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "Espresso is the foundation of many popular coffee drinks! This article explores…"
+   },
+   {
+    "key": "14/20 500 roboto",
+    "fontSize": 14,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Sign in"
+   },
+   {
+    "key": "12/16 700 Roboto uppercase",
+    "fontSize": 12,
+    "lineHeight": 16,
+    "fontWeight": "700",
+    "fontFamily": "Roboto",
+    "textTransform": "uppercase",
+    "n": 1,
+    "roles": {
+     "div": 1
+    },
+    "sample": "THERE'S NOTHING QUITE LIKE"
+   },
+   {
+    "key": "0/24 400 roboto",
+    "fontSize": 0,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "roboto",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "button": 1
+    },
+    "sample": "Search"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(88, 24, 29)",
+    "n": 60
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 6
+   },
+   {
+    "color": "rgb(43, 43, 43)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 40,
+   "right": 40,
+   "content": 1360,
+   "leftCommon": {
+    "x": 80,
+    "n": 6
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":70,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header.header-wrapper","firstText":"FREE SHIPPING FROM $35 & FREE COFFEE SAMPLES with code Fres…"},
+  {"i":1,"region":"main","y":140,"h":200,"background":"rgb(163, 53, 50)","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.teaser-container","firstText":"THERE'S NOTHING QUITE LIKE"},
+  {"i":2,"region":"main","y":380,"h":1918,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.section.product-list-page-custom-container","firstText":"Bagged Coffee"},
+  {"i":3,"region":"footer","y":2338,"h":359,"background":"rgb(244, 233, 220)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer.footer-wrapper","firstText":"Fréscopa Coffee & Tea"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"text","tag":"p","role":null,"text":"FREE SHIPPING FROM $35 & FREE COFFEE SAMPLES with code Frescopa.","x":40,"y":0,"w":482,"h":38,"fontFamily":"Roboto","fontSize":12,"lineHeight":24,"fontWeight":"500","letterSpacing":0.96,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"text","tag":"p","role":null,"text":"SHOP NOW","x":1330,"y":0,"w":70,"h":38,"fontFamily":"Roboto","fontSize":12,"lineHeight":24,"fontWeight":"500","letterSpacing":0.96,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"link","text":"","x":40,"y":54,"w":128,"h":35,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Coffee","x":204,"y":64,"w":49,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Tea","x":289,"y":64,"w":26,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/tea","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Machines","x":351,"y":64,"w":70,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/machines","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Accessories","x":457,"y":64,"w":89,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/accessories","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Locations","x":582,"y":64,"w":71,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/locations","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Sustainability","x":690,"y":64,"w":99,"h":18,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/sustainability","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"Cart","x":1177,"y":53,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/cart.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"button","role":"button","text":"","x":1233,"y":53,"w":40,"h":40,"bg":true,"fit":"auto","src":"https://frescopa.coffee/icons/search.svg","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"button","role":"button","text":"Search","x":1233,"y":53,"w":40,"h":40,"fontFamily":"roboto","fontSize":0,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(43, 43, 43)","lines":0,"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"button","text":"My Account","x":1297,"y":61,"w":25,"h":25,"fit":"fill","shape":{"pos":"50% 50%"},"scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Sign in","x":1353,"y":63,"w":47,"h":20,"fontFamily":"roboto","fontSize":14,"lineHeight":20,"fontWeight":"500","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(43, 43, 43)","lines":1,"href":"/login?redirect=%2Fcoffee","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"image","tag":"picture","role":null,"text":"Three cups","x":40,"y":140,"w":1360,"h":200,"fit":"cover","shape":{"pos":"50% 50%","r":"12px","by":[1360,200]},"natural":[1360,480],"src":"https://frescopa.coffee/media_1cb3a5f2787ba7d54b55f0471c2cfe3603e6411a0.png?width=2000&format=webply&optimize=medium"},
+  {"section":1,"region":"main","kind":"text","tag":"div","role":null,"text":"THERE'S NOTHING QUITE LIKE","x":127,"y":214,"w":540,"h":16,"fontFamily":"Roboto","fontSize":12,"lineHeight":16,"fontWeight":"700","letterSpacing":0.96,"textTransform":"uppercase","textAlign":"left","color":"rgb(255, 255, 255)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Frescopa Coffee","x":127,"y":230,"w":540,"h":56,"fontFamily":"Baskerville","fontSize":56,"lineHeight":56,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Bagged Coffee","x":40,"y":380,"w":1360,"h":42,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"House Blend - Dark Roast","x":133,"y":482,"w":315,"h":378,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1024,1024],"src":"https://delivery-p149891-e1546482.adobeaemcloud.com/adobe/assets/urn:aaid:aem:5f861728-7e97-4513-ab01-d6d174f244d6","href":"/products/hbdr212/hbdr212"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"House Blend - Dark Roast","x":80,"y":880,"w":338,"h":42,"fontFamily":"Baskerville","fontSize":32,"lineHeight":42,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/products/hbdr212/hbdr212"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"A bold blend of Arabica and Robusta beans, offering a deep taste with notes of …","x":80,"y":934,"w":340,"h":96,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":4,"href":"/products/hbdr212/hbdr212"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$14.99","x":80,"y":1038,"w":63,"h":24,"fontFamily":"roboto-condensed","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"House Blend - Expresso","x":573,"y":482,"w":315,"h":378,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1024,1024],"src":"https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:dbeb9144-875c-4965-8af5-36c96c436c28","href":"/products/hbex213/hbex213"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"House Blend - Expresso","x":520,"y":880,"w":310,"h":42,"fontFamily":"Baskerville","fontSize":32,"lineHeight":42,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/products/hbex213/hbex213"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"A rich and full-bodied coffee experience with notes of dark chocolate, caramel,…","x":520,"y":934,"w":340,"h":96,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":4,"href":"/products/hbex213/hbex213"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$14.99","x":520,"y":1038,"w":63,"h":24,"fontFamily":"roboto-condensed","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"House Blend - Medium Roast","x":1013,"y":482,"w":315,"h":378,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1024,1024],"src":"https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:d6363ad1-7b18-4bf6-859c-899108e7fe5e","href":"/products/hbmr211/hbmr211"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"House Blend - Medium Roast","x":960,"y":880,"w":382,"h":42,"fontFamily":"Baskerville","fontSize":32,"lineHeight":42,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/products/hbmr211/hbmr211"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"A smooth and bold notes of caramel, toasted nuts, and fruitiness, ensuring a fl…","x":960,"y":934,"w":340,"h":72,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3,"href":"/products/hbmr211/hbmr211"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$14.99","x":960,"y":1014,"w":63,"h":24,"fontFamily":"roboto-condensed","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":40,"y":1136,"w":1360,"h":182,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2000,267],"src":"https://s7d1.scene7.com/is/image/SummitProd/TimeSensitiveOffer?wid=2000&hei=2000&qlt=100&fit=constrain"},
+  {"section":2,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Coffee Pods","x":40,"y":1346,"w":1360,"h":42,"fontFamily":"Baskerville","fontSize":36,"lineHeight":42,"fontWeight":"400","letterSpacing":1.44,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Morning Muse - Light Roast","x":133,"y":1448,"w":315,"h":378,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1024,578],"src":"https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da","href":"/products/pod311/pod311"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Morning Muse - Light Roast","x":80,"y":1846,"w":368,"h":42,"fontFamily":"Baskerville","fontSize":32,"lineHeight":42,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/products/pod311/pod311"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"A Colombian roast with caramel, chocolate, and cherry flavor.","x":80,"y":1900,"w":340,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2,"href":"/products/pod311/pod311"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$3.99","x":80,"y":1956,"w":51,"h":24,"fontFamily":"roboto-condensed","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Midnight Oil - Dark Roast","x":573,"y":1448,"w":315,"h":378,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1024,578],"src":"https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da","href":"/products/pod341/pod341"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Midnight Oil - Dark Roast","x":520,"y":1846,"w":340,"h":42,"fontFamily":"Baskerville","fontSize":32,"lineHeight":42,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/products/pod341/pod341"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"A rich blend of Robusta beans with candied hazelnut and chocolate flavor.","x":520,"y":1900,"w":340,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2,"href":"/products/pod341/pod341"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$3.99","x":520,"y":1956,"w":51,"h":24,"fontFamily":"roboto-condensed","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"image","tag":"picture","role":"link","text":"Afternoon Delight","x":1013,"y":1448,"w":315,"h":378,"fit":"contain","shape":{"pos":"50% 50%"},"natural":[1024,578],"src":"https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:0eff15fc-5599-4b47-8b52-cd1a788bc2da","href":"/products/pod351/pod351"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Afternoon Delight","x":960,"y":1846,"w":236,"h":42,"fontFamily":"Baskerville","fontSize":32,"lineHeight":42,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/products/pod351/pod351"},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"100% Arabica beans with French vanilla and caramel flavor.","x":960,"y":1900,"w":340,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"300","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":2,"href":"/products/pod351/pod351"},
+  {"section":2,"region":"main","kind":"text","tag":"span","role":null,"text":"$3.99","x":960,"y":1956,"w":51,"h":24,"fontFamily":"roboto-condensed","fontSize":20,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"h4","role":"h4","text":"The Magic of Espresso","x":290,"y":2130,"w":860,"h":32,"fontFamily":"Baskerville","fontSize":32,"lineHeight":32,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1},
+  {"section":2,"region":"main","kind":"text","tag":"p","role":null,"text":"Espresso is the foundation of many popular coffee drinks! This article explores…","x":290,"y":2172,"w":860,"h":48,"fontFamily":"Roboto","fontSize":18,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":2},
+  {"section":3,"region":"footer","kind":"image","tag":"img","role":"link","text":"","x":40,"y":2378,"w":200,"h":54,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1391,378],"src":"https://frescopa.coffee/icons/frescopa_logo.svg","href":"/"},
+  {"section":3,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Fréscopa Coffee & Tea","x":40,"y":2440,"w":200,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Smiles one cup at a time.","x":40,"y":2468,"w":200,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"3900 Adobe Way, Lehi, UT 84043 info@frescopa.coffee (385) 345-0000","x":40,"y":2502,"w":200,"h":72,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":3},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"info@frescopa.coffee","x":40,"y":2530,"w":136,"h":15,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"mailto:info@frescopa.coffee"},
+  {"section":3,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Machines","x":504,"y":2390,"w":149,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Espresso Machines","x":504,"y":2421,"w":149,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Major","x":504,"y":2451,"w":149,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Minor","x":504,"y":2481,"w":149,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Autodrip Coffee Makers","x":504,"y":2511,"w":149,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Coffee Grinders","x":504,"y":2541,"w":149,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Coffee","x":734,"y":2390,"w":112,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Bagged Coffee","x":734,"y":2423,"w":92,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Coffee Pods","x":734,"y":2453,"w":77,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/coffee"},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Find a Retailer","x":734,"y":2481,"w":112,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Fréscopa Affiliate","x":734,"y":2511,"w":112,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Tea","x":926,"y":2390,"w":70,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Loose Leaf","x":926,"y":2421,"w":70,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Pods","x":926,"y":2451,"w":70,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Bundles","x":926,"y":2481,"w":70,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"Accessories","x":1075,"y":2390,"w":119,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Replacement Parts","x":1075,"y":2421,"w":119,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Cups & Mugs","x":1075,"y":2451,"w":119,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Travel Mugs","x":1075,"y":2481,"w":119,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Kettles & Carafs","x":1075,"y":2511,"w":119,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Carafs","x":1075,"y":2541,"w":119,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"h6","role":"h6","text":"About Fréscopa","x":1275,"y":2390,"w":125,"h":24,"fontFamily":"roboto","fontSize":15,"lineHeight":24,"fontWeight":"500","letterSpacing":0.6,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"About Us","x":1275,"y":2423,"w":57,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/about-us"},
+  {"section":3,"region":"footer","kind":"text","tag":"li","role":null,"text":"Support","x":1275,"y":2451,"w":125,"h":20,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.56,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Find a Retailer","x":1275,"y":2483,"w":90,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/locations"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Fréscopa Enterprise","x":1275,"y":2513,"w":125,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/business.html"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sustainability","x":1275,"y":2543,"w":85,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/sustainability"},
+  {"section":3,"region":"footer","kind":"control","tag":"a","role":"link","text":"Blog","x":1275,"y":2573,"w":28,"h":15,"fontFamily":"roboto","fontSize":13,"lineHeight":20,"fontWeight":"300","letterSpacing":0.52,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1,"href":"/blog"},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"© Fréscopa, Inc. All rights reserved.","x":40,"y":2653,"w":204,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1},
+  {"section":3,"region":"footer","kind":"text","tag":"p","role":null,"text":"Terms of Use | Privacy Policy | Cookie Notice | Diversity & Inclusion | Social …","x":799,"y":2653,"w":601,"h":24,"fontFamily":"Roboto","fontSize":13,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(88, 24, 29)","lines":1}
+ ]
+}

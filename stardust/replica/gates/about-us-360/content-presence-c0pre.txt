@@ -1,0 +1,15 @@
+[live-session] waiting to pace live navigations to main--d83ff13f--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 100 ms
+content-presence @ 360px (chrome) — origin https://frescopa.coffee/about-us (docH 2917, 56 items, HTTP 200) vs served https://main--d83ff13f--aemcoder.aem.page/about-us (docH 2917, 58 items, HTTP 200)
+origin side: the live snapshot stardust/replica/gates/about-us-360/live-snapshot.json (frozen 2026-12-23T01:28:25.709Z) — no live navigation
+scope: main vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 1 | about us | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 2 | our story | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 3 | what we do | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 4 | why frescopa? | 0/0 | 0/0 | 3/3 | 0/0 | - |
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: none — every visible origin heading and link is visible on the served page
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/about-us-360/content-presence-c0pre.json

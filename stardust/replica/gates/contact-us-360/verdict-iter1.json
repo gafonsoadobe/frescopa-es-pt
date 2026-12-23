@@ -1,0 +1,53 @@
+{
+  "round": "iter1",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/contact-us-360/diff-iter1.png",
+    "json": "stardust/replica/gates/contact-us-360/pixel-iter1.json",
+    "pct": 0,
+    "alignedPct": 0,
+    "alignedUsed": false,
+    "totalShift": 0,
+    "steps": [],
+    "offsetBound": null,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-23T00:43:33.367Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/contact-us-360/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/contact-us-360/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 2,
+      "evidence": "stardust/replica/gates/contact-us-360/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/contact-us-360/clip-iter1.txt"
+    }
+  },
+  "liveSide": {
+    "source": "snapshot",
+    "file": "stardust/replica/gates/contact-us-360/live-snapshot.json",
+    "capturedAt": "2026-12-23T00:43:31.563Z",
+    "contentHash": "sha256:2ecf4cfe878f32d1220a721b0f8885a721b857dbaa5bd942c1abdbb3df73bd7e"
+  },
+  "structural": 1,
+  "nothingLost": 0,
+  "at": "2026-12-23T00:44:31.198Z"
+}

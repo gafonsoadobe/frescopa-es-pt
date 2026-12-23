@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-23T01:09:10.226Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-23T01:12:32.946Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "accept-residual",
+          "reason": "only red is the invisible sign-in lock-icon pairing (content-diff-iter2.txt: MISSING ICON [header] 0x0 empty icon box in the hidden account panel); chrome-parity EXTRA 'Sign in' is the off-viewport desktop sign-in link accepted on locations; pixel 0.17% (pixel-iter2.json), dh 0, Clipped 0 (4 horizontal advisories = the source's own teaser text x-cut, identical on live), overflow ok",
+          "at": "2026-12-23T01:12:42.943Z",
+          "counted": 2
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-23T02-53-43-843Z",
+          "at": "2026-12-23T02:54:44.278Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-23T02-56-59-832Z",
+          "at": "2026-12-23T02:57:59.743Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-23T03-13-35-461Z",
+          "at": "2026-12-23T03:14:42.499Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-23T05-09-24-382Z",
+          "at": "2026-12-23T05:27:10.963Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

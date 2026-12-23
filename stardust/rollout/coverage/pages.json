@@ -1,0 +1,4194 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-23T01:55:33.819Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-23T06:46:13.576Z",
+  "pages": [
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "title": "About Us",
+      "templateId": "about-us",
+      "source": {
+        "migratedHtml": "stardust/migrated/about-us/index.html",
+        "metaJson": "stardust/migrated/about-us/_meta.json",
+        "sourceHash": "sha256:ddf266dcec7a9e22c36a746007c298a5b816b2e45879083c24eee27ac27d2663",
+        "sourceUrl": "https://frescopa.coffee/about-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/about-us",
+        "deployedAt": "2026-12-23T06:39:19.843Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "accessories",
+      "path": "/accessories",
+      "title": "Accessories",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:59cfc045609e919dc27356fa6424cdb151d2c497952fa4fc7b27552156ab4588",
+        "currentStatePath": "stardust/current/pages/accessories.json",
+        "sourceUrl": "https://frescopa.coffee/accessories"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/accessories",
+        "deployedAt": "2026-12-23T06:39:19.896Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "business",
+      "path": "/business",
+      "title": "Business",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0ed1e5627ca049f3ebdf9d442b1081545b7ac6d39946b181baca83e1b1ea973d",
+        "currentStatePath": "stardust/current/pages/business.json",
+        "sourceUrl": "https://frescopa.coffee/business"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/business",
+        "deployedAt": "2026-12-23T06:39:19.944Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "coffee",
+      "path": "/coffee",
+      "title": "Frescopa Coffee",
+      "templateId": "coffee",
+      "source": {
+        "migratedHtml": "stardust/migrated/coffee/index.html",
+        "metaJson": "stardust/migrated/coffee/_meta.json",
+        "sourceHash": "sha256:d7e190bdabe7bca0e2066e731ca0842c3cd2e0428d392c0feb798986b3805440",
+        "sourceUrl": "https://frescopa.coffee/coffee"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/coffee",
+        "deployedAt": "2026-12-23T06:39:19.997Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.02,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "contact-us",
+      "path": "/contact-us",
+      "title": "Contact Us - Frescopa",
+      "templateId": "contact-us",
+      "source": {
+        "migratedHtml": "stardust/migrated/contact-us/index.html",
+        "metaJson": "stardust/migrated/contact-us/_meta.json",
+        "sourceHash": "sha256:c32d766a99d2811150aadf01fcca8e093377fee28030073e7d6d7ffcad0d7cd8",
+        "sourceUrl": "https://frescopa.coffee/contact-us"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-d00b398"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/contact-us",
+        "deployedAt": "2026-12-23T06:39:20.045Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.06,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "path": "/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+      "title": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8f604956dd39d8cc60792e967e06ffab1c506d1e6ea756c50d369c6e82f46932",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+        "deployedAt": "2026-12-23T06:39:20.092Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-1-cup",
+      "path": "/content/dam/frescopa/en/quiz/1-cup",
+      "title": "content-dam-frescopa-en-quiz-1-cup",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0f01a0736f5485fb87885cadefea51aefe7ef472ba9f2bbc77892122a85ec9b7",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-1-cup.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/1-cup"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/1-cup",
+        "deployedAt": "2026-12-23T06:39:20.141Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-2-cups",
+      "path": "/content/dam/frescopa/en/quiz/2-cups",
+      "title": "content-dam-frescopa-en-quiz-2-cups",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:16183becdc6565940daaad760711af5023a14fe8d753b192725170e9296c364b",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-2-cups.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/2-cups"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/2-cups",
+        "deployedAt": "2026-12-23T06:39:20.196Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+      "path": "/content/dam/frescopa/en/quiz/3-4-cups",
+      "title": "content-dam-frescopa-en-quiz-3-4-cups",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:42c3aa0589a3df8b2c4ac0ff8288b29784bf9d47f810df51d07fc8f9c09be835",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-3-4-cups.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/3-4-cups"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/3-4-cups",
+        "deployedAt": "2026-12-23T06:39:20.245Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-5-cups",
+      "path": "/content/dam/frescopa/en/quiz/5-cups",
+      "title": "content-dam-frescopa-en-quiz-5-cups",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1f0d3c894b05998981ff737f1df284e4e0b47f82f5dbe512908a4b527357e6b1",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-5-cups.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/5-cups"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/5-cups",
+        "deployedAt": "2026-12-23T06:39:20.296Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-beach",
+      "path": "/content/dam/frescopa/en/quiz/beach",
+      "title": "content-dam-frescopa-en-quiz-beach",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:72d861a8fdc63de248d9eb2a7127da49ed851210dda93338269109642150e080",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-beach.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/beach"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/beach",
+        "deployedAt": "2026-12-23T06:39:20.345Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-cabin",
+      "path": "/content/dam/frescopa/en/quiz/cabin",
+      "title": "content-dam-frescopa-en-quiz-cabin",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:de56af8927194a28489e399a6aa1973315d2d594b0eb882a4d5f9b0f14ca718a",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-cabin.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/cabin"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/cabin",
+        "deployedAt": "2026-12-23T06:39:20.390Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+      "path": "/content/dam/frescopa/en/quiz/coffee-profile",
+      "title": "content-dam-frescopa-en-quiz-coffee-profile",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dabcf0e035173344bde578c3fe0cdeba60bf83847c2a66ffb809af6454c5363f",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-coffee-profile.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/coffee-profile"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/coffee-profile",
+        "deployedAt": "2026-12-23T06:39:20.437Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-feel-type",
+      "path": "/content/dam/frescopa/en/quiz/feel-type",
+      "title": "content-dam-frescopa-en-quiz-feel-type",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:06a3f68db447c63c4e749b03eab79f9665045a7dd003ae3e67754efa39504852",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-feel-type.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/feel-type"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/feel-type",
+        "deployedAt": "2026-12-23T06:39:20.487Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+      "path": "/content/dam/frescopa/en/quiz/flavour-profile",
+      "title": "content-dam-frescopa-en-quiz-flavour-profile",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3b537ee02df29bd4e0dfd0766dec77087e522b01b027738c72be0ba1d59e9b07",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-flavour-profile.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-profile"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/flavour-profile",
+        "deployedAt": "2026-12-23T06:39:20.535Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-type",
+      "path": "/content/dam/frescopa/en/quiz/flavour-type",
+      "title": "content-dam-frescopa-en-quiz-flavour-type",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f7b6f745763bca772b138dac7bee97b18e48d3df7488e96ac138e54f029b958c",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-flavour-type.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/flavour-type"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/flavour-type",
+        "deployedAt": "2026-12-23T06:39:20.585Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-roast-type",
+      "path": "/content/dam/frescopa/en/quiz/roast-type",
+      "title": "content-dam-frescopa-en-quiz-roast-type",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:df16d72a603908aaceffc8667d9ef9ac9e0a1a0066bc8cf0e6a7fc4cb38fefde",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-roast-type.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/roast-type"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/roast-type",
+        "deployedAt": "2026-12-23T06:39:20.644Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-taste-type",
+      "path": "/content/dam/frescopa/en/quiz/taste-type",
+      "title": "content-dam-frescopa-en-quiz-taste-type",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d19ad91305462c222de613cede0ddc706e71074e841443b9cefdba2da3f5390e",
+        "currentStatePath": "stardust/current/pages/content-dam-frescopa-en-quiz-taste-type.json",
+        "sourceUrl": "https://frescopa.coffee/content/dam/frescopa/en/quiz/taste-type"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/dam/frescopa/en/quiz/taste-type",
+        "deployedAt": "2026-12-23T06:39:20.701Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-forms-af-frescopa-enquire",
+      "path": "/content/forms/af/frescopa/enquire",
+      "title": "enquire",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:64fe02c4bd756c9d4c537f812bc171f10b442e5a8efbf2dbb00c9ab63ae6ac5a",
+        "currentStatePath": "stardust/current/pages/content-forms-af-frescopa-enquire.json",
+        "sourceUrl": "https://frescopa.coffee/content/forms/af/frescopa/enquire"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/forms/af/frescopa/enquire",
+        "deployedAt": "2026-12-23T06:46:13.576Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "content-frescopa-es",
+      "path": "/content/frescopa/es/",
+      "title": "Frescopa - Café, Té y Accesorios",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:08671d3866ae199c19f6b8f4df1985945d6dd3669f16670c43035f1da5c232be",
+        "currentStatePath": "stardust/current/pages/content-frescopa-es.json",
+        "sourceUrl": "https://frescopa.coffee/content/frescopa/es/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/content/frescopa/es/",
+        "deployedAt": "2026-12-23T06:39:20.808Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.46,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en",
+      "path": "/en/",
+      "title": "Frescopa - Coffee, Tea & Accessories",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3501b1708c546e977796c642739f34f97e44a606551513c0f54788d0c6cbeda9",
+        "currentStatePath": "stardust/current/pages/en.json",
+        "sourceUrl": "https://frescopa.coffee/en/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/",
+        "deployedAt": "2026-12-23T06:39:20.861Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.37,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-coffee",
+      "path": "/en/coffee",
+      "title": "Frescopa Coffee",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:daa9fa030ab663e5cee516f39977d119a97c6d70b7fa0932a096754ac49f4409",
+        "currentStatePath": "stardust/current/pages/en-coffee.json",
+        "sourceUrl": "https://frescopa.coffee/en/coffee"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/coffee",
+        "deployedAt": "2026-12-23T06:39:20.907Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-drafts-jalagari-machines",
+      "path": "/en/drafts/jalagari/machines",
+      "title": "Machines",
+      "templateId": "machines",
+      "representative": "machines",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:553d36ea43c00aac20d5a70fcfcb34712677656bf2b52def976377e4dc14f477",
+        "currentStatePath": "stardust/current/pages/en-drafts-jalagari-machines.json",
+        "sourceUrl": "https://frescopa.coffee/en/drafts/jalagari/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/machines",
+        "deployedAt": "2026-12-23T06:39:20.959Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 7.83,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-drafts-jalagari-signup",
+      "path": "/en/drafts/jalagari/signup",
+      "title": "signup",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e0a751e40d679c659a86984326a53fb427daa8cce551fd61fa69b1b61026628f",
+        "currentStatePath": "stardust/current/pages/en-drafts-jalagari-signup.json",
+        "sourceUrl": "https://frescopa.coffee/en/drafts/jalagari/signup"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/signup",
+        "deployedAt": "2026-12-23T06:39:21.015Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-drafts-jalagari-signup1",
+      "path": "/en/drafts/jalagari/signup1",
+      "title": "Frescopa - Coffee, Tea & Accessories",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f1830cf9a9167b8f33e964dd1dc34da9ab2cc8329300038af27f0778f046c747",
+        "currentStatePath": "stardust/current/pages/en-drafts-jalagari-signup1.json",
+        "sourceUrl": "https://frescopa.coffee/en/drafts/jalagari/signup1"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/drafts/jalagari/signup1",
+        "deployedAt": "2026-12-23T06:39:21.070Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.29,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-locations",
+      "path": "/en/locations",
+      "title": "Locations",
+      "templateId": "locations",
+      "representative": "locations",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e8ffedd931c9a4e496e8fa59bc5968468b2833a0d98f81e1f43898708f072b1d",
+        "currentStatePath": "stardust/current/pages/en-locations.json",
+        "sourceUrl": "https://frescopa.coffee/en/locations"
+      },
+      "blocks": [
+        "candidate-73b2cc0"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/locations",
+        "deployedAt": "2026-12-23T06:39:21.121Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-locations-locationslist",
+      "path": "/en/locations/locationslist",
+      "title": "en-locations-locationslist",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3ec1c273e0e8224eadb872217119e7af1cf8bacc806fddc88adfdc5a8b13a9a6",
+        "currentStatePath": "stardust/current/pages/en-locations-locationslist.json",
+        "sourceUrl": "https://frescopa.coffee/en/locations/locationslist"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/locations/locationslist",
+        "deployedAt": "2026-12-23T06:39:21.172Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-machines",
+      "path": "/en/machines",
+      "title": "Machines",
+      "templateId": "machines",
+      "representative": "machines",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8752fd6a4e0dc16e56e37d9dcbde49357caf7ec2766fbfc8dae98791a440c808",
+        "currentStatePath": "stardust/current/pages/en-machines.json",
+        "sourceUrl": "https://frescopa.coffee/en/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/machines",
+        "deployedAt": "2026-12-23T06:39:21.227Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.34,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-products",
+      "path": "/en/products",
+      "title": "Products",
+      "templateId": "en-products",
+      "source": {
+        "migratedHtml": "stardust/migrated/en/products/index.html",
+        "metaJson": "stardust/migrated/en/products/_meta.json",
+        "sourceHash": "sha256:bdd74a4a55eecc71e19e269eb2adb0dbe65dcf257ae8b348f3abced429694524",
+        "sourceUrl": "https://frescopa.coffee/en/products"
+      },
+      "blocks": [
+        "candidate-c7f7f02"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/products",
+        "deployedAt": "2026-12-23T06:39:21.283Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-subscription",
+      "path": "/en/subscription",
+      "title": "Subscription",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b0f67fc6568b07c24b5b6a39f3e622b1a2e6a4085aedce3912d12450f0a31091",
+        "currentStatePath": "stardust/current/pages/en-subscription.json",
+        "sourceUrl": "https://frescopa.coffee/en/subscription"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/subscription",
+        "deployedAt": "2026-12-23T06:39:21.338Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "en-tea",
+      "path": "/en/tea",
+      "title": "Tea",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b111a0dbcc3f5ec91147dd12c6c855fd8e07e8b98cc8c366fdbdf00f4b450c11",
+        "currentStatePath": "stardust/current/pages/en-tea.json",
+        "sourceUrl": "https://frescopa.coffee/en/tea"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/en/tea",
+        "deployedAt": "2026-12-23T06:39:21.392Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es",
+      "path": "/es/",
+      "title": "Frescopa - Café, Té y Accesorios",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:38bc96faf4b2980526c99d8e069fce6e957f919ad224e4a9a1fb4bb317f6a24a",
+        "currentStatePath": "stardust/current/pages/es.json",
+        "sourceUrl": "https://frescopa.coffee/es/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/",
+        "deployedAt": "2026-12-23T06:39:21.447Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.22,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-accessories",
+      "path": "/es/accessories",
+      "title": "Accesorios",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:870cdce70507ad477f7ca10f64a348f276e894e3b7fa1d3c63092461ee730bf4",
+        "currentStatePath": "stardust/current/pages/es-accessories.json",
+        "sourceUrl": "https://frescopa.coffee/es/accessories"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/accessories",
+        "deployedAt": "2026-12-23T06:39:21.508Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-business",
+      "path": "/es/business",
+      "title": "Negocio",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3ef64b7a7414bdc4672345af95d7b3cb62f997c0bf2737d43a50e90585f59a0c",
+        "currentStatePath": "stardust/current/pages/es-business.json",
+        "sourceUrl": "https://frescopa.coffee/es/business"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/business",
+        "deployedAt": "2026-12-23T06:39:21.567Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-coffee",
+      "path": "/es/coffee",
+      "title": "Café Frescopa",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6ff759d442a22957fecef07715a06ee6a409fc6dd357333fdb4f3796e4965911",
+        "currentStatePath": "stardust/current/pages/es-coffee.json",
+        "sourceUrl": "https://frescopa.coffee/es/coffee"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/coffee",
+        "deployedAt": "2026-12-23T06:39:21.623Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-contact-us",
+      "path": "/es/contact-us",
+      "title": "Contáctanos",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fe517279c726c8b6941d755ebf80565ccd10ae946fd522c116099171f37ae352",
+        "currentStatePath": "stardust/current/pages/es-contact-us.json",
+        "sourceUrl": "https://frescopa.coffee/es/contact-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/contact-us",
+        "deployedAt": "2026-12-23T03:10:08.533Z",
+        "verifiedAt": "2026-12-23T06:38:14.514Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-footer",
+      "path": "/es/footer",
+      "title": "Pie de página",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0101bad34be007ff2dfdf55ec6b787e512fbc6db1fa5da065efa7f185ae74dd5",
+        "currentStatePath": "stardust/current/pages/es-footer.json",
+        "sourceUrl": "https://frescopa.coffee/es/footer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/footer",
+        "deployedAt": "2026-12-23T06:39:21.686Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.08,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-locations",
+      "path": "/es/locations",
+      "title": "Ubicaciones",
+      "templateId": "locations",
+      "representative": "locations",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0ec1f47ea442e57a3cab9bd2941291d0148a760f7352be095fa378dc2b9be095",
+        "currentStatePath": "stardust/current/pages/es-locations.json",
+        "sourceUrl": "https://frescopa.coffee/es/locations"
+      },
+      "blocks": [
+        "candidate-73b2cc0"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/locations",
+        "deployedAt": "2026-12-23T06:39:21.741Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-machines",
+      "path": "/es/machines",
+      "title": "Máquinas",
+      "templateId": "machines",
+      "representative": "machines",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:52393f843b76de0a11dcf97d8e78129f550b51aef930d185d2254a4cbd0d0ffc",
+        "currentStatePath": "stardust/current/pages/es-machines.json",
+        "sourceUrl": "https://frescopa.coffee/es/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/machines",
+        "deployedAt": "2026-12-23T06:39:21.790Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.26,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-nav",
+      "path": "/es/nav",
+      "title": "Encabezado",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cf631c08835ce567a003dac6b300bdb03a205ee65a2fe3b4d0fa4611f6281872",
+        "currentStatePath": "stardust/current/pages/es-nav.json",
+        "sourceUrl": "https://frescopa.coffee/es/nav"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/nav",
+        "deployedAt": "2026-12-23T06:39:21.840Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-placeholders",
+      "path": "/es/placeholders",
+      "title": "es-placeholders",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8a963b050846767a6afaf7a962e5eeb175345baefe3ef420b150495a44bfcfa7",
+        "currentStatePath": "stardust/current/pages/es-placeholders.json",
+        "sourceUrl": "https://frescopa.coffee/es/placeholders"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/placeholders",
+        "deployedAt": "2026-12-23T06:39:21.893Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-products",
+      "path": "/es/products",
+      "title": "Productos",
+      "templateId": "catalog",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7c817a028bcbe775fd4263a9cb09e57fe00e401414c0559db708ffd7484385b1",
+        "currentStatePath": "stardust/current/pages/es-products.json",
+        "sourceUrl": "https://frescopa.coffee/es/products"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/products",
+        "deployedAt": "2026-12-23T06:39:21.952Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-products-default-metadata",
+      "path": "/es/products/default/metadata",
+      "title": "es-products-default-metadata",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7f9627ec4ccd1f4fddd10f254ce56997eb6caa6ea1bfc2aeb3dd1c89f0d14d96",
+        "currentStatePath": "stardust/current/pages/es-products-default-metadata.json",
+        "sourceUrl": "https://frescopa.coffee/es/products/default/metadata"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/products/default/metadata",
+        "deployedAt": "2026-12-23T06:39:22.000Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-quiz",
+      "path": "/es/quiz",
+      "title": "Cuestionario de café",
+      "templateId": "quiz",
+      "representative": "quiz",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0504f3a78c755ddf738b524c56823a08fa6f9ae3798f16ce7658bb395179b4d8",
+        "currentStatePath": "stardust/current/pages/es-quiz.json",
+        "sourceUrl": "https://frescopa.coffee/es/quiz"
+      },
+      "blocks": [
+        "candidate-d501d3e"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/quiz",
+        "deployedAt": "2026-12-23T06:39:22.049Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-search",
+      "path": "/es/search",
+      "title": "Buscar",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:75fca542362aec65109defc591b07195cfed06936a151acac109a996b1d757be",
+        "currentStatePath": "stardust/current/pages/es-search.json",
+        "sourceUrl": "https://frescopa.coffee/es/search"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/search",
+        "deployedAt": "2026-12-23T06:39:22.103Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-signup",
+      "path": "/es/signup",
+      "title": "Frescopa - Café, Té y Accesorios",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e2e13a656b55e9fb85d225675364dd1008baabc8271747ce56fabe13ff79f7f0",
+        "currentStatePath": "stardust/current/pages/es-signup.json",
+        "sourceUrl": "https://frescopa.coffee/es/signup"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/signup",
+        "deployedAt": "2026-12-23T06:39:22.153Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.26,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-subscription",
+      "path": "/es/subscription",
+      "title": "Suscripción",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7044126529ee93ebdc28d24afbce418082ee9dba6f48e6502596e02f118185fd",
+        "currentStatePath": "stardust/current/pages/es-subscription.json",
+        "sourceUrl": "https://frescopa.coffee/es/subscription"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/subscription",
+        "deployedAt": "2026-12-23T06:39:22.201Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-sustainability",
+      "path": "/es/sustainability",
+      "title": "Sostenibilidad",
+      "templateId": "sustainability",
+      "representative": "sustainability",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:47c8db3cdb4a50a5806f5c54160e5f3d30bff5b161ecc4568e0f7024bf78d6e4",
+        "currentStatePath": "stardust/current/pages/es-sustainability.json",
+        "sourceUrl": "https://frescopa.coffee/es/sustainability"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756",
+        "candidate-ffbaf58"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/sustainability",
+        "deployedAt": "2026-12-23T06:39:22.251Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.08,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "es-tea",
+      "path": "/es/tea",
+      "title": "Té",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:6ac9c26f3ab0ea98ee4b3a19b3525f6af515b28a146e930083a40203919789a9",
+        "currentStatePath": "stardust/current/pages/es-tea.json",
+        "sourceUrl": "https://frescopa.coffee/es/tea"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/es/tea",
+        "deployedAt": "2026-12-23T06:39:22.303Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "experiments-value-prop-headline-test-challenger-1",
+      "path": "/experiments/value-prop-headline-test/challenger-1",
+      "title": "Subscription",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e5eb02272e247010e6827c78fc7553b182f1a3ee7a3db7f41812f6058a4d768b",
+        "currentStatePath": "stardust/current/pages/experiments-value-prop-headline-test-challenger-1.json",
+        "sourceUrl": "https://frescopa.coffee/experiments/value-prop-headline-test/challenger-1"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/experiments/value-prop-headline-test/challenger-1",
+        "deployedAt": "2026-12-23T06:39:22.355Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "footer",
+      "path": "/footer",
+      "title": "Footer",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b8a3420a9715bed1aa2a89d3ae302717b0a0a661e2704a2ebdf12ef4fc72261b",
+        "currentStatePath": "stardust/current/pages/footer.json",
+        "sourceUrl": "https://frescopa.coffee/footer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/footer",
+        "deployedAt": "2026-12-23T06:39:22.406Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.06,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr",
+      "path": "/fr/",
+      "title": "Frescopa - Café, thé et accessoires",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:367cfe290d2a044c462e91113f4728301f5a5fb78cc0a1184ccef44040376db9",
+        "currentStatePath": "stardust/current/pages/fr.json",
+        "sourceUrl": "https://frescopa.coffee/fr/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/",
+        "deployedAt": "2026-12-23T06:39:22.457Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.87,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-accessories",
+      "path": "/fr/accessories",
+      "title": "Accessoires",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:115df158ebe67f3c21c055aacc004487a6a10cb75fae0aad24c4e59539a9ac82",
+        "currentStatePath": "stardust/current/pages/fr-accessories.json",
+        "sourceUrl": "https://frescopa.coffee/fr/accessories"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/accessories",
+        "deployedAt": "2026-12-23T06:39:22.503Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-business",
+      "path": "/fr/business",
+      "title": "Affaire",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0bee966dcc122e39a2f2be557ffab50a819098d7496fee3f2d56045bce52d372",
+        "currentStatePath": "stardust/current/pages/fr-business.json",
+        "sourceUrl": "https://frescopa.coffee/fr/business"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/business",
+        "deployedAt": "2026-12-23T06:39:22.551Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-coffee",
+      "path": "/fr/coffee",
+      "title": "Café Frescopa",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7cec85e386381148cc89d677aa6ef5f095a7d0cee96da46d897eb74012d1897f",
+        "currentStatePath": "stardust/current/pages/fr-coffee.json",
+        "sourceUrl": "https://frescopa.coffee/fr/coffee"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/coffee",
+        "deployedAt": "2026-12-23T06:39:22.612Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-contact-us",
+      "path": "/fr/contact-us",
+      "title": "Contactez-nous",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b64b2f6ccb67deedfb0b793809aa4c087837c8092e0153ef3dcc580aa943c6f3",
+        "currentStatePath": "stardust/current/pages/fr-contact-us.json",
+        "sourceUrl": "https://frescopa.coffee/fr/contact-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/contact-us",
+        "deployedAt": "2026-12-23T03:10:08.429Z",
+        "verifiedAt": "2026-12-23T06:38:14.514Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.12,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-footer",
+      "path": "/fr/footer",
+      "title": "Pied de page",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:299e247008d25c89a48c79a1447a158fc23d7bc968a276be7499e9733886c2c9",
+        "currentStatePath": "stardust/current/pages/fr-footer.json",
+        "sourceUrl": "https://frescopa.coffee/fr/footer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/footer",
+        "deployedAt": "2026-12-23T06:39:22.666Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.08,
+          "heightDelta": 54,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-locations",
+      "path": "/fr/locations",
+      "title": "Lieux",
+      "templateId": "locations",
+      "representative": "locations",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:529a8ccfb26cd7da0c1a32d4ff084bd84ea2dd40697edab53215d20d08243c74",
+        "currentStatePath": "stardust/current/pages/fr-locations.json",
+        "sourceUrl": "https://frescopa.coffee/fr/locations"
+      },
+      "blocks": [
+        "candidate-73b2cc0"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/locations",
+        "deployedAt": "2026-12-23T06:39:22.726Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-machines",
+      "path": "/fr/machines",
+      "title": "Machines",
+      "templateId": "machines",
+      "representative": "machines",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3e49c1de46c0170a27799f5c3c61158859ec797d87a94f782e74b7e723b0a5f4",
+        "currentStatePath": "stardust/current/pages/fr-machines.json",
+        "sourceUrl": "https://frescopa.coffee/fr/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/machines",
+        "deployedAt": "2026-12-23T06:39:22.777Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.34,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-nav",
+      "path": "/fr/nav",
+      "title": "En-tête",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8619095378f84644f3566576ce5480dc5080d5069c1432c7b6ad172986fa0a74",
+        "currentStatePath": "stardust/current/pages/fr-nav.json",
+        "sourceUrl": "https://frescopa.coffee/fr/nav"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/nav",
+        "deployedAt": "2026-12-23T06:39:22.828Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-placeholders",
+      "path": "/fr/placeholders",
+      "title": "fr-placeholders",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:52440327a42f9bfd80952d13847eeb815cb673e59af8c6f2dd6885fa0b592ee9",
+        "currentStatePath": "stardust/current/pages/fr-placeholders.json",
+        "sourceUrl": "https://frescopa.coffee/fr/placeholders"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/placeholders",
+        "deployedAt": "2026-12-23T06:39:22.879Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-products",
+      "path": "/fr/products",
+      "title": "Produits",
+      "templateId": "catalog",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9afeafeb64824b72120397639cd2236cf3908bf5e52ccff194b827c20173f0aa",
+        "currentStatePath": "stardust/current/pages/fr-products.json",
+        "sourceUrl": "https://frescopa.coffee/fr/products"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/products",
+        "deployedAt": "2026-12-23T06:39:22.931Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-quiz",
+      "path": "/fr/quiz",
+      "title": "Quiz sur le café",
+      "templateId": "quiz",
+      "representative": "quiz",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c303e80d160d02e859b3d3f51d43cb4c18e5e389f80ca0de35bcbfa0287a55ff",
+        "currentStatePath": "stardust/current/pages/fr-quiz.json",
+        "sourceUrl": "https://frescopa.coffee/fr/quiz"
+      },
+      "blocks": [
+        "candidate-d501d3e"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/quiz",
+        "deployedAt": "2026-12-23T06:39:22.982Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-search",
+      "path": "/fr/search",
+      "title": "Rechercher",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f27e4150f494f4f508edca61086d4cd7a0526b17c9bac63ae23d56b43cf684ee",
+        "currentStatePath": "stardust/current/pages/fr-search.json",
+        "sourceUrl": "https://frescopa.coffee/fr/search"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/search",
+        "deployedAt": "2026-12-23T06:39:23.033Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-signup",
+      "path": "/fr/signup",
+      "title": "Frescopa - Café, thé et accessoires",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b1bf13590a5275047e8c169a716f9db8fc34ba09633a540a8a8e0c8c57f157bf",
+        "currentStatePath": "stardust/current/pages/fr-signup.json",
+        "sourceUrl": "https://frescopa.coffee/fr/signup"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/signup",
+        "deployedAt": "2026-12-23T06:39:23.086Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.24,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-subscription",
+      "path": "/fr/subscription",
+      "title": "Abonnement",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1e9453a0fef8b6fd3b45883fed81f0f6fd6433f9168a6a33a9f57b6ce7794cec",
+        "currentStatePath": "stardust/current/pages/fr-subscription.json",
+        "sourceUrl": "https://frescopa.coffee/fr/subscription"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/subscription",
+        "deployedAt": "2026-12-23T06:39:23.137Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-sustainability",
+      "path": "/fr/sustainability",
+      "title": "Durabilité",
+      "templateId": "sustainability",
+      "representative": "sustainability",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:32a0aafced49430a53ab28520128110baff21bfa863cacefe231247d192070da",
+        "currentStatePath": "stardust/current/pages/fr-sustainability.json",
+        "sourceUrl": "https://frescopa.coffee/fr/sustainability"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756",
+        "candidate-ffbaf58"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/sustainability",
+        "deployedAt": "2026-12-23T06:39:23.191Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.2,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "fr-tea",
+      "path": "/fr/tea",
+      "title": "Thé",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:70c580d3c3d937bb1730ade76f2d8d34f83fbb5259f9ddc82e318fd37ae379c5",
+        "currentStatePath": "stardust/current/pages/fr-tea.json",
+        "sourceUrl": "https://frescopa.coffee/fr/tea"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/fr/tea",
+        "deployedAt": "2026-12-23T06:39:23.246Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Frescopa - Coffee, Tea &amp; Accessories",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:49be98a90e2ec7ce255d34cc3ffa5a3317a6516f45c093fd1d4d140f65fefbd9",
+        "sourceUrl": "https://frescopa.coffee/"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-98362e3",
+        "candidate-73b2cc0",
+        "candidate-c8d3756",
+        "candidate-a4402e7"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/",
+        "deployedAt": "2026-12-23T06:39:23.299Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.19,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp",
+      "path": "/jp/",
+      "title": "Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン",
+      "templateId": "landing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7ac624e340db5b6b275c897118bb11f617021b1b5e1d7de64394c1fcd26e20e0",
+        "currentStatePath": "stardust/current/pages/jp.json",
+        "sourceUrl": "https://frescopa.coffee/jp/"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/",
+        "deployedAt": "2026-12-23T06:39:23.358Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.65,
+          "heightDelta": 6,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-accessories",
+      "path": "/jp/accessories",
+      "title": "小物",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0f522b8fcc67ec536d1f9e9e7619a60782785912f53ec0bf8d7547b03ef8302f",
+        "currentStatePath": "stardust/current/pages/jp-accessories.json",
+        "sourceUrl": "https://frescopa.coffee/jp/accessories"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/accessories",
+        "deployedAt": "2026-12-23T06:39:23.412Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-business",
+      "path": "/jp/business",
+      "title": "事",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:364814d5f1241103deada6c2c81fbdeccc3fb2847ac8233c75cba07abd4f524b",
+        "currentStatePath": "stardust/current/pages/jp-business.json",
+        "sourceUrl": "https://frescopa.coffee/jp/business"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/business",
+        "deployedAt": "2026-12-23T06:39:23.462Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-coffee",
+      "path": "/jp/coffee",
+      "title": "フレスコパコーヒー",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d367ffed2d51b11b58cab6e099b9ca277c17c574acf5aca8d2bc728eed0d7917",
+        "currentStatePath": "stardust/current/pages/jp-coffee.json",
+        "sourceUrl": "https://frescopa.coffee/jp/coffee"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/coffee",
+        "deployedAt": "2026-12-23T06:39:23.511Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-contact-us",
+      "path": "/jp/contact-us",
+      "title": "お問い合わせ",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:55f794333e9fe3911f1747ba4bfd760659420058d5f59ce68e90b56a33592049",
+        "currentStatePath": "stardust/current/pages/jp-contact-us.json",
+        "sourceUrl": "https://frescopa.coffee/jp/contact-us"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/contact-us",
+        "deployedAt": "2026-12-23T03:10:08.630Z",
+        "verifiedAt": "2026-12-23T06:38:14.514Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-footer",
+      "path": "/jp/footer",
+      "title": "フッター",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e93a886916d25ab024adf5356c03cef365c2d3a97ae1375a3befef502b2f77a8",
+        "currentStatePath": "stardust/current/pages/jp-footer.json",
+        "sourceUrl": "https://frescopa.coffee/jp/footer"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/footer",
+        "deployedAt": "2026-12-23T06:39:23.562Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-locations",
+      "path": "/jp/locations",
+      "title": "場所",
+      "templateId": "locations",
+      "representative": "locations",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0c47e2213e8788258133a10d0ba361e273fedd43bc9fc559094142565d37cf1c",
+        "currentStatePath": "stardust/current/pages/jp-locations.json",
+        "sourceUrl": "https://frescopa.coffee/jp/locations"
+      },
+      "blocks": [
+        "candidate-73b2cc0"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/locations",
+        "deployedAt": "2026-12-23T06:39:23.616Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-machines",
+      "path": "/jp/machines",
+      "title": "マシン",
+      "templateId": "machines",
+      "representative": "machines",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e6ad202f9fb0f3b30a2916312afc13ee1a63843762b6a04de8fb53f1ddbcc32c",
+        "currentStatePath": "stardust/current/pages/jp-machines.json",
+        "sourceUrl": "https://frescopa.coffee/jp/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/machines",
+        "deployedAt": "2026-12-23T06:39:23.668Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.28,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 2,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-nav",
+      "path": "/jp/nav",
+      "title": "ヘッダ",
+      "templateId": "chrome",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8945d50a7aef175c23303d352a688bda537c6ef61b1ca90f1251c346e0da3f04",
+        "currentStatePath": "stardust/current/pages/jp-nav.json",
+        "sourceUrl": "https://frescopa.coffee/jp/nav"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/nav",
+        "deployedAt": "2026-12-23T06:39:23.723Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-placeholders",
+      "path": "/jp/placeholders",
+      "title": "jp-placeholders",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b53ffee0359cda9f78e29e6d8d43ba178322c124aa17a1bc75821228172f26c7",
+        "currentStatePath": "stardust/current/pages/jp-placeholders.json",
+        "sourceUrl": "https://frescopa.coffee/jp/placeholders"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/placeholders",
+        "deployedAt": "2026-12-23T06:39:23.774Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-products",
+      "path": "/jp/products",
+      "title": "プロダクツ",
+      "templateId": "catalog",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2f5ea0898803d6f069257094b120704939560446eacb7e6313678106211a2555",
+        "currentStatePath": "stardust/current/pages/jp-products.json",
+        "sourceUrl": "https://frescopa.coffee/jp/products"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/products",
+        "deployedAt": "2026-12-23T06:39:23.830Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-quiz",
+      "path": "/jp/quiz",
+      "title": "コーヒークイズ",
+      "templateId": "quiz",
+      "representative": "quiz",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:bd4e20467a00ac2460ee7af23d4d865b5a893ca69def3b1f6c7715edc6c6d094",
+        "currentStatePath": "stardust/current/pages/jp-quiz.json",
+        "sourceUrl": "https://frescopa.coffee/jp/quiz"
+      },
+      "blocks": [
+        "candidate-d501d3e"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/quiz",
+        "deployedAt": "2026-12-23T06:39:23.883Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-search",
+      "path": "/jp/search",
+      "title": "捜索",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fcb05dee0a4d23d312607c429f9aca754712bccf0202c024ffb3b695c7456c71",
+        "currentStatePath": "stardust/current/pages/jp-search.json",
+        "sourceUrl": "https://frescopa.coffee/jp/search"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/search",
+        "deployedAt": "2026-12-23T06:39:23.937Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-signup",
+      "path": "/jp/signup",
+      "title": "Frescopa - コーヒー、紅茶、アクセサリー",
+      "templateId": "form",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8ae48ffb08909a1eb23eda710394cccbd3175d7f0b3b94c246cd899912b9cee9",
+        "currentStatePath": "stardust/current/pages/jp-signup.json",
+        "sourceUrl": "https://frescopa.coffee/jp/signup"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/signup",
+        "deployedAt": "2026-12-23T06:39:23.985Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.29,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-subscription",
+      "path": "/jp/subscription",
+      "title": "予約",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:302ce110f50efbe354b8350ce236687ce116be4a0a54f1a11aea106be3c0977e",
+        "currentStatePath": "stardust/current/pages/jp-subscription.json",
+        "sourceUrl": "https://frescopa.coffee/jp/subscription"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/subscription",
+        "deployedAt": "2026-12-23T06:39:24.037Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-sustainability",
+      "path": "/jp/sustainability",
+      "title": "サステナビリティ",
+      "templateId": "sustainability",
+      "representative": "sustainability",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4219bf9e29ffa02bfcc1b133929a823cabccb2a85d65ee980ad635ebce3abd2f",
+        "currentStatePath": "stardust/current/pages/jp-sustainability.json",
+        "sourceUrl": "https://frescopa.coffee/jp/sustainability"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756",
+        "candidate-ffbaf58"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/sustainability",
+        "deployedAt": "2026-12-23T06:39:24.085Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.08,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 1,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "jp-tea",
+      "path": "/jp/tea",
+      "title": "茶",
+      "templateId": "category",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:da6aa1d48568d28a8284a8492ac869002a9d9ebf7fcc6dff1e1bb73e743fba56",
+        "currentStatePath": "stardust/current/pages/jp-tea.json",
+        "sourceUrl": "https://frescopa.coffee/jp/tea"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/tea",
+        "deployedAt": "2026-12-23T06:39:24.136Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "locations",
+      "path": "/locations",
+      "title": "Locations",
+      "templateId": "locations",
+      "source": {
+        "migratedHtml": "stardust/migrated/locations/index.html",
+        "metaJson": "stardust/migrated/locations/_meta.json",
+        "sourceHash": "sha256:cad64f47a186f1b53779feac8612a266002019f4ba42c57f5ecbea5f1fe7039a",
+        "sourceUrl": "https://frescopa.coffee/locations"
+      },
+      "blocks": [
+        "candidate-73b2cc0"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/locations",
+        "deployedAt": "2026-12-23T06:39:24.182Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.55,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 1,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "locations-locationlist",
+      "path": "/locations/locationlist",
+      "title": "locations-locationlist",
+      "templateId": "empty",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f64d2607f82bcba1c1aa9167f643b7f8a8a97b9d8b9ea3f17a15c38620913704",
+        "currentStatePath": "stardust/current/pages/locations-locationlist.json",
+        "sourceUrl": "https://frescopa.coffee/locations/locationlist"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/locations/locationlist",
+        "deployedAt": "2026-12-23T06:39:24.233Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "machines",
+      "path": "/machines",
+      "title": "Machines",
+      "templateId": "machines",
+      "source": {
+        "migratedHtml": "stardust/migrated/machines/index.html",
+        "metaJson": "stardust/migrated/machines/_meta.json",
+        "sourceHash": "sha256:6b28b4be415a0ac37a219d159fa42644662fa26e6eab6ec7b10e171d1521d9c4",
+        "sourceUrl": "https://frescopa.coffee/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/machines",
+        "deployedAt": "2026-12-23T06:39:24.280Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.47,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "nav",
+      "path": "/nav",
+      "title": "Header",
+      "templateId": "nav",
+      "source": {
+        "migratedHtml": "stardust/migrated/nav/index.html",
+        "metaJson": "stardust/migrated/nav/_meta.json",
+        "sourceHash": "sha256:4d6d38b645d048d0d1ec47bef20e285177da7b590504b3f96b8a44bde287a9b1",
+        "sourceUrl": "https://frescopa.coffee/nav"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/nav",
+        "deployedAt": "2026-12-23T06:39:24.330Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "quiz",
+      "path": "/quiz",
+      "title": "Coffee Quiz",
+      "templateId": "quiz",
+      "source": {
+        "migratedHtml": "stardust/migrated/quiz/index.html",
+        "metaJson": "stardust/migrated/quiz/_meta.json",
+        "sourceHash": "sha256:b2cf054c055890d4bec69e1924ed53bb028f7d907bb3596921ec3b947289c005",
+        "sourceUrl": "https://frescopa.coffee/quiz"
+      },
+      "blocks": [
+        "candidate-d501d3e"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/quiz",
+        "deployedAt": "2026-12-23T06:39:24.381Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "search",
+      "path": "/search",
+      "title": "Search",
+      "templateId": "search",
+      "source": {
+        "migratedHtml": "stardust/migrated/search/index.html",
+        "metaJson": "stardust/migrated/search/_meta.json",
+        "sourceHash": "sha256:a4695c96de003fe915961830804c2f1187540e25616e1bf7220e8296ac714b6e",
+        "sourceUrl": "https://frescopa.coffee/search"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/search",
+        "deployedAt": "2026-12-23T06:39:24.434Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "subscription",
+      "path": "/subscription",
+      "title": "Subscription",
+      "templateId": "subscription",
+      "source": {
+        "migratedHtml": "stardust/migrated/subscription/index.html",
+        "metaJson": "stardust/migrated/subscription/_meta.json",
+        "sourceHash": "sha256:8fa455f63edb01c87c0c14572955dc72e3dcb4f8d098141d9a70aba96a084946",
+        "sourceUrl": "https://frescopa.coffee/subscription"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/subscription",
+        "deployedAt": "2026-12-23T06:39:24.484Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.01,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "sustainability",
+      "path": "/sustainability",
+      "title": "Frescopa &amp; Sustainability",
+      "templateId": "sustainability",
+      "source": {
+        "migratedHtml": "stardust/migrated/sustainability/index.html",
+        "metaJson": "stardust/migrated/sustainability/_meta.json",
+        "sourceHash": "sha256:7294d9ae1ec97fac20e02aaa6bbc878804f604a6c5d284cf63b0521683cffe3b",
+        "sourceUrl": "https://frescopa.coffee/sustainability"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-c8d3756",
+        "candidate-ffbaf58"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/sustainability",
+        "deployedAt": "2026-12-23T06:39:24.536Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.03,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "thanks-giving",
+      "path": "/thanks-giving",
+      "title": "Thanksgiving",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3f6b995618e14cca59c0e4433c61305c42204f4bfb6be550651ca0cc587622a6",
+        "currentStatePath": "stardust/current/pages/thanks-giving.json",
+        "sourceUrl": "https://frescopa.coffee/thanks-giving"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/thanks-giving",
+        "deployedAt": "2026-12-23T06:39:24.582Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "thanksgiving",
+      "path": "/thanksgiving",
+      "title": "Thanksgiving",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:742bf55262e4951812f0e1cf38c63e6c144ff04e31b03db6d57820b6b5eeac03",
+        "currentStatePath": "stardust/current/pages/thanksgiving.json",
+        "sourceUrl": "https://frescopa.coffee/thanksgiving"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/thanksgiving",
+        "deployedAt": "2026-12-23T06:39:24.628Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.11,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "variations-machines",
+      "path": "/variations/machines",
+      "title": "Machines",
+      "templateId": "machines",
+      "representative": "machines",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8d428af3114df3de6ed174e339ad3702839fe16d977dfe130c38072f0677935d",
+        "currentStatePath": "stardust/current/pages/variations-machines.json",
+        "sourceUrl": "https://frescopa.coffee/variations/machines"
+      },
+      "blocks": [
+        "candidate-c2b4fe1",
+        "candidate-aa7debd",
+        "candidate-d00b398",
+        "candidate-05608fa"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/variations/machines",
+        "deployedAt": "2026-12-23T06:39:24.675Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.2,
+          "heightDelta": 15,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    },
+    {
+      "slug": "variations-subscription-var1",
+      "path": "/variations/subscription-var1",
+      "title": "subscription-var1",
+      "templateId": "program",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c0ae09e0057eafc82d3ed2fb9dd2d46cb688c601800524ce18476bffd4e73869",
+        "currentStatePath": "stardust/current/pages/variations-subscription-var1.json",
+        "sourceUrl": "https://frescopa.coffee/variations/subscription-var1"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "deployed",
+        "deployedUrl": "https://main--d83ff13f--aemcoder.aem.page/variations/subscription-var1",
+        "deployedAt": "2026-12-23T06:39:24.723Z",
+        "verifiedAt": null,
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.92,
+          "heightDelta": 249,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [
+            "Δh 249px > 5% of 3496"
+          ],
+          "override": "pass",
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-12-23T05:50:02.079Z"
+        }
+      }
+    }
+  ]
+}

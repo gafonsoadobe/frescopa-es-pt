@@ -1,0 +1,161 @@
+{
+  "pageType": "locations",
+  "type": "locations",
+  "archetype": "locations",
+  "slug": "locations",
+  "liveUrl": "https://frescopa.coffee/locations",
+  "prototype": "stardust/prototypes/locations-proposed.html",
+  "css": [
+    "stardust/prototypes/canon.css",
+    "stardust/prototypes/locations.css"
+  ],
+  "js": [
+    "stardust/prototypes/canon.js",
+    "stardust/prototypes/locations.js"
+  ],
+  "sharedLayers": {
+    "canon": "stardust/prototypes/canon.css + canon.js imported unchanged (header/footer markup copied from subscription-proposed.html; login redirect set to %2Flocations)",
+    "assets": "stardust/prototypes/assets/ (fonts, icons); map tiles rendered live by the Google Maps JS API"
+  },
+  "canonBackport": [
+    "locations.css: the store-locator module (.locator, __frame/__panel/__title/__label/__input/__button/__map + the <=768px column-reverse rules) is a verbatim copy of index.css — back-port one `.locator` module into canon",
+    "locations.js: the Google Maps passthrough (source key + options, InfoWindow) is a copy of index.js keyed on #locator-map — back-port one shared map loader into canon.js",
+    "locations-proposed.html: a section with default content + a block needs one .section__inner per wrapper (default-content-wrapper / store-locator-wrapper each carry the 1424px cap) — cap-probe failed the module row with a single inner; document the per-wrapper inner in canon"
+  ],
+  "sourceSpecCompare": {
+    "360": "0 section deltas, total offset 0px, 0 missing, 0 extra; off nodes = 2 Google Maps 'vt' tiles paired out of order (exit 2, third-party; same as index)",
+    "1440": "0 section deltas, total offset 0px, 0 missing, 0 extra; off nodes = 11 Google Maps 'vt' tiles paired out of order (exit 2, third-party; same as index)"
+  },
+  "breakpoints": {
+    "360": {
+      "iterations": 2,
+      "rounds": {
+        "counted": 2,
+        "labels": [
+          "iter1 (--full)",
+          "iter2 (--full, confirmation, post-motion)"
+        ],
+        "decision": "accept-residual",
+        "ledger": "stardust/replica/gates/locations-360/rounds.json"
+      },
+      "result": {
+        "pixelPct": 0.04,
+        "differingPixels": 359,
+        "offsets": "alignment not used (no offset step)",
+        "heightDelta": 0,
+        "contentDiff": {
+          "structuralRed": 1,
+          "nothingLostYellow": 0,
+          "advisory": 2
+        },
+        "visualFlags": "none",
+        "clipped": 0,
+        "overflow": "none (scrollWidth 360 = viewport)",
+        "chromeParity": "1 delta: EXTRA 'Sign in' (off-viewport live link, same as index/machines/subscription)",
+        "pass": false,
+        "status": "residual-accepted"
+      },
+      "justified": [
+        {
+          "probe": "content",
+          "flag": "🔴 MISSING ICON [header] empty icon box (0×0) at \"password\"",
+          "why": "hidden account sign-in panel (same as index/machines/subscription): source lock svg class dropin-input__field-icon--left vs the canon svg; not visible at rest (invisible-only red)"
+        },
+        {
+          "probe": "chrome-parity",
+          "flag": "EXTRA \"Sign in\" (header, 360)",
+          "why": "source tools row overflows the 360 viewport; live link not registered as visible (same as index/machines/subscription)"
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\", search input \"Search\"",
+          "why": "canon chrome semantics (role parity); advisory"
+        }
+      ],
+      "residuals": [
+        {
+          "region": "header account panel (hidden)",
+          "pct": 0,
+          "cause": "instrument pairing: icon-box fingerprint (see index)",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "evidence": "stardust/replica/gates/locations-360/"
+    },
+    "1440": {
+      "iterations": 2,
+      "rounds": {
+        "counted": 2,
+        "labels": [
+          "iter1 (--full)",
+          "iter2 (--full, confirmation, post-motion)"
+        ],
+        "decision": "accept-residual",
+        "ledger": "stardust/replica/gates/locations-1440/rounds.json"
+      },
+      "result": {
+        "pixelPct": 0.02,
+        "differingPixels": 331,
+        "offsets": "alignment not used (no offset step)",
+        "heightDelta": 0,
+        "contentDiff": {
+          "structuralRed": 1,
+          "nothingLostYellow": 0,
+          "advisory": 2
+        },
+        "visualFlags": "none",
+        "clipped": 0,
+        "overflow": "none (scrollWidth 1440 = viewport)",
+        "chromeParity": "✓ within tolerance",
+        "capProbe": "PASS at 2560 — 0 of 3 rows failed (stardust/replica/gates/locations-2560/cap-iter.json); first probe FAILED module 1 (h3 full-bleed vs live 1424 cap) → fixed with a per-wrapper .section__inner",
+        "pass": false,
+        "status": "residual-accepted"
+      },
+      "justified": [
+        {
+          "probe": "content",
+          "flag": "🔴 MISSING ICON [header] empty icon box (0×0) at \"password\"",
+          "why": "hidden account sign-in panel (same as index/machines/subscription): source lock svg class dropin-input__field-icon--left vs the canon svg; not visible at rest (invisible-only red)"
+        },
+        {
+          "probe": "content",
+          "flag": "🟡 EXTRA ARIA-LABEL nav \"Main\", search input \"Search\"",
+          "why": "canon chrome semantics (role parity); advisory"
+        }
+      ],
+      "residuals": [
+        {
+          "region": "header account panel (hidden)",
+          "pct": 0,
+          "cause": "instrument pairing: icon-box fingerprint (see index)",
+          "flaggedFor": "delivery"
+        }
+      ],
+      "evidence": "stardust/replica/gates/locations-1440/"
+    }
+  },
+  "dynamic": [
+    "v-store-locator-map (dynamic-features row 11): embed passthrough — same public Maps JS key and options as the source store-locator block; Google renders the dev-mode tiles and the 'This page can't load Google Maps correctly.' dialog on both sides",
+    "search form is static on the source too (no endpoint fired); chrome endpoints carried by canon"
+  ],
+  "motion": {
+    "observed": "live: .search__button hover (background/color), text-decoration-color 500ms transition on links, nav-tools-panel--show on search click; header scroll-morph, nav section link hover, footer link hover, search panel animation dead",
+    "implemented": ".locator__button:hover background/color (locations.css), canon link transition + panel toggle",
+    "dead": [
+      "header scroll-morph",
+      "nav section link hover",
+      "footer link hover",
+      "search panel animation"
+    ],
+    "compare": "3 parity, 0 missing, 0 extra (motion-compare.mjs)",
+    "postMotionPixel": "confirmation rounds after the motion pass: 1440 iter2 0.02%, 360 iter2 0.04% (= gated value, no code change from motion)",
+    "evidence": [
+      "stardust/replica/motion/locations-live.json",
+      "stardust/replica/motion/locations-proto.json",
+      "stardust/replica/motion/locations-compare.json"
+    ]
+  },
+  "register": [],
+  "status": "residual-accepted",
+  "approvedBy": "hands-off"
+}

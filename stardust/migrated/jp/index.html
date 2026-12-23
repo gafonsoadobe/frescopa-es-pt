@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-23T03:59:34Z
+  page:             Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン
+  slug:             jp
+  pagePath:         migrated/jp/index.html
+  renderBranch:     A
+  sourceProposed:   stardust/.work/rollout/cluster-landing/src/jp.html
+  sourceCurrent:    stardust/current/pages/jp.json
+  againstDirection: stardust/direction.md (Active)
+  design:           design/ (sha: 34d96c48f1ce)
+  migrationJson:    stardust/migration.json (sha: 39a3dfc0aa2a)
+  directionJson:    stardust/direction.json (sha: null)
+  canonShas:        header:495f4f7f6f6d footer:218ef5e47587 css:f6ac4b8af500
+  decisionTrace:    _meta.json
+  brokenInternalLinks: 5
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --c-text: #58181d;
+  --c-bg: #fff;
+  --c-beige: #f4e9dc;
+  --c-brand: #a33532;
+  --c-primary: #00647d;
+  --c-secondary: #dc6e52;
+  --c-tertiary: #eba439;
+  --c-black: #2c2c2c;
+  --c-ink-700: #2b2b2b;
+  --c-button-secondary: #95351d;
+  --font-base: roboto, roboto-fallback;
+  --font-body: roboto, sans-serif;
+  --font-display: baskerville, serif;
+  --ls-wide: 0.04em;
+  --ls-button: 0.08em;
+  --space-small: 16px;
+  --space-medium: 24px;
+  --space-big: 32px;
+  --space-xbig: 40px;
+  --nav-height: 70px;
+  --site-width: 1360px;
+  --radius-card: 12px;
+  --radius-pill: 24px;
+  --shadow-card: 0 10px 20px rgb(0 0 0 / 12%);
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン","description":"挽きたての香りと一杯のぬくもりをお届けする Fréscopa。厳選したコーヒー、コーヒーマシン、アクセサリーで、毎朝のひとときを豊かに彩ります。","url":"https://frescopa.coffee/jp/"}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fréscopa｜毎日の一杯を特別にするコーヒーとコーヒーマシン</title>
+  <meta name="description" content="挽きたての香りと一杯のぬくもりをお届けする Fréscopa。厳選したコーヒー、コーヒーマシン、アクセサリーで、毎朝のひとときを豊かに彩ります。">
+  <link rel="preload" href="../assets/fonts/roboto-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/roboto-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/canon.css">
+  <link rel="stylesheet" href="../assets/index.css">
+  <script src="../assets/canon.js" defer></script>
+  <script src="../assets/index.js" defer></script>
+<style>
+  .sellers__list { display: flex; flex-flow: row wrap; justify-content: space-evenly; gap: 20px;
+    margin: 40px 0 80px; padding: 0; list-style: none; }
+  .seller { overflow: hidden; border-radius: 10px; background: #fff; box-shadow: var(--shadow-card); }
+  .seller__media img { width: 100%; height: auto; max-height: 256px; aspect-ratio: 4 / 3; object-fit: contain; }
+  .seller__body { margin: 16px; }
+  @media (width >= 900px) { .seller { width: 380px; } }
+</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="announce">
+        <div class="announce__inner">
+          <p>FREE SHIPPING FROM $35 &amp; FREE COFFEE SAMPLES with code Frescopa.</p>
+          <p>SHOP NOW</p>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="Main">
+        <button class="nav__hamburger" type="button" aria-label="Open navigation" aria-controls="nav-sections" aria-expanded="false"><span class="nav__hamburger-icon"></span></button>
+        <p class="nav__brand"><a href="../index.html" aria-label="Home - Frescopa"><img src="../assets/icons/frescopa_logo.svg" alt="" width="128" height="35"></a></p>
+        <div class="nav__sections" id="nav-sections">
+          <ul>
+            <li><a href="../coffee/index.html" title="Coffee">Coffee</a></li>
+            <li><a href="../tea/index.html" title="Tea" data-broken-link="true">Tea</a></li>
+            <li><a href="../machines/index.html" title="Machines">Machines</a></li>
+            <li><a href="../accessories/index.html" title="Accessories">Accessories</a></li>
+            <li><a href="../locations/index.html" title="Locations">Locations</a></li>
+            <li><a href="../sustainability/index.html" title="Sustainability">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="nav__tools">
+          <div class="nav__tool-wrap">
+            <button class="nav__tool nav__tool--cart" type="button" aria-label="Cart"></button>
+          </div>
+          <div class="nav__tool-wrap">
+            <button class="nav__tool nav__tool--search" type="button" aria-expanded="false" aria-controls="nav-search-panel">Search</button>
+            <div class="nav__panel nav__panel--search" id="nav-search-panel">
+              <form action="/search" role="search"><input id="search" type="search" name="q" placeholder="Search" aria-label="Search"></form>
+            </div>
+          </div>
+          <div class="nav__tool-wrap">
+            <button class="nav__tool nav__tool--account" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="nav-account-panel">
+              <svg width="25" height="25" viewBox="0 0 24 24" aria-label="My Account"><g fill="none" stroke="#000000" stroke-width="1.5"><circle cx="12" cy="6" r="4"></circle><path d="M20 17.5c0 2.485 0 4.5-8 4.5s-8-2.015-8-4.5S7.582 13 12 13s8 2.015 8 4.5Z"></path></g></svg>
+            </button>
+            <div class="nav__panel nav__panel--account" id="nav-account-panel">
+              <div class="signin">
+                <span class="signin__title">Sign in</span>
+                <form class="signin__form" name="signIn_form">
+                  <div class="signin__field">
+                    <input id="signin-email" type="text" name="email" placeholder="Email" autocomplete="username">
+                    <label for="signin-email">Email *</label>
+                  </div>
+                  <div class="signin__field signin__field--password">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="signin__lock" aria-hidden="true"><g clip-path="url(#clip0_3785_11045)"><path vector-effect="non-scaling-stroke" d="M7.33 11H16.66C17.4 11 17.99 11.81 17.99 12.82V19.18C17.99 20.18 17.39 21 16.66 21H7.33C6.59 21 6 20.19 6 19.18V12.82C6 11.82 6.6 11 7.33 11Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path vector-effect="non-scaling-stroke" d="M8.5 10.86V6.5C8.5 4.57 10.07 3 12 3C13.93 3 15.5 4.57 15.5 6.5V10.86" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></g><defs><clipPath id="clip0_3785_11045"><rect width="13.5" height="19.5" fill="white" transform="translate(5.25 2.25)"></rect></clipPath></defs></svg>
+                    <input id="signin-password" type="password" name="password" autocomplete="current-password" placeholder="Password" aria-label="Password" aria-required="true">
+                    <label for="signin-password">Password *</label>
+                    <button class="signin__reveal" type="button" aria-label="Click to show password" title="Click to show password"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17.11 18.12C19.13 17.16 20.85 15.62 22.02 13.67C20.01 10.32 16.28 8.07 11.99 8.07M11.99 8.07C11.09 8.07 10.21 8.17 9.35 8.36M11.99 8.07V4.75M20.5 11.03L23.22 9.03M16.81 8.89L18.45 6.08M3.47 11.03L0.75 9.03M11.3096 10.99C11.5296 10.94 11.7596 10.91 11.9996 10.91C13.5596 10.91 14.8296 12.15 14.8296 13.67C14.8296 14.05 14.7496 14.41 14.6096 14.74M11.9999 16.43C10.4399 16.43 9.16992 15.19 9.16992 13.67C9.16992 13.37 9.21992 13.09 9.30992 12.83M6.13996 9.60001C4.43996 10.57 2.98996 11.96 1.95996 13.67C4.03996 17.15 7.85996 19.27 11.99 19.27C12.57 19.27 13.15 19.23 13.71 19.14M20.4404 22.5L4.44043 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  </div>
+                  <div class="signin__actions">
+                    <button class="signin__forgot" type="button"><span>Forgot password?</span></button>
+                    <button class="signin__submit" type="submit"><span>Sign in</span></button>
+                  </div>
+                </form>
+              </div>
+              <ul class="account-menu" hidden>
+                <li><a href="../customer/account/index.html" data-broken-link="true">My Account</a></li>
+                <li><button type="button">Logout</button></li>
+              </ul>
+            </div>
+          </div>
+          <a class="nav__signin" href="../login/index.html?redirect=%2Fjp%2F" data-broken-link="true">Sign in</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main data-template="jp">
+    <section class="section section--teaser" data-section="1">
+      <div class="section__inner">
+        <div class="teaser">
+          <picture class="teaser__media"><img src="https://frescopa.coffee/media_1990715e50216581cd7c6367d5540b38645340741.png?width=750&amp;format=png&amp;optimize=medium" alt="コーヒークイズのバナー画像" loading="lazy"></picture>
+          <div class="teaser__content"><div class="teaser__text">
+            <div class="teaser__eyebrow">MyBaristaコーヒークイズ</div>
+            <h3 class="teaser__title" id="4つの質問に答えるだけで理想の一杯に出会えます">4つの質問に答えるだけで、理想の一杯に出会えます。</h3>
+            <div class="teaser__cta"><a class="btn" href="../jp/quiz/index.html" title="コーヒークイズに挑戦">コーヒークイズに挑戦</a></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--offer" data-section="2">
+      <div class="section__inner">
+        <div class="offer">
+          <div class="offer__copy">
+            <h4 class="offer__title">毎日を、コーヒーに恋する時間に。</h4>
+            <p>MyBarista のサブスクリプションなら、厳選したコーヒーを毎月ご自宅までお届けします。</p>
+          </div>
+          <div class="offer__action"><a class="btn btn--secondary" href="../jp/subscription/index.html">もっと詳しく知る</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--locator" data-section="3">
+      <div class="section__inner">
+        <div class="locator"><div class="locator__frame">
+          <div class="locator__panel">
+            <h3 class="locator__title">お近くの Fréscopa で、新しい焙煎コーヒーをぜひお試しください！</h3>
+            <form class="locator__search" action="/locations" role="search">
+              <p class="locator__label">ほかの店舗を探す</p>
+              <div class="locator__box"><input class="locator__input" type="text" name="search" placeholder="郵便番号"><button class="locator__button" type="submit">検索</button></div>
+            </form>
+          </div>
+          <div class="locator__map" id="locator-map" data-lat="36.121" data-lng="-115.170" data-zoom="17"></div>
+        </div></div>
+      </div>
+    </section>
+
+    <section class="section section--sellers" data-section="4">
+      <div class="section__inner">
+        <h2 id="fréscopa-の人気商品">Fréscopa の人気商品</h2>
+        <ul class="sellers__list">
+          <li class="seller"><picture class="seller__media"><img src="https://frescopa.coffee/media_108318c26578f15435d09d1ed14920e2ddd77ad7a.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="seller__body"><h5 id="house-blend--medium-roast">House Blend – Medium Roast</h5>
+        <p>14.99ドル</p>
+        <p><a class="btn" href="../jp/coffee/index.html" title="今すぐ購入">今すぐ購入</a></p></div></li>
+          <li class="seller"><picture class="seller__media"><img src="https://frescopa.coffee/media_173b8b9207e381529dfa0f36b132202c32bbc0f7c.jpg?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="seller__body"><h5 id="fréscopa-smart-machine">Fréscopa Smart Machine</h5>
+        <p>249.99ドル</p>
+        <p><a class="btn" href="../jp/machines/index.html" title="今すぐ購入">今すぐ購入</a></p></div></li>
+          <li class="seller"><picture class="seller__media"><img src="https://frescopa.coffee/media_123bb3f7f468845d24473762cc8d0f3d667ae99b8.jpg?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="seller__body"><h5 id="insulated-travel-bottle">Insulated Travel Bottle</h5>
+        <p>39.99ドル</p>
+        <p><a class="btn" href="../jp/accessories/index.html" title="今すぐ購入">今すぐ購入</a></p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tiles" data-section="5">
+      <div class="section__inner">
+        <h2 class="tiles__title" id="すべての-fréscopa-製品を見る">すべての Fréscopa 製品を見る</h2>
+        <ul class="tiles__list">
+          <li class="tile"><picture class="tile__media"><img src="https://frescopa.coffee/media_18d90d06cb150321e2b7de19e82a9818c57b1eaaa.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="tile__body"><h5 class="tile__title" id="コーヒーマシン">コーヒーマシン</h5></div></li>
+          <li class="tile"><picture class="tile__media"><img src="https://frescopa.coffee/media_11f2acc820929d908638cf3f7f133c5ac9792a560.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="tile__body"><h5 class="tile__title" id="袋入りコーヒー">袋入りコーヒー</h5></div></li>
+          <li class="tile"><picture class="tile__media"><img src="https://frescopa.coffee/media_1611a15fc05b259399fa254f961f08b9f7804cd23.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="tile__body"><h5 class="tile__title" id="コーヒーポッド">コーヒーポッド</h5></div></li>
+          <li class="tile"><picture class="tile__media"><img src="https://frescopa.coffee/media_1b4036e97de71a31f998526cf47deb2999dbaee87.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="tile__body"><h5 class="tile__title" id="バンドル">バンドル</h5></div></li>
+          <li class="tile"><picture class="tile__media"><img src="https://frescopa.coffee/media_1ad953e2b8b4f9e3e3f11e8fb8cedeca7a5ab2343.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="tile__body"><h5 class="tile__title" id="アクセサリー">アクセサリー</h5></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--features" data-section="6">
+      <div class="section__inner">
+        <ul class="features">
+          <li class="feature"><picture class="feature__media"><img src="https://frescopa.coffee/media_144accbf2ab25bfff3c01883fd6af71bcbd59fd11.jpg?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="feature__body"><h4 id="いつもの一杯をワンランク上へ">いつもの一杯を、ワンランク上へ。</h4>
+        <p>爽やかな柑橘の香りと、なめらかな後味。Morning Muse Light Roast で、一日のはじまりを心地よく。</p>
+        <p><a class="btn" href="../jp/coffee/index.html" title="詳しく見る">詳しく見る</a></p></div></li>
+          <li class="feature"><picture class="feature__media"><img src="https://frescopa.coffee/media_16d7eab53582b829e5d124de31bca9e733007bbd9.png?width=750&amp;format=png&amp;optimize=medium" alt="" loading="lazy"></picture><div class="feature__body"><h3 id="お気に入りのコーヒーをご自宅まで">お気に入りのコーヒーを、ご自宅まで。</h3>
+        <p><strong>MyBarista のサブスクリプション</strong>なら、厳選したコーヒーを毎月お届けします。試した一杯を評価いただくほど、お好みに合わせて次の一杯をご提案します。</p>
+        <p><a class="btn" href="../jp/subscription/index.html" title="今すぐ始める">今すぐ始める</a></p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--reward" data-section="7">
+      <div class="section__inner">
+        <div class="reward">
+          <div class="reward__copy">
+            <h6 class="reward__title" id="まだ受け取っていない特典ありませんか">まだ受け取っていない特典、ありませんか？</h6>
+            <p>大切な人に、究極のコーヒー体験をプレゼントしませんか？最高級のコーヒーマシンで淹れたての一杯の喜びを、ギフトカードで分かち合いましょう。</p>
+          </div>
+          <div class="reward__action"><a class="btn btn--secondary" href="../jp/signup/index.html">特典を受け取る</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <p class="site-footer__logo"><a href="../index.html" aria-label="Home - Frescopa"><img src="../assets/icons/frescopa_logo.svg" alt="" width="200" height="54"></a></p>
+          <h6>Fréscopa Coffee &amp; Tea</h6>
+          <p><em>Smiles one cup at a time.</em></p>
+          <p>3900 Adobe Way, Lehi, UT 84043<br><a href="mailto:info@frescopa.coffee">info@frescopa.coffee</a><br>(385) 345-0000</p>
+        </div>
+        <div class="site-footer__cols">
+          <div class="site-footer__col">
+            <h6>Machines</h6>
+            <ul>
+              <li>Espresso Machines</li>
+              <li>Fréscopa Major</li>
+              <li>Fréscopa Minor</li>
+              <li>Autodrip Coffee Makers</li>
+              <li>Coffee Grinders</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>Coffee</h6>
+            <ul>
+              <li><a href="../coffee/index.html">Bagged Coffee</a></li>
+              <li><a href="../coffee/index.html">Coffee Pods</a></li>
+              <li>Find a Retailer</li>
+              <li>Fréscopa Affiliate</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>Tea</h6>
+            <ul>
+              <li>Loose Leaf</li>
+              <li>Pods</li>
+              <li>Bundles</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>Accessories</h6>
+            <ul>
+              <li>Replacement Parts</li>
+              <li>Cups &amp; Mugs</li>
+              <li>Travel Mugs</li>
+              <li>Kettles &amp; Carafs</li>
+              <li>Carafs</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>About Fréscopa</h6>
+            <ul>
+              <li><a href="../about-us/index.html">About Us</a></li>
+              <li>Support</li>
+              <li><a href="../locations/index.html">Find a Retailer</a></li>
+              <li><a href="../business.html" data-broken-link="true">Fréscopa Enterprise</a></li>
+              <li><a href="../sustainability/index.html">Sustainability</a></li>
+              <li><a href="../blog/index.html" data-broken-link="true">Blog</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div class="site-footer__bottom-row">
+          <p>© Fréscopa, Inc. All rights reserved.</p>
+          <p>Terms of Use &nbsp;| &nbsp;Privacy Policy &nbsp;| &nbsp;Cookie Notice &nbsp;| Diversity &amp; Inclusion &nbsp;| &nbsp;Social Responsibility &nbsp;| &nbsp;Site Map</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

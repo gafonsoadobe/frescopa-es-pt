@@ -1,0 +1,106 @@
+/*
+ * offer — beige promotional band (source blocks/offer/offer.css; prototype index.css
+ * "offer band"). Values lifted from stardust/prototypes/index.css.
+ */
+
+/* Roboto Light: on the live home page the store-locator map widget registers the Google
+   Fonts Roboto 300 face, so weight-300 text (footer lists, nav ul) renders light there only.
+   The home template declares the captured face here (styles/fonts.css maps 300 to regular
+   for every other template). */
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('../../fonts/roboto-light.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+
+.offer .offer-content {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 40px;
+  padding: 20px;
+  border-radius: var(--radius-card);
+  background-color: var(--c-beige);
+}
+
+.offer .offer-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.offer .offer-title :is(h1, h2, h3, h4, h5, h6) {
+  margin: 10px;
+}
+
+.offer .offer-action {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* the source anchor is the flex item itself (blockified, stretched): let the authored
+   paragraph drop out of the box tree so the anchor takes its place */
+.offer .offer-action p {
+  display: contents;
+}
+
+@media (width >= 900px) {
+  .offer .offer-content {
+    flex-direction: row;
+    gap: 120px;
+    padding: 50px 15% 50px 25%;
+    background: url('small.svg') no-repeat center center / cover, var(--c-beige);
+  }
+
+  .offer .offer-title :is(h1, h2, h3, h4, h5, h6) {
+    margin: 0;
+  }
+}
+
+/*
+ * Landing pages: the source section style `background` (styles.css `main > .section +
+ * .background`, a beige big.svg panel capped at 1360px with a 1200px wrapper) has no
+ * foundation rule; the cards block (owned by sustainability) styles only its list. Scoped here
+ * because every landing page carries an offer band. The source offer.css also leaks
+ * `p { margin: 0 }` from 900px, which the top-seller card copy shows.
+ */
+main > .section + .section.background {
+  max-width: 1360px;
+  margin-right: auto;
+  margin-left: auto;
+  padding: 10px 0;
+  background: var(--c-beige) url('big.svg') no-repeat center center / cover;
+}
+
+main > .section + .section.background > div {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* the source leak: `p { margin: 10px }` below 900px, `0` from 900px, wherever no more specific
+   rule sets the margin (default-content copy, top-seller card copy) */
+main > .section .default-content-wrapper p,
+main > .section + .section.background .cards .cards-card-body p {
+  margin: 10px;
+}
+
+@media (width >= 900px) {
+  main > .section .default-content-wrapper p {
+    margin: 0;
+  }
+
+  main > .section + .section.background {
+    margin-top: -20px;
+    padding: 50px 0 2px;
+    border-radius: 12px;
+  }
+
+  main > .section + .section.background .cards .cards-card-body p {
+    margin: 0;
+  }
+}

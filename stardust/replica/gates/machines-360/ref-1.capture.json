@@ -1,0 +1,38 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/machines",
+  "width": 360,
+  "vh": 900,
+  "height": 5247,
+  "chunks": 6,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "roboto-condensed-fallback",
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-condensed-fallback|400|normal",
+    "roboto-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/machines-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T00:01:09.075Z",
+    "contentHash": "sha256:a616b86ba956d179717f5934df804e6f9a40f8ade8a69009b5bd85e1b7c7bcc0"
+  },
+  "at": "2026-12-23T00:01:11.165Z"
+}

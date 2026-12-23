@@ -1,0 +1,1317 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-12-23T02:17:55.967Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-23T02:17:55.967Z",
+  "fragments": [],
+  "deliveryOrder": [
+    "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+    "content-dam-frescopa-en-quiz-1-cup",
+    "content-dam-frescopa-en-quiz-2-cups",
+    "content-dam-frescopa-en-quiz-3-4-cups",
+    "content-dam-frescopa-en-quiz-5-cups",
+    "content-dam-frescopa-en-quiz-beach",
+    "content-dam-frescopa-en-quiz-cabin",
+    "content-dam-frescopa-en-quiz-coffee-profile",
+    "content-dam-frescopa-en-quiz-feel-type",
+    "content-dam-frescopa-en-quiz-flavour-profile",
+    "content-dam-frescopa-en-quiz-flavour-type",
+    "content-dam-frescopa-en-quiz-roast-type",
+    "content-dam-frescopa-en-quiz-taste-type",
+    "en-locations-locationslist",
+    "es-placeholders",
+    "es-products-default-metadata",
+    "es-search",
+    "fr-placeholders",
+    "fr-search",
+    "jp-placeholders",
+    "jp-search",
+    "locations-locationlist",
+    "accessories",
+    "en-coffee",
+    "en-tea",
+    "es-accessories",
+    "es-coffee",
+    "es-tea",
+    "fr-accessories",
+    "fr-coffee",
+    "fr-tea",
+    "jp-accessories",
+    "jp-coffee",
+    "jp-tea",
+    "business",
+    "en-subscription",
+    "es-business",
+    "es-subscription",
+    "experiments-value-prop-headline-test-challenger-1",
+    "fr-business",
+    "fr-subscription",
+    "jp-business",
+    "jp-subscription",
+    "thanks-giving",
+    "thanksgiving",
+    "variations-subscription-var1",
+    "content-forms-af-frescopa-enquire",
+    "en-drafts-jalagari-signup",
+    "en-drafts-jalagari-signup1",
+    "es-contact-us",
+    "es-signup",
+    "fr-contact-us",
+    "fr-signup",
+    "jp-contact-us",
+    "jp-signup",
+    "es-footer",
+    "es-nav",
+    "footer",
+    "fr-footer",
+    "fr-nav",
+    "jp-footer",
+    "jp-nav",
+    "machines",
+    "en-drafts-jalagari-machines",
+    "en-machines",
+    "es-machines",
+    "fr-machines",
+    "jp-machines",
+    "variations-machines",
+    "content-frescopa-es",
+    "en",
+    "es",
+    "fr",
+    "jp",
+    "locations",
+    "en-locations",
+    "es-locations",
+    "fr-locations",
+    "jp-locations",
+    "quiz",
+    "es-quiz",
+    "fr-quiz",
+    "jp-quiz",
+    "sustainability",
+    "es-sustainability",
+    "fr-sustainability",
+    "jp-sustainability",
+    "es-products",
+    "fr-products",
+    "jp-products",
+    "about-us",
+    "coffee",
+    "contact-us",
+    "en-products",
+    "index",
+    "nav",
+    "search",
+    "subscription"
+  ],
+  "steps": [
+    {
+      "slug": "content-dam-frescopa-en-offers-fall-in-love-my-barista-subscription",
+      "path": "/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-1-cup",
+      "path": "/content/dam/frescopa/en/quiz/1-cup",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-2-cups",
+      "path": "/content/dam/frescopa/en/quiz/2-cups",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-3-4-cups",
+      "path": "/content/dam/frescopa/en/quiz/3-4-cups",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-5-cups",
+      "path": "/content/dam/frescopa/en/quiz/5-cups",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-beach",
+      "path": "/content/dam/frescopa/en/quiz/beach",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-cabin",
+      "path": "/content/dam/frescopa/en/quiz/cabin",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-coffee-profile",
+      "path": "/content/dam/frescopa/en/quiz/coffee-profile",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-feel-type",
+      "path": "/content/dam/frescopa/en/quiz/feel-type",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-profile",
+      "path": "/content/dam/frescopa/en/quiz/flavour-profile",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-flavour-type",
+      "path": "/content/dam/frescopa/en/quiz/flavour-type",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-roast-type",
+      "path": "/content/dam/frescopa/en/quiz/roast-type",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-dam-frescopa-en-quiz-taste-type",
+      "path": "/content/dam/frescopa/en/quiz/taste-type",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-locations-locationslist",
+      "path": "/en/locations/locationslist",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-placeholders",
+      "path": "/es/placeholders",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-products-default-metadata",
+      "path": "/es/products/default/metadata",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-search",
+      "path": "/es/search",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-placeholders",
+      "path": "/fr/placeholders",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-search",
+      "path": "/fr/search",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-placeholders",
+      "path": "/jp/placeholders",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-search",
+      "path": "/jp/search",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "locations-locationlist",
+      "path": "/locations/locationlist",
+      "templateId": "empty",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "accessories",
+      "path": "/accessories",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-coffee",
+      "path": "/en/coffee",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-tea",
+      "path": "/en/tea",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-accessories",
+      "path": "/es/accessories",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-coffee",
+      "path": "/es/coffee",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-tea",
+      "path": "/es/tea",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-accessories",
+      "path": "/fr/accessories",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-coffee",
+      "path": "/fr/coffee",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-tea",
+      "path": "/fr/tea",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-accessories",
+      "path": "/jp/accessories",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-coffee",
+      "path": "/jp/coffee",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-tea",
+      "path": "/jp/tea",
+      "templateId": "category",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "business",
+      "path": "/business",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-subscription",
+      "path": "/en/subscription",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-business",
+      "path": "/es/business",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-subscription",
+      "path": "/es/subscription",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "experiments-value-prop-headline-test-challenger-1",
+      "path": "/experiments/value-prop-headline-test/challenger-1",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-business",
+      "path": "/fr/business",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-subscription",
+      "path": "/fr/subscription",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-business",
+      "path": "/jp/business",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-subscription",
+      "path": "/jp/subscription",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "thanks-giving",
+      "path": "/thanks-giving",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "thanksgiving",
+      "path": "/thanksgiving",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "variations-subscription-var1",
+      "path": "/variations/subscription-var1",
+      "templateId": "program",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "content-forms-af-frescopa-enquire",
+      "path": "/content/forms/af/frescopa/enquire",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-drafts-jalagari-signup",
+      "path": "/en/drafts/jalagari/signup",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en-drafts-jalagari-signup1",
+      "path": "/en/drafts/jalagari/signup1",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-contact-us",
+      "path": "/es/contact-us",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-signup",
+      "path": "/es/signup",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-contact-us",
+      "path": "/fr/contact-us",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-signup",
+      "path": "/fr/signup",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-contact-us",
+      "path": "/jp/contact-us",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-signup",
+      "path": "/jp/signup",
+      "templateId": "form",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-footer",
+      "path": "/es/footer",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es-nav",
+      "path": "/es/nav",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "footer",
+      "path": "/footer",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-footer",
+      "path": "/fr/footer",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-nav",
+      "path": "/fr/nav",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-footer",
+      "path": "/jp/footer",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-nav",
+      "path": "/jp/nav",
+      "templateId": "chrome",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "machines",
+      "path": "/machines",
+      "templateId": "machines",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-drafts-jalagari-machines",
+      "path": "/en/drafts/jalagari/machines",
+      "templateId": "machines",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "en-machines",
+      "path": "/en/machines",
+      "templateId": "machines",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "es-machines",
+      "path": "/es/machines",
+      "templateId": "machines",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "fr-machines",
+      "path": "/fr/machines",
+      "templateId": "machines",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "jp-machines",
+      "path": "/jp/machines",
+      "templateId": "machines",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "variations-machines",
+      "path": "/variations/machines",
+      "templateId": "machines",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-05608fa",
+          "edsBlockName": "sticky-cta",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "content-frescopa-es",
+      "path": "/content/frescopa/es/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "en",
+      "path": "/en/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "es",
+      "path": "/es/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr",
+      "path": "/fr/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp",
+      "path": "/jp/",
+      "templateId": "landing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "locations",
+      "path": "/locations",
+      "templateId": "locations",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-73b2cc0",
+          "edsBlockName": "store-locator"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "en-locations",
+      "path": "/en/locations",
+      "templateId": "locations",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-73b2cc0",
+          "edsBlockName": "store-locator",
+          "convertedBy": "locations"
+        }
+      ]
+    },
+    {
+      "slug": "es-locations",
+      "path": "/es/locations",
+      "templateId": "locations",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-73b2cc0",
+          "edsBlockName": "store-locator",
+          "convertedBy": "locations"
+        }
+      ]
+    },
+    {
+      "slug": "fr-locations",
+      "path": "/fr/locations",
+      "templateId": "locations",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-73b2cc0",
+          "edsBlockName": "store-locator",
+          "convertedBy": "locations"
+        }
+      ]
+    },
+    {
+      "slug": "jp-locations",
+      "path": "/jp/locations",
+      "templateId": "locations",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-73b2cc0",
+          "edsBlockName": "store-locator",
+          "convertedBy": "locations"
+        }
+      ]
+    },
+    {
+      "slug": "quiz",
+      "path": "/quiz",
+      "templateId": "quiz",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-d501d3e",
+          "edsBlockName": "quiz"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "es-quiz",
+      "path": "/es/quiz",
+      "templateId": "quiz",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-d501d3e",
+          "edsBlockName": "quiz",
+          "convertedBy": "quiz"
+        }
+      ]
+    },
+    {
+      "slug": "fr-quiz",
+      "path": "/fr/quiz",
+      "templateId": "quiz",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-d501d3e",
+          "edsBlockName": "quiz",
+          "convertedBy": "quiz"
+        }
+      ]
+    },
+    {
+      "slug": "jp-quiz",
+      "path": "/jp/quiz",
+      "templateId": "quiz",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-d501d3e",
+          "edsBlockName": "quiz",
+          "convertedBy": "quiz"
+        }
+      ]
+    },
+    {
+      "slug": "sustainability",
+      "path": "/sustainability",
+      "templateId": "sustainability",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-c8d3756",
+          "edsBlockName": "cards"
+        },
+        {
+          "id": "candidate-ffbaf58",
+          "edsBlockName": "video"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "es-sustainability",
+      "path": "/es/sustainability",
+      "templateId": "sustainability",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-c8d3756",
+          "edsBlockName": "cards",
+          "convertedBy": "sustainability"
+        },
+        {
+          "id": "candidate-ffbaf58",
+          "edsBlockName": "video",
+          "convertedBy": "sustainability"
+        }
+      ]
+    },
+    {
+      "slug": "fr-sustainability",
+      "path": "/fr/sustainability",
+      "templateId": "sustainability",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-c8d3756",
+          "edsBlockName": "cards",
+          "convertedBy": "sustainability"
+        },
+        {
+          "id": "candidate-ffbaf58",
+          "edsBlockName": "video",
+          "convertedBy": "sustainability"
+        }
+      ]
+    },
+    {
+      "slug": "jp-sustainability",
+      "path": "/jp/sustainability",
+      "templateId": "sustainability",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-c8d3756",
+          "edsBlockName": "cards",
+          "convertedBy": "sustainability"
+        },
+        {
+          "id": "candidate-ffbaf58",
+          "edsBlockName": "video",
+          "convertedBy": "sustainability"
+        }
+      ]
+    },
+    {
+      "slug": "es-products",
+      "path": "/es/products",
+      "templateId": "catalog",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "fr-products",
+      "path": "/fr/products",
+      "templateId": "catalog",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "jp-products",
+      "path": "/jp/products",
+      "templateId": "catalog",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "about-us",
+      "path": "/about-us",
+      "templateId": "about-us",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "coffee",
+      "path": "/coffee",
+      "templateId": "coffee",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-aa7debd",
+          "edsBlockName": "product-list-page-custom",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "contact-us",
+      "path": "/contact-us",
+      "templateId": "contact-us",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-d00b398",
+          "edsBlockName": "form",
+          "convertedBy": "machines"
+        }
+      ]
+    },
+    {
+      "slug": "en-products",
+      "path": "/en/products",
+      "templateId": "en-products",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-c7f7f02",
+          "edsBlockName": "product-list-page"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "candidate-98362e3",
+          "edsBlockName": "offer"
+        },
+        {
+          "id": "candidate-a4402e7",
+          "edsBlockName": "reward"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-73b2cc0",
+          "edsBlockName": "store-locator",
+          "convertedBy": "locations"
+        },
+        {
+          "id": "candidate-c8d3756",
+          "edsBlockName": "cards",
+          "convertedBy": "sustainability"
+        }
+      ]
+    },
+    {
+      "slug": "nav",
+      "path": "/nav",
+      "templateId": "nav",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "search",
+      "path": "/search",
+      "templateId": "search",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "subscription",
+      "path": "/subscription",
+      "templateId": "subscription",
+      "status": "pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": [
+        {
+          "id": "candidate-c2b4fe1",
+          "edsBlockName": "teaser",
+          "convertedBy": "machines"
+        },
+        {
+          "id": "candidate-c8d3756",
+          "edsBlockName": "cards",
+          "convertedBy": "sustainability"
+        }
+      ]
+    }
+  ]
+}

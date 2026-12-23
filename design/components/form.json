@@ -1,0 +1,56 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "form",
+  "title": "Adaptive form",
+  "looks": [
+    {
+      "name": "default",
+      "description": "12-column grid form: 18px legends and labels, 42px inputs with a 2px #ffbb63 border and 20px radius, gold checkbox, full-width (auto from 600px) brand-blue pill submit; ships the source form block's page-wide border-box reset."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "form",
+      "selector": ".form form",
+      "description": "The rendered definition, data-action = AEM Forms submit URL."
+    },
+    {
+      "part": "panel",
+      "selector": ".form fieldset.panel-wrapper",
+      "repeats": true,
+      "description": "Panel with a legend; its own 12-column grid."
+    },
+    {
+      "part": "field",
+      "selector": ".form .field-wrapper",
+      "repeats": true,
+      "description": "Label + control (text, email, number, drop-down, textarea, checkbox) or plain text."
+    },
+    {
+      "part": "submit",
+      "selector": ".form .submit-wrapper",
+      "description": "Submit button."
+    },
+    {
+      "part": "message",
+      "selector": ".form-message",
+      "description": "Success / error message inserted before the form after a submission."
+    }
+  ],
+  "properties": [
+    {
+      "name": "definition",
+      "type": "richtext",
+      "required": false,
+      "part": "form",
+      "description": "A code block holding the AEM Forms JSON definition (as the source contact-us page)."
+    },
+    {
+      "name": "source",
+      "type": "link",
+      "required": false,
+      "part": "form",
+      "description": "Or a link to a form document (e.g. /content/forms/af/frescopa/enquire) whose code block holds the definition (as the source embed-adaptive-form)."
+    }
+  ]
+}

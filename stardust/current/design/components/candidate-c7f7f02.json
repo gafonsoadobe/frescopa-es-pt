@@ -1,0 +1,11 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-c7f7f02",
+  "title": "product-list-page",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    }
+  ]
+}

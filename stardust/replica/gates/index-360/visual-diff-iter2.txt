@@ -1,0 +1,538 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-iter2/
+source side: the live snapshot stardust/replica/gates/index-360/live-snapshot.json (frozen 2026-12-22T23:40:34.146Z) — no live navigation; proto-full.png = stardust/replica/gates/index-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5298,
+  "textLen": 1274,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16d1b6ae5df297ba08072ceabac42bde14b12fce1.png?width=750&format=webply&optimize=medium",
+    "natural": "750x265",
+    "rendered": "312x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=21144",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=94080",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=27511",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=100447",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=79279",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=85646",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "300x126",
+    "rendered": "66x26",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "google_gray.svg",
+    "natural": "300x98",
+    "rendered": "52x17",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18d90d06cb150321e2b7de19e82a9818c57b1eaaa.png?width=750&format=webply&optimize=medium",
+    "natural": "408x423",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_11f2acc820929d908638cf3f7f133c5ac9792a560.png?width=750&format=webply&optimize=medium",
+    "natural": "298x411",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1611a15fc05b259399fa254f961f08b9f7804cd23.png?width=750&format=webply&optimize=medium",
+    "natural": "446x414",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b4036e97de71a31f998526cf47deb2999dbaee87.png?width=750&format=webply&optimize=medium",
+    "natural": "376x408",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ad953e2b8b4f9e3e3f11e8fb8cedeca7a5ab2343.png?width=750&format=webply&optimize=medium",
+    "natural": "308x484",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1870cf82ecc3766a659994c68c9ab2e7de4349e58.png?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "312x234",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16d7eab53582b829e5d124de31bca9e733007bbd9.png?width=750&format=webply&optimize=medium",
+    "natural": "750x502",
+    "rendered": "312x234",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Your perfect coffee in four ques",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Try a new roast at a Fréscopa ne",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Shop all Fréscopa products.",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Coffee Made Personal",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "MYBARISTA COFFEE QUIZ...",
+    "color": "rgb(88, 24, 29)"
+   },
+   {
+    "text": "Find Another Location NO",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "title",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "offer-left",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "search",
+    "width": 400,
+    "left": 54
+   },
+   {
+    "sel": "gm-style",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "cards-card-body",
+    "width": 252,
+    "left": 54
+   },
+   {
+    "sel": "cards-card-body",
+    "width": 252,
+    "left": 54
+   },
+   {
+    "sel": "reward-left",
+    "width": 356,
+    "left": 44
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 5298,
+  "textLen": 1274,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16d1b6ae5df297ba08072ceabac42bde14b12fce1.png?width=750&format=webply&optimize=medium",
+    "natural": "750x265",
+    "rendered": "312x490",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=100447",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51414!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=94080",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=27511",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=79279",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23603!3i51416!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=85646",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "vt?pb=!1m5!1m4!1i17!2i23604!3i51415!4i256!2m3!1e0!2sm!3i807575270!2m3!1e2!6m1!3e5!3m18!2sen-US!3sUS!5e18!12m5!1e68!2m2!1sset!2sRoadmap!4e2!12m3!1e37!2m1!1ssmartmaps!12m4!1e26!2m2!1sstyles!2zcC5zOi02MHxwLmw6LTYw!4e0!5m1!1e3!23i46991212!23i47054750!23i47083502&key=AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g&token=21144",
+    "natural": "256x256",
+    "rendered": "256x256",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "150x150",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "svg%3E",
+    "natural": "300x126",
+    "rendered": "66x26",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "google_gray.svg",
+    "natural": "300x98",
+    "rendered": "52x17",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_18d90d06cb150321e2b7de19e82a9818c57b1eaaa.png?width=750&format=webply&optimize=medium",
+    "natural": "408x423",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_11f2acc820929d908638cf3f7f133c5ac9792a560.png?width=750&format=webply&optimize=medium",
+    "natural": "298x411",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1611a15fc05b259399fa254f961f08b9f7804cd23.png?width=750&format=webply&optimize=medium",
+    "natural": "446x414",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1b4036e97de71a31f998526cf47deb2999dbaee87.png?width=750&format=webply&optimize=medium",
+    "natural": "376x408",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1ad953e2b8b4f9e3e3f11e8fb8cedeca7a5ab2343.png?width=750&format=webply&optimize=medium",
+    "natural": "308x484",
+    "rendered": "224x100",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_1870cf82ecc3766a659994c68c9ab2e7de4349e58.png?width=750&format=webply&optimize=medium",
+    "natural": "750x500",
+    "rendered": "312x234",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_16d7eab53582b829e5d124de31bca9e733007bbd9.png?width=750&format=webply&optimize=medium",
+    "natural": "750x502",
+    "rendered": "312x234",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Your perfect coffee in four ques",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Try a new roast at a Fréscopa ne",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Shop all Fréscopa products.",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Coffee Made Personal",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "36px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   },
+   {
+    "text": "MYBARISTA COFFEE QUIZ...",
+    "color": "rgb(88, 24, 29)"
+   },
+   {
+    "text": "Find Another Location NO",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser__text",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "offer__copy",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "locator__search",
+    "width": 400,
+    "left": 54
+   },
+   {
+    "sel": "gm-style",
+    "width": 312,
+    "left": 24
+   },
+   {
+    "sel": "section__inner",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "feature__body",
+    "width": 252,
+    "left": 54
+   },
+   {
+    "sel": "feature__body",
+    "width": 252,
+    "left": 54
+   },
+   {
+    "sel": "reward__copy",
+    "width": 356,
+    "left": 44
+   }
+  ]
+ }
+}

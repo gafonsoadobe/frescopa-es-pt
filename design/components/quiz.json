@@ -1,0 +1,54 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "quiz",
+  "title": "Coffee quiz",
+  "looks": [
+    {
+      "name": "default",
+      "description": "White question step capped at 1080px: brown display heading, option row between two gold rules (cover photos or icon cards with a gold hover frame), progress line; slider question; orange result panel with a sign-in form."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "step",
+      "selector": ".quiz-inner-container",
+      "description": "One question (class step-N), patched in place between image questions."
+    },
+    {
+      "part": "options",
+      "selector": ".quiz-options",
+      "description": "Option row between the gold top and bottom rules (a form for the slider question)."
+    },
+    {
+      "part": "option",
+      "selector": ".quiz-option",
+      "repeats": true,
+      "description": "One answer button: image wrapper (cover or icon) and description; clicking advances."
+    },
+    {
+      "part": "slider",
+      "selector": ".quiz-slider-row",
+      "repeats": true,
+      "description": "Range slider between a min and a max label (slider question)."
+    },
+    {
+      "part": "progress",
+      "selector": ".quiz-progress",
+      "description": "Question N of M."
+    },
+    {
+      "part": "result",
+      "selector": ".quiz-results",
+      "description": "Profile heading, orange result panel, sign-in form (does not submit, as the source) and Restart Quiz."
+    }
+  ],
+  "properties": [
+    {
+      "name": "fragment",
+      "type": "link",
+      "required": true,
+      "part": "step",
+      "description": "The only authored cell: a link to the quiz content fragment (e.g. /content/dam/frescopa/en/quiz/coffee-profile); questions and options are read from it through the AEM publish persisted query frescopa/QuizByPath."
+    }
+  ]
+}

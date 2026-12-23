@@ -1,0 +1,151 @@
+{
+  "slug": "en-coffee",
+  "type": "category",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-aa7debd"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "3c94b1acb61e",
+    "footer": "218ef5e47587",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Frescopa Coffee",
+    "description": null,
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Frescopa Coffee",
+    "url": "https://frescopa.coffee/en/coffee"
+  },
+  "migratedAt": "2026-12-23T03:15:37Z",
+  "designSha": "377c67e7604c",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "e83590211bdf",
+  "sourceProposedSha": "c1404a3947a0",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [
+    "content-fidelity"
+  ],
+  "gateEvidence": {
+    "content-fidelity": "content-diff capture vs render: 0 looks-same red, 0 nothing-lost yellow (stardust/.work/cluster-category/cd-en-coffee.txt); block-roundtrip closed"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 11,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fen%2Fcoffee",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbdr212/hbdr212",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbdr212/hbdr212",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbdr212/hbdr212",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbex213/hbex213",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbex213/hbex213",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbex213/hbex213",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbmr211/hbmr211",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbmr211/hbmr211",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/hbmr211/hbmr211",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod311/pod311",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod311/pod311",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod311/pod311",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod341/pod341",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod341/pod341",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod341/pod341",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod351/pod351",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod351/pod351",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/products/pod351/pod351",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "en/coffee/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "en/coffee/_meta.json",
+  "driverVersion": "1"
+}

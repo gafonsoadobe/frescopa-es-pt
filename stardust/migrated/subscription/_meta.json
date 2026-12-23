@@ -1,0 +1,91 @@
+{
+  "slug": "subscription",
+  "type": "program",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "candidate-c2b4fe1",
+    "candidate-c8d3756"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": "68eac0f1e615",
+    "footer": "2beb04a77f48",
+    "css": "f6ac4b8af500"
+  },
+  "deviations": [],
+  "migrationDecisions": [
+    {
+      "kind": "metadata-placement",
+      "reason": "metadata block authored inside the last section (as sustainability): a metadata-only section delivers as an empty section with the shell margin (+20px page height); the local harness was built from a copy with metadata in its own section (build-harness drops a block cell when metadata shares the last section)"
+    },
+    {
+      "kind": "media-rehost",
+      "source": "cards image cells authored as bare links to delivery-p149891 Dynamic Media URLs (AdobeStock_207599767.avif, coffee-package.png, Frescopa-coffee-friends-104.png?smartcrop=Banner-1300x435); teaser and og image on frescopa.coffee media bus",
+      "target": "DA media/subscription/* authored as <img> (same renditions, smartcrop kept)",
+      "reason": "DA media protocol: editorial images rehosted; cards block still accepts the link-cell model for siblings"
+    }
+  ],
+  "metadata": {
+    "title": "Subscription",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Subscription",
+    "description": "Simply answer a few questions based on your preferences and identify your flavor profile. That’ll help us know what to recommend to you as you ...",
+    "url": "https://frescopa.coffee/subscription"
+  },
+  "migratedAt": "2026-12-23T01:54:49Z",
+  "designSha": "1be9366dafbe",
+  "migrationJsonSha": "39a3dfc0aa2a",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "548a3f621c01",
+  "sourceProposedSha": "b82f3f9ab572",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 6,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "/tea",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/accessories",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/customer/account",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/login?redirect=%2Fsubscription",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/blog",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "subscription/index.html",
+  "outputPathDefault": "trailing-slash",
+  "sidecar": "subscription/_meta.json",
+  "driverVersion": "1"
+}

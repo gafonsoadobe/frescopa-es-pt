@@ -1,0 +1,77 @@
+{
+ "url": "https://main--d83ff13f--aemcoder.aem.page/fr/",
+ "at": "2026-12-23T05:19:17.492Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 1,
+  "textNodes": 79,
+  "controls": 28,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.teaser-content",
+   "path": "div.teaser-text > div.teaser-cta > p > a",
+   "text": "répondez à notre quiz sur le café",
+   "cutMin": 46,
+   "cutMax": 46
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a",
+   "path": "div.teaser-text > div.teaser-cta > p > a",
+   "text": "répondez à notre quiz sur le café",
+   "cutMin": 27,
+   "cutMax": 27
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.reward.light",
+   "path": "div.reward-content > div.reward-copy > div.reward-title > h6#les-récompenses-non-réclamées-sont-un-cadeau-manqué-",
+   "text": "les récompenses non réclamées sont un cadeau manqué !",
+   "cutMin": 107,
+   "cutMax": 107
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.reward.light",
+   "path": "div.reward-content > div.reward-copy > div.reward-detail > p",
+   "text": "surprise your loved ones with the ultimate coffee experience",
+   "cutMin": 63,
+   "cutMax": 63
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 1,
+   "textNodes": 79,
+   "controls": 28,
+   "total": 0
+  }
+ }
+}

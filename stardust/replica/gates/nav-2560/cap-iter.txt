@@ -1,0 +1,13 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frescopa.coffee/nav
+  modules  3 sections: capped 1424 ×3 · full-bleed ×0
+  contentMaxWidth 1424px (module) · shellMaxWidth fluid · root body.appear > main
+build  http://localhost:8791/nav-proposed.html
+  modules  3 sections: capped 1424 ×3 · full-bleed ×0
+  contentMaxWidth 1424px (module) · shellMaxWidth fluid · root body > main
+rows
+  ✓ content cap: live 1424px = build 1424px (±20, shared module cap)
+  ✓ module 1/3: 1424px = 1424px
+  ✓ module 2/3: 1424px = 1424px
+  ✓ module 3/3: 1424px = 1424px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/nav-2560/cap-iter.json)

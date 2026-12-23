@@ -1,0 +1,397 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-23T00:58:22.799Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/quiz",
+      "http://localhost:8791/quiz-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://frescopa.coffee/quiz",
+    "http://localhost:8791/quiz-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body.appear > main",
+      "isBody": false,
+      "leaves": 8,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.teaser-container > div.teaser-wrapper",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 714,
+        "via": "max-width",
+        "selector": "div.section.teaser-container > div.teaser-wrapper > div.teaser.light > div.foreground",
+        "tier": 4,
+        "share": 0.25,
+        "section": 0,
+        "w1": 714,
+        "maxWidth": "540px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body.appear > main > div.section.teaser-container > div.quiz-wrapper",
+        "tier": 2,
+        "share": 0.75,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1080,
+        "via": "max-width",
+        "selector": "div.quiz-wrapper > div.quiz.block > div > div.quiz-inner-container.step-0",
+        "tier": 5,
+        "share": 0.75,
+        "section": 1,
+        "w1": 1080,
+        "maxWidth": "1080px"
+      },
+      {
+        "kind": "module",
+        "px": 934,
+        "via": "fixed",
+        "selector": "div.quiz.block > div > div.quiz-inner-container.step-0 > h2",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 934,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div > div.quiz-inner-container.step-0 > div.quiz-options > button",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 368,
+        "via": "fixed",
+        "selector": "div.quiz-inner-container.step-0 > div.quiz-options > button > span.quiz-option-description",
+        "tier": 8,
+        "share": 0.13,
+        "section": 1,
+        "w1": 368,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div > div.quiz-inner-container.step-0 > div.quiz-options > button",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 276,
+        "via": "fixed",
+        "selector": "div.quiz-inner-container.step-0 > div.quiz-options > button > span.quiz-option-description",
+        "tier": 8,
+        "share": 0.13,
+        "section": 1,
+        "w1": 276,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div > div.quiz-inner-container.step-0 > div.quiz-options > button",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 296,
+        "via": "fixed",
+        "selector": "div.quiz-inner-container.step-0 > div.quiz-options > button > span.quiz-option-description",
+        "tier": 8,
+        "share": 0.13,
+        "section": 1,
+        "w1": 296,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div > div.quiz-inner-container.step-0 > div.quiz-options > button",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 271,
+        "via": "fixed",
+        "selector": "div.quiz-inner-container.step-0 > div.quiz-options > button > span.quiz-option-description",
+        "tier": 8,
+        "share": 0.13,
+        "section": 1,
+        "w1": 271,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body.appear > main > div.section.teaser-container > div.teaser-wrapper",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section.teaser-container > div.teaser-wrapper"
+      },
+      {
+        "index": 1,
+        "selector": "body.appear > main > div.section.teaser-container > div.quiz-wrapper",
+        "px": 1424,
+        "capSelector": "body.appear > main > div.section.teaser-container > div.quiz-wrapper"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 53
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "body > main",
+      "isBody": false,
+      "leaves": 8,
+      "w2": 2560
+    },
+    "origins": [
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--quiz > div.section__inner",
+        "tier": 2,
+        "share": 0.25,
+        "section": 0,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 714,
+        "via": "max-width",
+        "selector": "section.section.section--quiz > div.section__inner > div.teaser > div.teaser__content",
+        "tier": 4,
+        "share": 0.25,
+        "section": 0,
+        "w1": 714,
+        "maxWidth": "540px"
+      },
+      {
+        "kind": "module",
+        "px": 1424,
+        "via": "max-width",
+        "selector": "body > main > section.section.section--quiz > div.section__inner",
+        "tier": 2,
+        "share": 0.75,
+        "section": 1,
+        "w1": 1424,
+        "maxWidth": "1360px"
+      },
+      {
+        "kind": "module",
+        "px": 1080,
+        "via": "max-width",
+        "selector": "section.section.section--quiz > div.section__inner > div.quiz > div.quiz__step.step-0",
+        "tier": 4,
+        "share": 0.75,
+        "section": 1,
+        "w1": 1080,
+        "maxWidth": "1080px"
+      },
+      {
+        "kind": "module",
+        "px": 934,
+        "via": "fixed",
+        "selector": "div.section__inner > div.quiz > div.quiz__step.step-0 > h2",
+        "tier": 5,
+        "share": 0.13,
+        "section": 1,
+        "w1": 934,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div.quiz > div.quiz__step.step-0 > div.quiz__options > button.quiz__option",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 368,
+        "via": "fixed",
+        "selector": "div.quiz__step.step-0 > div.quiz__options > button.quiz__option > span.quiz__desc",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 368,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div.quiz > div.quiz__step.step-0 > div.quiz__options > button.quiz__option",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 276,
+        "via": "fixed",
+        "selector": "div.quiz__step.step-0 > div.quiz__options > button.quiz__option > span.quiz__desc",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 276,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div.quiz > div.quiz__step.step-0 > div.quiz__options > button.quiz__option",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 296,
+        "via": "fixed",
+        "selector": "div.quiz__step.step-0 > div.quiz__options > button.quiz__option > span.quiz__desc",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 296,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 520,
+        "via": "max-width",
+        "selector": "div.quiz > div.quiz__step.step-0 > div.quiz__options > button.quiz__option",
+        "tier": 6,
+        "share": 0.13,
+        "section": 1,
+        "w1": 520,
+        "maxWidth": "520px"
+      },
+      {
+        "kind": "module",
+        "px": 271,
+        "via": "fixed",
+        "selector": "div.quiz__step.step-0 > div.quiz__options > button.quiz__option > span.quiz__desc",
+        "tier": 7,
+        "share": 0.13,
+        "section": 1,
+        "w1": 271,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "body > main > section.section.section--quiz > div.section__inner",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--quiz > div.section__inner"
+      },
+      {
+        "index": 1,
+        "selector": "body > main > section.section.section--quiz > div.section__inner",
+        "px": 1424,
+        "capSelector": "body > main > section.section.section--quiz > div.section__inner"
+      }
+    ],
+    "shellMaxWidth": null,
+    "contentMaxWidth": 1424,
+    "contentFrom": "module",
+    "maxCap": 1424,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 46
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "content cap",
+        "detail": "live 1424px = build 1424px (±20, shared module cap)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "1424px = 1424px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/quiz-2560/cap-iter.json"
+}

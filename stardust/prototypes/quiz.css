@@ -1,0 +1,386 @@
+/*
+ * Coffee quiz (quiz) modules — full-height image teaser (eyebrow + title, empty
+ * description and CTA cells) and the quiz widget (image-option questions, slider
+ * question, result panel). One section, one wrapper per block, as live.
+ * Values lifted from the source block CSS (teaser, quiz — blocks/quiz/quiz.css,
+ * captured at stardust/.work/source-css/blocks_quiz_quiz.css) and
+ * stardust/replica/spec/quiz-*.json. Shared layers: canon.css.
+ * Teaser rules follow subscription.css (not imported: other archetypes' page layers —
+ * canon back-port note).
+ */
+
+/* No Roboto Light on this template: the live page resolves weight 300 to the regular
+   face (same as coffee/machines/subscription/contact-us — canon back-port note). */
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('assets/fonts/roboto-regular.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- teaser (hero, image background, text left) ---------- */
+.teaser {
+  position: relative;
+  height: 490px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+
+.teaser__media {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.teaser__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.teaser__content {
+  position: relative;
+  display: flex;
+  max-width: 540px;
+  padding: 70px 40px;
+}
+
+.teaser__eyebrow {
+  display: block;
+  font: 700 12px/16px roboto, sans-serif;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.teaser__title {
+  margin: 0;
+  font: 400 54px/50px var(--font-display);
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.teaser__desc { color: #fff; }
+
+/* R-04 pattern (inconsistency register): below 900px the 490px teaser is overflow: hidden;
+   the text column scrolls inside the same box instead of clipping — nothing moves at rest. */
+@media (width < 900px) {
+  .teaser__content {
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .teaser__content::-webkit-scrollbar { display: none; }
+}
+
+@media (width >= 900px) {
+  .teaser__content {
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 10px 87px;
+  }
+
+  .teaser__title {
+    font: 400 56px/56px var(--font-display);
+  }
+}
+
+/* ---------- quiz widget ---------- */
+.quiz__step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1080px;
+  margin: 40px auto;
+  padding: 0;
+  border-radius: 18px;
+  background: #fff;
+}
+
+.quiz__step h2 {
+  margin-bottom: 32px;
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: #7a4a2f;
+  text-align: center;
+}
+
+.quiz__options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  margin-bottom: 32px;
+  padding: 40px 0;
+  border-top: 1px solid #eba439;
+  border-bottom: 1px solid #eba439;
+}
+
+.quiz__option {
+  position: relative;
+  min-width: 180px;
+  max-width: 520px;
+  min-height: 80px;
+  margin-bottom: 30px;
+  padding: 0;
+  border: none;
+  background: none;
+  font: 400 32px/24px var(--font-display);
+  color: #7a4a2f;
+  cursor: pointer;
+  opacity: 1;
+  animation: quiz-fade-in 2s ease-in 1;
+}
+
+.quiz__img {
+  position: relative;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.quiz__img img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  border: none;
+  box-shadow: none;
+}
+
+.quiz__img::after {
+  content: '';
+  position: absolute;
+  inset: 10px;
+  z-index: 2;
+  border: 3px solid #eba439;
+  border-radius: 6px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.5s;
+}
+
+/* hover — observed live (stardust/replica/motion/quiz-live-hover.json): the frame
+   fades in (0.5s) and the cover image dims (filter 1s) */
+.quiz__img:hover::after { opacity: 1; }
+
+.quiz__img--cover:hover img {
+  filter: brightness(0.7);
+  transition: filter 1s;
+}
+
+.quiz__img--cover img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.quiz__img--icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 365px;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  box-shadow: 0 10px 20px rgb(0 0 0 / 12%);
+}
+
+.quiz__img--icon img {
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: scale-down;
+}
+
+.quiz__desc { margin-top: 20px; }
+
+.quiz__progress {
+  margin-top: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: #58181d;
+}
+
+/* slider question */
+.quiz__options--sliders {
+  flex-direction: column;
+  gap: 32px;
+}
+
+.quiz__slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 90%;
+  margin-bottom: 18px;
+  padding: 18px 24px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+}
+
+.quiz__slider-labels {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.quiz__slider-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #7a4a2f;
+}
+
+.quiz__slider-label--right { text-align: right; }
+
+.quiz__slider {
+  width: 100%;
+  height: 8px;
+  border-radius: 8px;
+  outline: none;
+  background: #e0e0e0;
+  accent-color: #f4a32c;
+}
+
+/* result panel */
+.quiz__profile-heading {
+  margin-top: 58px;
+  margin-bottom: 0;
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: #58181d;
+  text-align: center;
+}
+
+.quiz__result {
+  max-width: 100%;
+  margin: 16px auto;
+  padding: 48px 32px 40px;
+  border-radius: 18px;
+  background: #e05633;
+  box-shadow: 0 4px 24px rgb(0 0 0 / 7%);
+  font-size: 18px;
+  color: #fff;
+  text-align: center;
+}
+
+.quiz__result h1 {
+  margin-bottom: 16px;
+  font-family: var(--font-display);
+  font-size: 56px;
+  font-weight: 400;
+  color: #fff;
+  text-align: center;
+}
+
+.quiz__result h2 {
+  margin-top: 40px;
+  margin-bottom: 0;
+  font-family: var(--font-display);
+  font-size: 36px;
+  color: #fff;
+}
+
+.quiz__result p {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.quiz__profile-subtitle {
+  margin-bottom: 18px;
+  font-style: italic;
+  text-align: center;
+}
+
+.quiz__login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 40px 32px 32px;
+}
+
+.quiz__login form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.quiz__login label {
+  margin-bottom: 7px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #58181d;
+  text-align: left;
+}
+
+.quiz__login input {
+  margin-bottom: 30px;
+  padding: 12px 14px;
+  border: 2px solid #eba439;
+  border-radius: 50px;
+  background: #fafbfc;
+  box-shadow: 0 1px 2px rgb(30 58 76 / 4%);
+  font-size: 20px;
+  color: #1e3a4c;
+}
+
+.quiz__login input:focus {
+  border: 1.5px solid #e05633;
+  outline: none;
+}
+
+.quiz__forgot {
+  display: block;
+  margin: 14px auto 0;
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.quiz__bottom-text {
+  margin-top: 18px;
+  font-size: 16px;
+  color: #58181d;
+  text-align: center;
+}
+
+.quiz__create {
+  margin-left: 4px;
+  font-weight: 500;
+  color: #a33532;
+  text-decoration: underline;
+}
+
+@keyframes quiz-fade-in {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* quiz.css: `@media (width <= 700px)` */
+@media (width <= 700px) {
+  .quiz__step,
+  .quiz__result {
+    max-width: 98vw;
+    padding: 18px 4vw;
+  }
+
+  .quiz__option {
+    min-width: 120px;
+    padding: 16px 8px;
+    font-size: 10px;
+  }
+}

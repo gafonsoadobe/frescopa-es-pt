@@ -1,0 +1,206 @@
+/*
+ * Subscription (program) modules — full-height image teaser with description and CTA,
+ * numbered step cards. Values lifted from the source block CSS (teaser, cards
+ * `.numbered` variant, styles.css) and stardust/replica/spec/subscription-*.json.
+ * Shared layers: canon.css. Teaser rules follow index.css / coffee.css (not imported:
+ * those are the other archetypes' page layers).
+ */
+
+/* No Roboto Light on this template: the canon's 300 face comes from the home page's map
+   widget (Google Fonts). Here the live page resolves weight 300 to the regular face, so the
+   300 slot is re-pointed at it (canon back-port note: scope the light face to the home page). */
+@font-face {
+  font-family: roboto;
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('assets/fonts/roboto-regular.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* styles.css: `body { counter-reset: my-card-counter }` drives the numbered cards */
+body { counter-reset: my-card-counter; }
+
+/* styles.css block-content rhythm (p, ul: .5em / 1.5625em) — the canon's p margin is the
+   default-content one; inside these blocks the source keeps the global rule */
+.teaser__desc p,
+.step__body p {
+  margin: 0.5em 0 1.5625em;
+}
+
+/* styles.css: `main > .section + .numbered { margin: 20px }` */
+main > .section + .section--numbered {
+  margin: 20px;
+}
+
+/* ---------- teaser (hero, image background, text left) ---------- */
+.teaser {
+  position: relative;
+  height: 490px;
+  overflow: hidden;
+  border-radius: var(--radius-card);
+}
+
+.teaser__media {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.teaser__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.teaser__content {
+  position: relative;
+  display: flex;
+  max-width: 540px;
+  padding: 70px 40px;
+}
+
+.teaser__eyebrow {
+  display: block;
+  font: 700 12px/16px roboto, sans-serif;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.teaser__title {
+  margin: 0;
+  font: 400 54px/50px var(--font-display);
+  letter-spacing: 0;
+  color: #fff;
+}
+
+.teaser__desc { color: #fff; }
+.teaser__desc p { color: inherit; }
+
+.teaser .btn {
+  border: 0;
+  color: #fff;
+}
+
+/* R-04 (inconsistency register): below 900px the source's 490px teaser clips the last
+   lines of its description and hides the CTA (overflow: hidden, 70px top padding). The
+   text column scrolls inside the same box instead — nothing moves or resizes at rest. */
+@media (width < 900px) {
+  .teaser__content {
+    box-sizing: border-box;
+    height: 100%;
+    overflow-y: auto;
+    scrollbar-width: none;
+  }
+
+  .teaser__content::-webkit-scrollbar { display: none; }
+}
+
+@media (width >= 900px) {
+  .teaser__content {
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 10px 87px;
+  }
+
+  .teaser__title {
+    font: 400 56px/56px var(--font-display);
+  }
+}
+
+/* ---------- numbered step cards (cards block, `.numbered` section) ---------- */
+main > .section--steps > .section__inner {
+  box-sizing: border-box;
+  padding: 40px;
+}
+
+.steps > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin: 16px;
+  border-radius: 5px;
+  background-color: var(--c-bg);
+  list-style: none;
+}
+
+.step__media {
+  width: 100%;
+  max-width: none;
+  overflow: hidden;
+  border-radius: 20px;
+  line-height: 0;
+}
+
+.step__media img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.step__body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: none;
+  margin: 16px;
+  text-align: center;
+}
+
+.step__body::before {
+  content: counter(my-card-counter);
+  counter-increment: my-card-counter;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font: 300px/300px Baskerville, serif;
+  color: rgb(0 0 0 / 10%);
+}
+
+.step__body h3 { font-size: 36px; }
+.step__body p { font-size: 18px; }
+
+@media (width >= 600px) {
+  .step { flex-direction: row; gap: 40px; }
+  .step:nth-child(even) { flex-direction: row-reverse; }
+  .step__media { max-width: 400px; }
+
+  .step__body {
+    max-width: 500px;
+    text-align: left;
+  }
+
+  .step__body::before { font: 400px/400px Baskerville, serif; }
+}
+
+@media (width >= 900px) {
+  main > .section--steps > .section__inner { padding: 20px 90px; }
+  .step { gap: 80px; }
+  .step__media { max-width: 468px; }
+  .step__body { max-width: 600px; }
+
+  .step__body h3 {
+    margin-top: 0;
+    font-size: 48px;
+  }
+}

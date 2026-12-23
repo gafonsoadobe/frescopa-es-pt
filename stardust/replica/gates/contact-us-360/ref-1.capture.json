@@ -1,0 +1,36 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://frescopa.coffee/contact-us",
+  "width": 360,
+  "vh": 900,
+  "height": 4131,
+  "chunks": 5,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [
+    "roboto-fallback"
+  ],
+  "deadFaces": [
+    "roboto-fallback|400|normal"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      5000
+    ]
+  },
+  "snapshot": {
+    "file": "stardust/replica/gates/contact-us-360/ref-1.snapshot.json",
+    "capturedAt": "2026-12-23T00:43:31.563Z",
+    "contentHash": "sha256:2ecf4cfe878f32d1220a721b0f8885a721b857dbaa5bd942c1abdbb3df73bd7e"
+  },
+  "at": "2026-12-23T00:43:33.367Z"
+}

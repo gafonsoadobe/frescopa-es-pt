@@ -1,0 +1,14 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://frescopa.coffee/locations
+  shell     1424px  max-width body.appear > main > div.section.store-locator-container > div.store-locator-wrapper  (tier 2, holds 90% of the text)
+  modules  2 sections: capped 1424 ×1, 880 ×1 · full-bleed ×0
+  contentMaxWidth 1424px (shell) · shellMaxWidth 1424px · root body.appear > main
+build  http://localhost:8791/locations-proposed.html
+  shell     1424px  max-width body > main > section.section.section--locations > div.section__inner  (tier 2, holds 90% of the text)
+  modules  2 sections: capped 1424 ×1, 880 ×1 · full-bleed ×0
+  contentMaxWidth 1424px (shell) · shellMaxWidth 1424px · root body > main
+rows
+  ✓ wrapper cap: live 1424px = build 1424px (±20)
+  ✓ module 1/2: 1424px = 1424px
+  ✓ module 2/2: 880px = 880px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/locations-2560/cap-iter.json)

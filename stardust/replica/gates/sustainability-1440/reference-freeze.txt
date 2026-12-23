@@ -1,0 +1,1 @@
+reference: frozen 1440×5208, primed, noise floor 2.02% in 1 variable region(s) (rows 4272–4848) → mask 4272:576; outside them 0.00%; timers held: 1

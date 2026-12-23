@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:migrate
+  writtenBy:        stardust:migrate
+  writtenAt:        2026-12-23T02:40:50Z
+  page:             Máquinas
+  slug:             es-machines
+  pagePath:         migrated/es/machines/index.html
+  renderBranch:     A
+  sourceProposed:   stardust/.work/cluster-machines/src/es-machines.html
+  sourceCurrent:    stardust/current/pages/es-machines.json
+  againstDirection: stardust/direction.md (Active)
+  design:           design/ (sha: 7e2c209340e0)
+  migrationJson:    stardust/migration.json (sha: 39a3dfc0aa2a)
+  directionJson:    stardust/direction.json (sha: null)
+  canonShas:        header:4cf4729551ca footer:2beb04a77f48 css:f6ac4b8af500
+  decisionTrace:    _meta.json
+  brokenInternalLinks: 15
+  stardustVersion:  local
+-->
+<style>
+:root {
+  --c-text: #58181d;
+  --c-bg: #fff;
+  --c-beige: #f4e9dc;
+  --c-brand: #a33532;
+  --c-primary: #00647d;
+  --c-secondary: #dc6e52;
+  --c-tertiary: #eba439;
+  --c-black: #2c2c2c;
+  --c-ink-700: #2b2b2b;
+  --c-button-secondary: #95351d;
+  --font-base: roboto, roboto-fallback;
+  --font-body: roboto, sans-serif;
+  --font-display: baskerville, serif;
+  --ls-wide: 0.04em;
+  --ls-button: 0.08em;
+  --space-small: 16px;
+  --space-medium: 24px;
+  --space-big: 32px;
+  --space-xbig: 40px;
+  --nav-height: 70px;
+  --site-width: 1360px;
+  --radius-card: 12px;
+  --radius-pill: 24px;
+  --shadow-card: 0 10px 20px rgb(0 0 0 / 12%);
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Máquinas","description":"","url":"https://frescopa.coffee/es/machines"}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Máquinas</title>
+  <meta name="description" content="">
+  <meta property="og:title" content="Máquinas">
+  <meta property="og:description" content="">
+  <meta property="og:image" content="https://frescopa.coffee/media_11a0c20c931ee3fddaf8407e0a34ac367900e9430.svg?width=1200&amp;format=pjpg&amp;optimize=medium">
+  <link rel="preload" href="../../assets/fonts/roboto-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/roboto-medium.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/canon.css">
+  <link rel="stylesheet" href="../../assets/machines.css">
+  <script src="../../assets/canon.js" defer></script>
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__bar">
+      <div class="announce">
+        <div class="announce__inner">
+          <p>FREE SHIPPING FROM $35 &amp; FREE COFFEE SAMPLES with code Frescopa.</p>
+          <p>SHOP NOW</p>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="Main">
+        <button class="nav__hamburger" type="button" aria-label="Open navigation" aria-controls="nav-sections" aria-expanded="false"><span class="nav__hamburger-icon"></span></button>
+        <p class="nav__brand"><a href="../../index.html" aria-label="Home - Frescopa"><img src="../../assets/icons/frescopa_logo.svg" alt="" width="128" height="35"></a></p>
+        <div class="nav__sections" id="nav-sections">
+          <ul>
+            <li><a href="../../coffee/index.html" title="Coffee">Coffee</a></li>
+            <li><a href="../../tea/index.html" title="Tea" data-broken-link="true">Tea</a></li>
+            <li><a href="../../machines/index.html" title="Machines">Machines</a></li>
+            <li><a href="https://frescopa.coffee/accessories" title="Accessories" data-broken-link="true">Accessories</a></li>
+            <li><a href="../../locations/index.html" title="Locations">Locations</a></li>
+            <li><a href="../../sustainability/index.html" title="Sustainability">Sustainability</a></li>
+          </ul>
+        </div>
+        <div class="nav__tools">
+          <div class="nav__tool-wrap">
+            <button class="nav__tool nav__tool--cart" type="button" aria-label="Cart"></button>
+          </div>
+          <div class="nav__tool-wrap">
+            <button class="nav__tool nav__tool--search" type="button" aria-expanded="false" aria-controls="nav-search-panel">Search</button>
+            <div class="nav__panel nav__panel--search" id="nav-search-panel">
+              <form action="/search" role="search"><input id="search" type="search" name="q" placeholder="Search" aria-label="Search"></form>
+            </div>
+          </div>
+          <div class="nav__tool-wrap">
+            <button class="nav__tool nav__tool--account" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="nav-account-panel">
+              <svg width="25" height="25" viewBox="0 0 24 24" aria-label="My Account"><g fill="none" stroke="#000000" stroke-width="1.5"><circle cx="12" cy="6" r="4"></circle><path d="M20 17.5c0 2.485 0 4.5-8 4.5s-8-2.015-8-4.5S7.582 13 12 13s8 2.015 8 4.5Z"></path></g></svg>
+            </button>
+            <div class="nav__panel nav__panel--account" id="nav-account-panel">
+              <div class="signin">
+                <span class="signin__title">Sign in</span>
+                <form class="signin__form" name="signIn_form">
+                  <div class="signin__field">
+                    <input id="signin-email" type="text" name="email" placeholder="Email" autocomplete="username">
+                    <label for="signin-email">Email *</label>
+                  </div>
+                  <div class="signin__field signin__field--password">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="signin__lock signin__icon" aria-hidden="true"><g clip-path="url(#clip0_3785_11045)"><path vector-effect="non-scaling-stroke" d="M7.33 11H16.66C17.4 11 17.99 11.81 17.99 12.82V19.18C17.99 20.18 17.39 21 16.66 21H7.33C6.59 21 6 20.19 6 19.18V12.82C6 11.82 6.6 11 7.33 11Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path><path vector-effect="non-scaling-stroke" d="M8.5 10.86V6.5C8.5 4.57 10.07 3 12 3C13.93 3 15.5 4.57 15.5 6.5V10.86" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path></g><defs><clipPath id="clip0_3785_11045"><rect width="13.5" height="19.5" fill="white" transform="translate(5.25 2.25)"></rect></clipPath></defs></svg>
+                    <input id="signin-password" type="password" name="password" autocomplete="current-password" placeholder="Password" aria-label="Password" aria-required="true">
+                    <label for="signin-password">Password *</label>
+                    <button class="signin__reveal" type="button" aria-label="Click to show password" title="Click to show password"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M17.11 18.12C19.13 17.16 20.85 15.62 22.02 13.67C20.01 10.32 16.28 8.07 11.99 8.07M11.99 8.07C11.09 8.07 10.21 8.17 9.35 8.36M11.99 8.07V4.75M20.5 11.03L23.22 9.03M16.81 8.89L18.45 6.08M3.47 11.03L0.75 9.03M11.3096 10.99C11.5296 10.94 11.7596 10.91 11.9996 10.91C13.5596 10.91 14.8296 12.15 14.8296 13.67C14.8296 14.05 14.7496 14.41 14.6096 14.74M11.9999 16.43C10.4399 16.43 9.16992 15.19 9.16992 13.67C9.16992 13.37 9.21992 13.09 9.30992 12.83M6.13996 9.60001C4.43996 10.57 2.98996 11.96 1.95996 13.67C4.03996 17.15 7.85996 19.27 11.99 19.27C12.57 19.27 13.15 19.23 13.71 19.14M20.4404 22.5L4.44043 2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+                  </div>
+                  <div class="signin__actions">
+                    <button class="signin__forgot" type="button"><span>Forgot password?</span></button>
+                    <button class="signin__submit" type="submit"><span>Sign in</span></button>
+                  </div>
+                </form>
+              </div>
+              <ul class="account-menu" hidden>
+                <li><a href="../../customer/account/index.html" data-broken-link="true">My Account</a></li>
+                <li><button type="button">Logout</button></li>
+              </ul>
+            </div>
+          </div>
+          <a class="nav__signin" href="../../login/index.html?redirect=%2Fes%2Fmachines" data-broken-link="true">Sign in</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main data-template="es-machines">
+    <section class="section section--teaser teaser-container" data-section="1">
+<div class="section__inner teaser-wrapper"><div class="teaser left half-height frescopa-background-blue block" data-block-name="teaser">
+    <div class="background"></div>
+    <div class="foreground">
+      <div class="text">
+        
+        <div class="title">
+              <h3 id="cafeteras-frescopa">Cafeteras Frescopa</h3>
+            </div>
+        <div class="long-description"></div>
+        <div class="cta"></div>
+      </div>
+      </div>
+    
+  </div></div>
+    </section>
+
+    <section class="section section--product-list-page-custom product-list-page-custom-container" data-section="2">
+<div class="section__inner product-list-page-custom-wrapper"><div class="product-list-page-custom block" data-block-name="product-list-page-custom" data-category="29" data-urlpath="coffee-machines"><div class="facets empty"></div><div class="products"><div class="title"><h1></h1><span>(3 Products)</span><div class="sort"><button>Sort By: Relevance</button><div class="overlay"><button class="close">Close</button><ul><li><a href="#">Price: High to Low</a></li><li><a href="#">Price: Low to High</a></li><li><a href="#">Product Name</a></li><li><a href="#" class="active">Relevance</a></li></ul></div></div></div><div class="mobile-menu"><button id="toggle-filters">Filters</button><button id="toggle-sortby">Sort By</button></div><div class="list"><ol><li index="0"><div class="picture"><a href="../../products/csm5125/csm5125/index.html" data-broken-link="true"><picture><source type="image/webp" srcset="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160 1x,https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160 2x, https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160 3x" media="(max-width: 900px)"><source type="image/webp" srcset="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160 1x, https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160 2x, https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160 3x"><img src="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160" max-width="330" max-height="396" alt="Fresco Original" loading="eager" class="product-image-photo"></picture></a></div><div class="name"><a href="../../products/csm5125/csm5125/index.html" data-broken-link="true">Fresco Original</a></div><div class="description"><a href="../../products/csm5125/csm5125/index.html" data-broken-link="true">Engineered for the discerning coffee devotee, the single-serve espresso unit merges modern elegance with artisanal precision for an effortlessly exquisite brew.</a></div><div class="price"><span class="price-final">$299.00</span></div></li><li index="1"><div class="picture"><a href="../../products/csm5131/csm5131/index.html" data-broken-link="true"><picture><source type="image/webp" srcset="https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c 1x,https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c 2x, https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c 3x" media="(max-width: 900px)"><source type="image/webp" srcset="https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c 1x, https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c 2x, https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c 3x"><img src="https://delivery-p154720-e1630809.adobeaemcloud.com/adobe/assets/urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c" max-width="330" max-height="396" alt="Fresco Deluxe" loading="eager" class="product-image-photo"></picture></a></div><div class="name"><a href="../../products/csm5131/csm5131/index.html" data-broken-link="true">Fresco Deluxe</a></div><div class="description"><a href="../../products/csm5131/csm5131/index.html" data-broken-link="true">Triple nozzle capacity with advanced features such as timed brewing, adjustable grind coarseness, and custom drink settings.</a></div><div class="price"><span class="price-final">$499.00</span></div></li><li index="2"><div class="picture"><a href="../../products/csm5148/csm5148/index.html" data-broken-link="true"><picture><source type="image/webp" srcset="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b 1x,https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b 2x, https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b 3x" media="(max-width: 900px)"><source type="image/webp" srcset="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b 1x, https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b 2x, https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b 3x"><img src="https://delivery-p149891-e1546481.adobeaemcloud.com/adobe/assets/urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b" max-width="330" max-height="396" alt="Fresco Expresso" loading="eager" class="product-image-photo"></picture></a></div><div class="name"><a href="../../products/csm5148/csm5148/index.html" data-broken-link="true">Fresco Expresso</a></div><div class="description"><a href="../../products/csm5148/csm5148/index.html" data-broken-link="true">Designed for connoisseurs of refined taste, the dual-nozzle system unites aesthetic sophistication with technical mastery, perfecting every bespoke coffee indulgence.</a></div><div class="price"><span class="price-final">$399.00</span></div></li></ol></div><div class="pagination"><div><label for="select-pagesize">Show:</label><select id="select-pagesize" name="pageSize"><option value="12">12 Items</option><option value="24">24 Items</option><option value="36">36 Items</option></select></div><div><label for="select-page">Page:</label><select id="select-page" name="page"><option value="1">1</option></select><span>of 1</span></div><div></div></div></div></div></div>
+    </section>
+
+    <section class="section section--form form-container" data-section="3">
+<div class="section__inner form-wrapper"><div class="form block" data-block-name="form">
+          <div>
+            <div>
+              <form data-action="https://forms.adobe.com/adobe/forms/af/submit/L2NvbnRlbnQvZnJlc2NvcGEvZXMvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt" novalidate="" data-redirect-url="" data-thank-you-msg="" data-source="aem" data-rules="true" data-id="L2NvbnRlbnQvZnJlc2NvcGEvZXMvbWFjaGluZXMvamNyOmNvbnRlbnQvcm9vdC9zZWN0aW9uXzE4MzQ3MjMyOS9mb3Jt" data-formpath="/content/frescopa/es/machines/jcr:content/root/section_183472329/form"><div class="plain-text-wrapper field-texto1741604206940 field-wrapper" data-id="text-d7b83e390b" id="text-d7b83e390b"><p><p></p>
+<h3>Formulario de consulta</h3>
+<p data-start="135" data-end="322">¿Buscas una máquina de café de alta calidad para mejorar tu experiencia con el café? Ya sea que sea un barista casero o necesite una máquina de nivel profesional para su negocio, lo tenemos cubierto.</p>
+<p data-start="324" data-end="509">Rellene el siguiente formulario para registrar su interés.</p>
+<p></p></p></div><fieldset class="panel-wrapper field-enquiry-form field-wrapper" data-id="panelcontainer-466192e233" id="panelcontainer-466192e233" name="enquiry_form"><legend class="field-label" data-visible="false">Formulario de consulta</legend><div class="text-wrapper field-nombre-de-pila field-wrapper" data-id="textinput-71ba1d0375" data-required="true"><label class="field-label">Nombre</label><input type="text" id="textinput-71ba1d0375" name="Nombre de pila" autocomplete="off" required="required"></div><div class="text-wrapper field-nombre-del-medio field-wrapper" data-id="textinput-56bcf38a92" data-required="false"><label class="field-label">Segundo nombre</label><input type="text" id="textinput-56bcf38a92" name="Nombre del medio" autocomplete="off"></div><div class="text-wrapper field-apellido field-wrapper" data-id="textinput-53da64b327" data-required="true"><label class="field-label">Apellido</label><input type="text" id="textinput-53da64b327" name="apellido" autocomplete="off" required="required"></div><div class="email-wrapper field-emailaddress field-wrapper" data-id="emailinput-fa5e21a2fd" data-required="true"><label class="field-label">Correo electrónico</label><input type="email" id="emailinput-fa5e21a2fd" name="emailAddress" autocomplete="off" required="required" pattern="([A-Za-z0-9][._]?)+[A-Za-z0-9]@[A-Za-z0-9]+(.?[A-Za-z0-9]){2}.([A-Za-z0-9]{2,4})?"></div><div class="text-wrapper field-n-mero-de-tel-fono field-wrapper" data-id="textinput-4d830f04dc" data-required="true"><label class="field-label">Número de teléfono</label><input type="text" id="textinput-4d830f04dc" name="número de teléfono" autocomplete="off" required="required"></div><div class="drop-down-wrapper field-preferredcoffeemachine field-wrapper" data-id="dropdown-763c3423cf" data-required="false"><label class="field-label">Máquina de café preferida</label><select title="" id="dropdown-763c3423cf" name="preferredCoffeeMachine" autocomplete="off"><option value="Original">Fresco Original</option><option value="Expresso">Fresco Expresso</option><option value="Deluxe">Fresco Deluxe</option></select></div><div class="drop-down-wrapper field-preferredpaymentmethod field-wrapper" data-id="dropdown-454ebde4ff" data-required="false"><label class="field-label">Método de pago preferido</label><select title="" id="dropdown-454ebde4ff" name="preferredPaymentMethod" autocomplete="off"><option value="Credit Card">Credit Card</option><option value="Cash on Delivery">Cash on Delivery</option></select></div><div class="number-wrapper field-cantidadrequerido field-wrapper" data-id="numberinput-3c64db2b70" data-required="false"><label class="field-label">Cantidad requerida</label><input type="number" id="numberinput-3c64db2b70" name="cantidadRequerido" autocomplete="off"></div><div class="number-wrapper field-budgetrange field-wrapper" data-id="numberinput-176a1bb8b2" data-required="false"><label class="field-label">Rango de presupuesto</label><input type="number" id="numberinput-176a1bb8b2" name="budgetRange" autocomplete="off"></div><div class="multiline-wrapper field-prop-sito field-wrapper" data-id="textinput-3f7567c888" data-required="false"><label class="field-label">Propósito de la compra</label><textarea id="textinput-3f7567c888" name="propósito" autocomplete="off"></textarea></div><fieldset class="checkbox-group-wrapper field-t-rminos-y-condiciones field-wrapper horizontal" data-id="checkboxgroup-5087c062d1" id="checkboxgroup-5087c062d1" name="Términos y condiciones" data-required="false" data-description="&lt;p&gt;Entiendo que mis datos personales serán procesados de acuerdo con la Política de Privacidad de Frescopa. Confirmo que soy mayor de 18 años y, al enviar este formulario, acepto que Frescopa se ponga en contacto conmigo en cualquier plataforma física/digital/social. Entiendo que puedo retirar mi consentimiento en cualquier momento.*&lt;/p&gt;"><legend class="field-label" data-visible="false">Acepto los Términos y Condiciones</legend><div class="checkbox-wrapper" data-id="t-rminos-y-condiciones"><input type="checkbox" value="agree" id="t-rminos-y-condiciones" data-field-type="checkbox-group" name="Términos y condiciones"><label class="field-label">Acepto los Términos y Condiciones</label></div><div class="field-description"><p>Entiendo que mis datos personales serán procesados de acuerdo con la Política de Privacidad de Frescopa. Confirmo que soy mayor de 18 años y, al enviar este formulario, acepto que Frescopa se ponga en contacto conmigo en cualquier plataforma física/digital/social. Entiendo que puedo retirar mi consentimiento en cualquier momento.*</p></div></fieldset></fieldset><div class="button-wrapper field-submit1741604417302 field-wrapper submit-wrapper" data-id="submit-6351c70dfd"><button type="submit" class="button" id="submit-6351c70dfd" name="submit1741604417302">Enviar</button></div></form>
+            </div>
+          </div>
+        </div></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <p class="site-footer__logo"><a href="../../index.html" aria-label="Home - Frescopa"><img src="../../assets/icons/frescopa_logo.svg" alt="" width="200" height="54"></a></p>
+          <h6>Fréscopa Coffee &amp; Tea</h6>
+          <p><em>Smiles one cup at a time.</em></p>
+          <p>3900 Adobe Way, Lehi, UT 84043<br><a href="mailto:info@frescopa.coffee" title="info@frescopa.coffee">info@frescopa.coffee</a><br>(385) 345-0000</p>
+        </div>
+        <div class="site-footer__cols">
+          <div class="site-footer__col">
+            <h6>Machines</h6>
+            <ul>
+              <li>Espresso Machines</li>
+              <li>Fréscopa Major</li>
+              <li>Fréscopa Minor</li>
+              <li>Autodrip Coffee Makers</li>
+              <li>Coffee Grinders</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>Coffee</h6>
+            <ul>
+              <li><a href="../../coffee/index.html" title="Bagged Coffee">Bagged Coffee</a></li>
+              <li><a href="../../coffee/index.html" title="Coffee Pods">Coffee Pods</a></li>
+              <li>Find a Retailer</li>
+              <li>Fréscopa Affiliate</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>Tea</h6>
+            <ul>
+              <li>Loose Leaf</li>
+              <li>Pods</li>
+              <li>Bundles</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>Accessories</h6>
+            <ul>
+              <li>Replacement Parts</li>
+              <li>Cups &amp; Mugs</li>
+              <li>Travel Mugs</li>
+              <li>Kettles &amp; Carafs</li>
+              <li>Carafs</li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h6>About Fréscopa</h6>
+            <ul>
+              <li><a href="../../about-us/index.html" title="About Us">About Us</a></li>
+              <li>Support</li>
+              <li><a href="../../locations/index.html" title="Find a Retailer">Find a Retailer</a></li>
+              <li><a href="../../business.html" title="Fréscopa Enterprise" data-broken-link="true">Fréscopa Enterprise</a></li>
+              <li><a href="../../sustainability/index.html" title="Sustainability">Sustainability</a></li>
+              <li><a href="../../blog/index.html" title="Blog" data-broken-link="true">Blog</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <div class="site-footer__bottom-row">
+          <p>© Fréscopa, Inc. All rights reserved.</p>
+          <p>Terms of Use &nbsp;| &nbsp;Privacy Policy &nbsp;| &nbsp;Cookie Notice &nbsp;| Diversity &amp; Inclusion &nbsp;| &nbsp;Social Responsibility &nbsp;| &nbsp;Site Map</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>

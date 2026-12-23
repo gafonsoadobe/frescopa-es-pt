@@ -1,0 +1,200 @@
+{
+  "/content/dam/frescopa/en/offers/fall-in-love-my-barista-subscription": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:56:58.863Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/1-cup": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:03.779Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/2-cups": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:08.200Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/3-4-cups": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:12.522Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/5-cups": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:16.952Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/beach": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:21.536Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/cabin": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:25.790Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/coffee-profile": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:30.220Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/feel-type": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:35.055Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/flavour-profile": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:40.104Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/flavour-type": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:44.582Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/roast-type": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:49.028Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/content/dam/frescopa/en/quiz/taste-type": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:53.186Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/en/locations/locationslist": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:57:57.717Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/placeholders": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:02.188Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/products/default/metadata": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:06.817Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/es/search": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:11.193Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/placeholders": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:15.269Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/fr/search": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:19.551Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/placeholders": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:24.057Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/jp/search": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:28.534Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/locations/locationlist": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-23T03:58:32.585Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

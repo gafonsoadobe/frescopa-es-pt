@@ -1,0 +1,70 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "offer",
+  "title": "Offer",
+  "looks": [
+    {
+      "name": "default",
+      "description": "Beige (#f4e9dc) band, 12px radius, 40px bottom margin; column with 20px padding below 900px; from 900px a row (gap 120px, padding 50px 15% 50px 25%) over the small.svg coffee-bean background."
+    }
+  ],
+  "anatomy": [
+    {
+      "part": "content",
+      "selector": ".offer-content",
+      "description": "The band: copy column + action column."
+    },
+    {
+      "part": "title",
+      "selector": ".offer-title",
+      "description": "Headline (h4 from the content fragment), margin 10px (0 from 900px)."
+    },
+    {
+      "part": "detail",
+      "selector": ".offer-detail",
+      "description": "Detail paragraph(s)."
+    },
+    {
+      "part": "action",
+      "selector": ".offer-action",
+      "description": "Vertically centred column holding the secondary button; the anchor is the flex item."
+    }
+  ],
+  "properties": [
+    {
+      "name": "fragment",
+      "type": "link",
+      "required": true,
+      "part": "content",
+      "description": "Row 1: link to the offer content fragment (/content/dam/frescopa/<locale>/offers/<name>); headline, detail, callToAction and ctaUrl come from the AEM publish persisted query frescopa/OfferByPath."
+    },
+    {
+      "name": "variation",
+      "type": "text",
+      "required": false,
+      "part": "content",
+      "description": "Row 2: content fragment variation name (default main)."
+    },
+    {
+      "name": "headline",
+      "type": "text",
+      "required": false,
+      "part": "title",
+      "description": "Fallback when no fragment link is authored: an authored heading."
+    },
+    {
+      "name": "detail",
+      "type": "richtext",
+      "required": false,
+      "part": "detail",
+      "description": "Fallback: authored paragraphs."
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": false,
+      "part": "action",
+      "description": "Fallback: authored CTA link."
+    }
+  ]
+}

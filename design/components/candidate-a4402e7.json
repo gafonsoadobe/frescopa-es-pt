@@ -1,0 +1,19 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-a4402e7",
+  "title": "reward",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text"
+    },
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

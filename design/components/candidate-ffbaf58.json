@@ -1,0 +1,19 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-ffbaf58",
+  "title": "video",
+  "properties": [
+    {
+      "name": "body",
+      "type": "richtext"
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "media",
+      "type": "text"
+    }
+  ]
+}

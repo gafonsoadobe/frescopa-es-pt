@@ -1,0 +1,501 @@
+{
+  "containerMaxWidth": "1424px",
+  "probeWidth": 2560,
+  "shellMaxWidth": "1424px",
+  "caps": [
+    {
+      "kind": "shell",
+      "px": 1424,
+      "via": "max-width",
+      "selector": "body.appear > main > div.section.store-locator-container > div.store-locator-wrapper",
+      "pages": [
+        "https://frescopa.coffee/locations",
+        "https://frescopa.coffee/about-us"
+      ]
+    },
+    {
+      "kind": "shell",
+      "px": 1360,
+      "via": "max-width",
+      "selector": "body.appear > main > div.section.numbered > div.cards-wrapper",
+      "pages": [
+        "https://frescopa.coffee/sustainability"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1424,
+      "via": "max-width",
+      "selector": "body.variant-control.appear > main > div.section.teaser-container > div.teaser-wrapper",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/coffee",
+        "https://frescopa.coffee/en/products",
+        "https://frescopa.coffee/subscription",
+        "https://frescopa.coffee/locations",
+        "https://frescopa.coffee/quiz",
+        "https://frescopa.coffee/sustainability"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1340,
+      "via": "fixed",
+      "selector": "div.section.dm-scene7-template-container > div > div.product-list-page-custom.block > div.products",
+      "pages": [
+        "https://frescopa.coffee/coffee",
+        "https://frescopa.coffee/machines",
+        "https://frescopa.coffee/subscription",
+        "https://frescopa.coffee/contact-us"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1286,
+      "via": "fixed",
+      "selector": "div > form > fieldset.panel-wrapper.field-contacts-details > div.text-wrapper.field-firstname",
+      "pages": [
+        "https://frescopa.coffee/machines",
+        "https://frescopa.coffee/contact-us"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1264,
+      "via": "max-width",
+      "selector": "body.variant-control.appear > main > div.section.card-tiles > div.default-content-wrapper",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/machines"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1148,
+      "via": "fixed",
+      "selector": "div.cards-wrapper > div.cards.block > ul > li",
+      "pages": [
+        "https://frescopa.coffee/subscription",
+        "https://frescopa.coffee/sustainability"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1080,
+      "via": "max-width",
+      "selector": "div.quiz-wrapper > div.quiz.block > div > div.quiz-inner-container.step-0",
+      "pages": [
+        "https://frescopa.coffee/quiz"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 934,
+      "via": "fixed",
+      "selector": "div.quiz.block > div > div.quiz-inner-container.step-0 > h2",
+      "pages": [
+        "https://frescopa.coffee/quiz"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 912,
+      "via": "fixed",
+      "selector": "div.reward-wrapper > div.reward.light > div.reward-content > div.reward-left",
+      "pages": [
+        "https://frescopa.coffee/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 880,
+      "via": "fixed",
+      "selector": "#locator-map",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/locations"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 714,
+      "via": "max-width",
+      "selector": "div.section.teaser-container > div.teaser-wrapper > div.teaser.dark > div.foreground",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/coffee",
+        "https://frescopa.coffee/subscription",
+        "https://frescopa.coffee/quiz",
+        "https://frescopa.coffee/sustainability"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 660,
+      "via": "fixed",
+      "selector": "div.cards-wrapper > div.cards.block > ul > li",
+      "pages": [
+        "https://frescopa.coffee/"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 568,
+      "via": "fixed",
+      "selector": "div.offer-wrapper > div.offer.block > div.offer-content > div.offer-left",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/subscription",
+        "https://frescopa.coffee/sustainability"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 540,
+      "via": "max-width",
+      "selector": "div.section.teaser-container > div.teaser-wrapper > div.teaser.half-height > div.foreground",
+      "pages": [
+        "https://frescopa.coffee/machines",
+        "https://frescopa.coffee/contact-us",
+        "https://frescopa.coffee/quiz"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 480,
+      "via": "fixed",
+      "selector": "div.store-locator-wrapper > div.store-locator.block > div.shopfinder > div.sidepanel",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/subscription",
+        "https://frescopa.coffee/locations",
+        "https://frescopa.coffee/sustainability"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 420,
+      "via": "fixed",
+      "selector": "div.products > div.list > ol > li",
+      "pages": [
+        "https://frescopa.coffee/coffee"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 399,
+      "via": "fixed",
+      "selector": "div.products > div.list > ol > li",
+      "pages": [
+        "https://frescopa.coffee/machines"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 375,
+      "via": "max-width",
+      "selector": "#locator-map > div",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/coffee",
+        "https://frescopa.coffee/locations",
+        "https://frescopa.coffee/quiz"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 340,
+      "via": "max-width",
+      "selector": "ol > li > div.description > a",
+      "pages": [
+        "https://frescopa.coffee/coffee",
+        "https://frescopa.coffee/machines"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 319,
+      "via": "fixed",
+      "selector": "#locator-map > div > table > tr",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/coffee",
+        "https://frescopa.coffee/machines",
+        "https://frescopa.coffee/locations"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 296,
+      "via": "fixed",
+      "selector": "div.quiz-inner-container.step-0 > div.quiz-options > button > span.quiz-option-description",
+      "pages": [
+        "https://frescopa.coffee/quiz"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 265,
+      "via": "max-width",
+      "selector": "div.store-locator.block > div.shopfinder > div.sidepanel > h3.sidepanel__title",
+      "pages": [
+        "https://frescopa.coffee/",
+        "https://frescopa.coffee/machines",
+        "https://frescopa.coffee/en/products",
+        "https://frescopa.coffee/locations",
+        "https://frescopa.coffee/quiz"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://frescopa.coffee/",
+      "section": 0,
+      "selector": "body.variant-control.appear > main > div.section.teaser-container",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/",
+      "section": 1,
+      "selector": "body.variant-control.appear > main > div.section.offer-container",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/",
+      "section": 2,
+      "selector": "body.variant-control.appear > main > div.section.store-locator-container",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/",
+      "section": 3,
+      "selector": "body.variant-control.appear > main > div.section.card-tiles",
+      "px": 1264
+    },
+    {
+      "url": "https://frescopa.coffee/",
+      "section": 4,
+      "selector": "body.variant-control.appear > main > div.section.home",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/",
+      "section": 5,
+      "selector": "body.variant-control.appear > main > div.section.reward-container",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/coffee",
+      "section": 0,
+      "selector": "body.appear > main > div.section.teaser-container",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/coffee",
+      "section": 1,
+      "selector": "body.appear > main > div.section.dm-scene7-template-container",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/machines",
+      "section": 0,
+      "selector": "body.appear > main > div.section.teaser-container",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/machines",
+      "section": 1,
+      "selector": "body.appear > main > div.section",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/machines",
+      "section": 2,
+      "selector": "body.appear > main > div.section.embed-adaptive-form-container",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/machines",
+      "section": 3,
+      "selector": "body.appear > main > div.section.sticky-cta-container",
+      "px": 265
+    },
+    {
+      "url": "https://frescopa.coffee/en/products",
+      "section": 0,
+      "selector": "body.appear > main > div.section.product-list-page-container > div.default-content-wrapper",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/en/products",
+      "section": 1,
+      "selector": "body.appear > main > div.section.product-list-page-container > div.product-list-page-wrapper",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/subscription",
+      "section": 0,
+      "selector": "body.appear > main > div.section.numbered",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/subscription",
+      "section": 1,
+      "selector": "body.appear > main > div.section.numbered",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/locations",
+      "section": 0,
+      "selector": "body.appear > main > div.section.store-locator-container > div.default-content-wrapper",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/locations",
+      "section": 1,
+      "selector": "body.appear > main > div.section.store-locator-container > div.store-locator-wrapper",
+      "px": 880
+    },
+    {
+      "url": "https://frescopa.coffee/contact-us",
+      "section": 0,
+      "selector": "body.appear > main > div.section.teaser-container",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/contact-us",
+      "section": 1,
+      "selector": "body.appear > main > div.section",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/contact-us",
+      "section": 2,
+      "selector": "body.appear > main > div.section.teaser-container",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/contact-us",
+      "section": 3,
+      "selector": "body.appear > main > div.section.form-container",
+      "px": 1360
+    },
+    {
+      "url": "https://frescopa.coffee/quiz",
+      "section": 0,
+      "selector": "body.appear > main > div.section.teaser-container > div.teaser-wrapper",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/quiz",
+      "section": 1,
+      "selector": "body.appear > main > div.section.teaser-container > div.quiz-wrapper",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/sustainability",
+      "section": 0,
+      "selector": "body.appear > main > div.section.blog",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/sustainability",
+      "section": 1,
+      "selector": "body.appear > main > div.section.numbered",
+      "px": 1424
+    },
+    {
+      "url": "https://frescopa.coffee/sustainability",
+      "section": 2,
+      "selector": "body.appear > main > div.section.numbered",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 0,
+      "selector": "#about-us",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 1,
+      "selector": "main > div.section > div.default-content-wrapper > p",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 2,
+      "selector": "main > div.section > div.default-content-wrapper > p",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 3,
+      "selector": "#our-story",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 4,
+      "selector": "main > div.section > div.default-content-wrapper > p",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 5,
+      "selector": "#what-we-do",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 6,
+      "selector": "main > div.section > div.default-content-wrapper > ul",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 7,
+      "selector": "#why-frescopa",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 8,
+      "selector": "main > div.section > div.default-content-wrapper > p",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 9,
+      "selector": "main > div.section > div.default-content-wrapper > p",
+      "px": null
+    },
+    {
+      "url": "https://frescopa.coffee/about-us",
+      "section": 10,
+      "selector": "main > div.section > div.default-content-wrapper > p",
+      "px": null
+    }
+  ],
+  "capRegister": [
+    "contentMaxWidth differs between archetypes: 1424 (https://frescopa.coffee/), 1424 (https://frescopa.coffee/coffee), 1360 (https://frescopa.coffee/machines), 1424 (https://frescopa.coffee/en/products), 1424 (https://frescopa.coffee/subscription), 1424 (https://frescopa.coffee/locations), 1360 (https://frescopa.coffee/contact-us), 1424 (https://frescopa.coffee/quiz), 1360 (https://frescopa.coffee/sustainability), 1424 (https://frescopa.coffee/about-us) — decide per template in the inconsistency register",
+    "shellMaxWidth differs between archetypes: fluid (https://frescopa.coffee/), fluid (https://frescopa.coffee/coffee), fluid (https://frescopa.coffee/machines), fluid (https://frescopa.coffee/en/products), fluid (https://frescopa.coffee/subscription), 1424 (https://frescopa.coffee/locations), fluid (https://frescopa.coffee/contact-us), fluid (https://frescopa.coffee/quiz), 1360 (https://frescopa.coffee/sustainability), 1424 (https://frescopa.coffee/about-us)"
+  ],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-22T23:12:17.790Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://frescopa.coffee/",
+      "https://frescopa.coffee/coffee",
+      "https://frescopa.coffee/machines",
+      "https://frescopa.coffee/en/products",
+      "https://frescopa.coffee/subscription",
+      "https://frescopa.coffee/locations",
+      "https://frescopa.coffee/contact-us",
+      "https://frescopa.coffee/quiz",
+      "https://frescopa.coffee/sustainability",
+      "https://frescopa.coffee/about-us"
+    ]
+  }
+}

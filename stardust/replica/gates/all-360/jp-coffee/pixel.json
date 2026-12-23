@@ -1,0 +1,307 @@
+{
+  "a": "stardust/replica/gates/all-360/jp-coffee/origin.png",
+  "b": "stardust/replica/gates/all-360/jp-coffee/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5236,
+    "mode": "overlap"
+  },
+  "heightDelta": 0,
+  "differingPixels": 270,
+  "pct": 0.01,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/jp-coffee/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0,
+  "textBoxes": 145,
+  "textPixels": 328903,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 0
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 0
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 0
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 0
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 0
+    },
+    {
+      "y0": 5000,
+      "y1": 5236,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 0.01,
+    "differingPixels": 270,
+    "compared": {
+      "width": 360,
+      "height": 5236,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 5000,
+        "y1": 5236,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": null,
+    "reason": "no offset step found",
+    "candidate": {
+      "pct": 0.01,
+      "steps": 0,
+      "totalShift": 0
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--d83ff13f--aemcoder.aem.page/jp/coffee",
+    "key": {
+      "v": 3,
+      "build": "https://main--d83ff13f--aemcoder.aem.page/jp/coffee",
+      "source": "https://frescopa.coffee/jp/coffee",
+      "masks": "74234e98afe7498f",
+      "presence": "74234e98afe7498f",
+      "clipAllow": "74234e98afe7498f",
+      "override": "74234e98afe7498f",
+      "units": "4f53cda18c2baa0c",
+      "options": "bf5047b0a5c65691",
+      "reference": "db9affc55a2529d5",
+      "archetype": "1d8fc6ceb1f94c63",
+      "captures": "6c0c1f757f0a735c",
+      "instruments": "be3e1bc62c49e389",
+      "page content": "ec28bd3f826fc22c",
+      "shared code": "f4acedd27df6ef28",
+      "block article": "a78af2205b2fda45",
+      "block product-list-page-custom": "bdd7e00fa54f5b4a",
+      "block store-locator": "45044b0d18c53cd5",
+      "block teaser": "f6ccd1919e9bae25"
+    },
+    "probes": {
+      "content": {
+        "totals": {
+          "missingHeadings": 0,
+          "hiddenHeadings": 0,
+          "extraHeadings": 0,
+          "missingLinks": 0,
+          "hiddenLinks": 0,
+          "movedLinks": 0,
+          "extraLinks": 0,
+          "missingButtons": 0,
+          "hiddenButtons": 0,
+          "controlState": 0,
+          "countDeltas": 0,
+          "findings": 0,
+          "structural": 0,
+          "missing": 0,
+          "hidden": 0
+        },
+        "variable": [],
+        "reason": null,
+        "tier": "chrome"
+      },
+      "clip": {
+        "counts": {
+          "textClipped": 0,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 1,
+          "horizontal": 4,
+          "offPage": 1,
+          "textNodes": 64,
+          "controls": 35,
+          "total": 0
+        },
+        "groups": [
+          {
+            "kind": "TEXT SCROLL-HIDDEN",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.teaser-content",
+            "path": "div.teaser-content > div.teaser-text > div.teaser-title > h3#フレスコパコーヒー",
+            "text": "フレスコパコーヒー",
+            "cutMin": 41,
+            "cutMax": 41
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.section.product-list-page-custom-container",
+            "path": "div.article.block > div.article-content > div > h4#the-magic-of-espresso",
+            "text": "the magic of espresso",
+            "cutMin": 28,
+            "cutMax": 28
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "div.section.product-list-page-custom-container",
+            "path": "div.article.block > div.article-content > div > p.detail",
+            "text": "espresso is the foundation of many popular coffee drinks! th",
+            "cutMin": 26,
+            "cutMax": 26
+          },
+          {
+            "kind": "CONTROL X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "li.plp-product",
+            "path": "li.plp-product > div.plp-name > p > a",
+            "text": "afternoon delight",
+            "cutMin": 6,
+            "cutMax": 6
+          },
+          {
+            "kind": "TEXT X-CUT",
+            "advisory": true,
+            "n": 1,
+            "clipper": "a",
+            "path": "li.plp-product > div.plp-name > p > a",
+            "text": "afternoon delight",
+            "cutMin": 6,
+            "cutMax": 6
+          }
+        ],
+        "origin": {
+          "textClipped": 1,
+          "textHidden": 0,
+          "controlHidden": 0,
+          "controlClipped": 0,
+          "clamped": 0,
+          "collapsed": 0,
+          "scrollHidden": 0,
+          "horizontal": 4,
+          "offPage": 1,
+          "textNodes": 64,
+          "controls": 35,
+          "total": 1
+        },
+        "source": "content-presence"
+      }
+    },
+    "at": "2026-12-23T05:22:56.721Z"
+  }
+}

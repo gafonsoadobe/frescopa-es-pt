@@ -1,0 +1,213 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/machines-360/vdiff-iter3/
+source side: the live snapshot stardust/replica/gates/machines-360/live-snapshot.json (frozen 2026-12-23T00:01:09.075Z) — no live navigation; proto-full.png = stardust/replica/gates/machines-360/baseline.png
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3754,
+  "textLen": 1673,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160",
+    "natural": "341x341",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c",
+    "natural": "341x185",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b",
+    "natural": "311x191",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_11a0c20c931ee3fddaf8407e0a34ac367900e9430.svg?width=750&format=svg&optimize=medium",
+    "natural": "28x28",
+    "rendered": "28x28",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Frescopa Coffee Machines",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "56px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Enquiry form",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "Baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "title",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "title",
+    "width": 272,
+    "left": 44
+   },
+   {
+    "sel": "form",
+    "width": 312,
+    "left": 24
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 3754,
+  "textLen": 1673,
+  "images": [
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "128x35",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:8e7990e0-4758-4fe1-9357-9e6d7f555160",
+    "natural": "1024x1024",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:59d0ace8-675f-43d9-a28d-0adedf77791c",
+    "natural": "1024x556",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "urn:aaid:aem:f8cb3fc8-dd58-4033-bc7b-e322e914933b",
+    "natural": "933x573",
+    "rendered": "95x113",
+    "fit": "contain",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "media_11a0c20c931ee3fddaf8407e0a34ac367900e9430.svg?width=750&format=svg&optimize=medium",
+    "natural": "28x28",
+    "rendered": "28x28",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "frescopa_logo.svg",
+    "natural": "1391x378",
+    "rendered": "150x41",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Frescopa Coffee Machines",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "54px",
+    "family": "baskerville",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Enquiry form",
+    "color": "rgb(88, 24, 29)",
+    "fontSize": "48px",
+    "family": "baskerville",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "SHOP NOW",
+    "color": "rgb(255, 255, 255)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "teaser__text",
+    "width": 232,
+    "left": 64
+   },
+   {
+    "sel": "section__inner",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "enquiry__field",
+    "width": 302,
+    "left": 34
+   }
+  ]
+ }
+}
