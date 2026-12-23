@@ -4,8 +4,9 @@
  */
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
+import t from '../../scripts/i18n.js';
 
-const LOCALES = ['es', 'fr', 'jp', 'de'];
+const LOCALES = ['es', 'fr', 'jp', 'de', 'pt-br'];
 const HOME_LABEL = 'Home - Frescopa';
 
 /**
@@ -70,7 +71,7 @@ export default async function decorate(block) {
 
   brand.querySelectorAll('a').forEach((a) => {
     if (!a.textContent.trim() && !a.getAttribute('aria-label')) {
-      a.setAttribute('aria-label', HOME_LABEL);
+      a.setAttribute('aria-label', t(HOME_LABEL));
     }
   });
 

@@ -16,6 +16,8 @@
  * @ew-exempt config rows (category, urlPath) — text-as-metadata, never displayed
  */
 
+import translate from '../../scripts/i18n.js';
+
 const SORTS = ['Price: High to Low', 'Price: Low to High', 'Product Name', 'Relevance'];
 
 function el(tag, className, ...children) {
@@ -147,12 +149,13 @@ export default function decorate(block) {
   products.forEach((li, i) => { li.dataset.index = i; });
 
   const menu = el('ul', '', ...SORTS.map((label) => {
-    const a = el('a', label === 'Relevance' ? 'active' : '', label);
+    const a = el('a', label === 'Relevance' ? 'active' : '', translate(label));
+    a.dataset.sort = label;
     a.href = '#';
     return el('li', '', a);
   }));
-  const sortButton = el('button', '', 'Sort By: Relevance');
-  const close = el('button', 'plp-close', 'Close');
+  const sortButton = el('button', '', translate('Sort By: {0}', translate('Relevance')));
+  const close = el('button', 'plp-close', translate('Close'));
   const overlay = el('div', 'plp-overlay', close, menu);
   const sort = el('div', 'plp-sort', sortButton, overlay);
   [sortButton, close].forEach((b) => { b.type = 'button'; });
@@ -163,14 +166,14 @@ export default function decorate(block) {
     if (!a) return;
     e.preventDefault();
     menu.querySelectorAll('a').forEach((x) => x.classList.toggle('active', x === a));
-    sortButton.textContent = `Sort By: ${a.textContent}`;
+    sortButton.textContent = translate('Sort By: {0}', a.textContent);
     overlay.classList.remove('active');
-    sortList(list, a.textContent);
+    sortList(list, a.dataset.sort);
   });
 
-  const title = el('div', 'plp-title', el('span', '', `(${products.length} Products)`), sort);
-  const filtersBtn = el('button', '', 'Filters');
-  const sortByBtn = el('button', '', 'Sort By');
+  const title = el('div', 'plp-title', el('span', '', translate('({0} Products)', products.length)), sort);
+  const filtersBtn = el('button', '', translate('Filters'));
+  const sortByBtn = el('button', '', translate('Sort By'));
   [filtersBtn, sortByBtn].forEach((b) => { b.type = 'button'; });
   sortByBtn.addEventListener('click', () => overlay.classList.toggle('active'));
   const toolbar = el('div', 'plp-menu', filtersBtn, sortByBtn);
@@ -178,7 +181,7 @@ export default function decorate(block) {
   // the source's first page-size option is the base size: 6 at <= 900px, else 12
   const base = window.matchMedia('(width <= 900px)').matches ? 6 : 12;
   const sizes = el('select', '', ...[base, 24, 36].map((n) => {
-    const o = el('option', '', `${n} Items`);
+    const o = el('option', '', translate('{0} Items', n));
     o.value = n;
     return o;
   }));
@@ -187,13 +190,13 @@ export default function decorate(block) {
   const pages = el('select', '', Object.assign(el('option', '', '1'), { value: 1 }));
   pages.id = `select-page${suffix}`;
   pages.name = 'page';
-  const sizeLabel = Object.assign(el('label', '', 'Show:'), { htmlFor: sizes.id });
-  const pageLabel = Object.assign(el('label', '', 'Page:'), { htmlFor: pages.id });
+  const sizeLabel = Object.assign(el('label', '', translate('Show:')), { htmlFor: sizes.id });
+  const pageLabel = Object.assign(el('label', '', translate('Page:')), { htmlFor: pages.id });
   const pagination = el(
     'div',
     'plp-pagination',
     el('div', '', sizeLabel, sizes),
-    el('div', '', pageLabel, pages, el('span', '', 'of 1')),
+    el('div', '', pageLabel, pages, el('span', '', translate('of {0}', 1))),
   );
 
   const productsBox = el('div', 'plp-products', title, toolbar, list, pagination);
