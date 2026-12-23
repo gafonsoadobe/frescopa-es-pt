@@ -7,9 +7,10 @@
  */
 import { getMetadata } from '../../scripts/aem.js';
 import { loadFragment } from '../fragment/fragment.js';
+import t from '../../scripts/i18n.js';
 
 const DESKTOP = window.matchMedia('(width >= 900px)');
-const LOCALES = ['es', 'fr', 'jp', 'de'];
+const LOCALES = ['es', 'fr', 'jp', 'de', 'pt-br'];
 const SHOW = 'nav-tools-panel--show';
 const HOME_LABEL = 'Home - Frescopa';
 
@@ -55,7 +56,7 @@ function moveContent(section, slot) {
 
 function accountIcon() {
   const svg = document.createRange().createContextualFragment(`
-    <svg width="25" height="25" viewBox="0 0 24 24" aria-label="My Account">
+    <svg width="25" height="25" viewBox="0 0 24 24" aria-label="${t('My Account')}">
       <g fill="none" stroke="#000000" stroke-width="1.5">
         <circle cx="12" cy="6" r="4"></circle>
         <path d="M20 17.5c0 2.485 0 4.5-8 4.5s-8-2.015-8-4.5S7.582 13 12 13s8 2.015 8 4.5Z"></path>
@@ -84,12 +85,12 @@ function signInForm() {
     stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>`).join('');
   return document.createRange().createContextualFragment(`
     <div class="signin">
-      <span class="signin-title">Sign in</span>
+      <span class="signin-title">${t('Sign in')}</span>
       <form class="signin-form" name="signIn_form">
         <div class="signin-field">
-          <input id="signin-email" type="text" name="email" placeholder="Email"
+          <input id="signin-email" type="text" name="email" placeholder="${t('Email')}"
             autocomplete="username">
-          <label for="signin-email">Email *</label>
+          <label for="signin-email">${t('Email *')}</label>
         </div>
         <div class="signin-field signin-field-password">
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
@@ -99,32 +100,32 @@ function signInForm() {
               transform="translate(5.25 2.25)"></rect></clipPath></defs>
           </svg>
           <input id="signin-password" type="password" name="password"
-            autocomplete="current-password" placeholder="Password" aria-label="Password"
+            autocomplete="current-password" placeholder="${t('Password')}" aria-label="${t('Password')}"
             aria-required="true">
-          <label for="signin-password">Password *</label>
-          <button class="signin-reveal" type="button" aria-label="Click to show password"
-            title="Click to show password">
+          <label for="signin-password">${t('Password *')}</label>
+          <button class="signin-reveal" type="button" aria-label="${t('Click to show password')}"
+            title="${t('Click to show password')}">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="${REVEAL_PATH}"
               stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
               stroke-linejoin="round"></path></svg>
           </button>
         </div>
         <div class="signin-actions">
-          <button class="signin-forgot" type="button"><span>Forgot password?</span></button>
-          <button class="signin-submit" type="submit"><span>Sign in</span></button>
+          <button class="signin-forgot" type="button"><span>${t('Forgot password?')}</span></button>
+          <button class="signin-submit" type="submit"><span>${t('Sign in')}</span></button>
         </div>
       </form>
     </div>
     <ul class="account-menu" hidden>
-      <li><a href="/customer/account">My Account</a></li>
-      <li><button type="button">Logout</button></li>
+      <li><a href="/customer/account">${t('My Account')}</a></li>
+      <li><button type="button">${t('Logout')}</button></li>
     </ul>`);
 }
 
 /** Builds the tool row: cart, search panel, account panel, sign-in link. */
 function buildTools(tools) {
   const cart = el('div', { class: 'nav-tool-wrap' }, [
-    el('button', { class: 'nav-tool nav-tool-cart', type: 'button', 'aria-label': 'Cart' }),
+    el('button', { class: 'nav-tool nav-tool-cart', type: 'button', 'aria-label': t('Cart') }),
   ]);
 
   const searchBtn = el('button', {
@@ -132,9 +133,9 @@ function buildTools(tools) {
     type: 'button',
     'aria-expanded': 'false',
     'aria-controls': 'nav-search-panel',
-  }, ['Search']);
+  }, [t('Search')]);
   const searchInput = el('input', {
-    id: 'search', type: 'search', name: 'q', placeholder: 'Search', 'aria-label': 'Search',
+    id: 'search', type: 'search', name: 'q', placeholder: t('Search'), 'aria-label': t('Search'),
   });
   const [first] = window.location.pathname.split('/').filter(Boolean);
   const searchAction = LOCALES.includes(first) ? `/${first}/search` : '/search';
@@ -156,7 +157,7 @@ function buildTools(tools) {
   const account = el('div', { class: 'nav-tool-wrap' }, [accountBtn, accountPanel]);
 
   const redirect = encodeURIComponent(window.location.pathname);
-  const signIn = el('a', { class: 'nav-signin', href: `/login?redirect=${redirect}` }, ['Sign in']);
+  const signIn = el('a', { class: 'nav-signin', href: `/login?redirect=${redirect}` }, [t('Sign in')]);
 
   tools.append(cart, search, account, signIn);
 
@@ -202,7 +203,7 @@ function wireDrawer(nav, hamburger) {
   const setOpen = (open) => {
     nav.setAttribute('aria-expanded', String(open));
     hamburger.setAttribute('aria-expanded', String(open));
-    hamburger.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    hamburger.setAttribute('aria-label', t(open ? 'Close navigation' : 'Open navigation'));
     document.body.style.overflowY = open && !DESKTOP.matches ? 'hidden' : '';
   };
   setOpen(false);
@@ -235,7 +236,7 @@ export default async function decorate(block) {
   const hamburger = el('button', {
     class: 'nav-hamburger',
     type: 'button',
-    'aria-label': 'Open navigation',
+    'aria-label': t('Open navigation'),
     'aria-controls': 'nav-sections',
     'aria-expanded': 'false',
   }, [el('span', { class: 'nav-hamburger-icon' })]);
@@ -244,7 +245,7 @@ export default async function decorate(block) {
   moveContent(brand, brandSlot);
   brandSlot.querySelectorAll('a').forEach((a) => {
     if (!a.textContent.trim() && !a.getAttribute('aria-label')) {
-      a.setAttribute('aria-label', HOME_LABEL);
+      a.setAttribute('aria-label', t(HOME_LABEL));
     }
   });
 
@@ -258,7 +259,7 @@ export default async function decorate(block) {
   moveContent(toolsSection, toolsSlot);
   buildTools(toolsSlot);
 
-  const nav = el('nav', { class: 'nav', id: 'nav', 'aria-label': 'Main' }, [
+  const nav = el('nav', { class: 'nav', id: 'nav', 'aria-label': t('Main') }, [
     hamburger, brandSlot, sectionsSlot, toolsSlot,
   ]);
 

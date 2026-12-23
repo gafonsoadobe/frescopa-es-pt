@@ -161,7 +161,8 @@ export function decorateMain(main) {
  */
 async function loadEager(doc) {
   import('./martech.js').then((m) => m.loadConsent());
-  document.documentElement.lang = 'en';
+  // the page language drives scripts/i18n.js (the local preview serves pages under /content/)
+  document.documentElement.lang = /^(\/content)?\/pt-br(\/|$)/.test(window.location.pathname) ? 'pt-BR' : 'en';
   decorateTemplateAndTheme();
   const main = doc.querySelector('main');
   if (main) {

@@ -14,6 +14,8 @@
  * @ew-exempt <a> media row — image reference the source block never displays
  */
 
+import t from '../../scripts/i18n.js';
+
 const MAPS_KEY = 'AIzaSyB4er8NcF-CGHY4ELZbqMlqzAkgsyt798g';
 const MAP_DEFAULTS = { lat: 36.121, lng: -115.17, zoom: 17 };
 const pendingMaps = [];
@@ -63,7 +65,7 @@ function asElement(cell) {
 }
 
 function localePrefix() {
-  const m = window.location.pathname.match(/^\/(en|fr|es|jp)\//);
+  const m = window.location.pathname.match(/^\/(en|fr|es|jp|pt-br)\//);
   return m ? `/${m[1]}/` : '/';
 }
 
@@ -117,11 +119,11 @@ export default function decorate(block) {
   input.type = 'text';
   input.name = 'search';
   input.placeholder = placeholderCell ? placeholderCell.textContent.trim() : '';
-  input.setAttribute('aria-label', input.placeholder || 'Search');
+  input.setAttribute('aria-label', input.placeholder || t('Search'));
   const button = document.createElement('button');
   button.className = 'store-locator-button';
   button.type = 'submit';
-  button.textContent = buttonCell ? buttonCell.textContent.trim() : 'Search';
+  button.textContent = buttonCell ? buttonCell.textContent.trim() : t('Search');
   box.append(input, button);
   form.append(box);
   panel.append(form);

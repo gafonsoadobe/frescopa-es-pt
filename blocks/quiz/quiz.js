@@ -18,6 +18,8 @@
  * AEM content fragment editor), not document text; the only authored node is the CF link.
  */
 
+import t from '../../scripts/i18n.js';
+
 const AEM_PUBLISH = 'https://publish-p149891-e1546481.adobeaemcloud.com';
 const PERSISTED_QUERY = '/graphql/execute.json/frescopa/QuizByPath';
 const LOGIN_SUBTITLE = 'to get your full MyBarista coffee quiz results and add recommendations'
@@ -88,7 +90,7 @@ export default async function decorate(block) {
   let step = 0;
   let answers = [];
 
-  const progressText = () => `Question ${step + 1} of ${total}`;
+  const progressText = () => t('Question {0} of {1}', step + 1, total);
 
   function patchQuestion(container, q) {
     container.className = `quiz-inner-container step-${step}`;
@@ -136,21 +138,21 @@ export default async function decorate(block) {
       block.replaceChildren(el(
         'div',
         { class: 'quiz-results' },
-        el('h2', { class: 'profile-heading' }, 'Your coffee profile:'),
+        el('h2', { class: 'profile-heading' }, t('Your coffee profile:')),
         el(
           'div',
           { class: 'quiz-result' },
           el('h1', { class: 'profile-title' }, title),
-          el('div', { class: 'profile-subtitle' }, 'What does it mean?'),
-          el('h2', { class: 'login-title' }, 'Sign in or create an account'),
-          el('p', { class: 'login-subtitle' }, LOGIN_SUBTITLE),
+          el('div', { class: 'profile-subtitle' }, t('What does it mean?')),
+          el('h2', { class: 'login-title' }, t('Sign in or create an account')),
+          el('p', { class: 'login-subtitle' }, t(LOGIN_SUBTITLE)),
           el(
             'div',
             { class: 'login-form-container' },
             el(
               'form',
               { class: 'login-form', onsubmit: (e) => e.preventDefault() },
-              el('label', { for: 'quiz-email', class: 'login-label' }, 'Email'),
+              el('label', { for: 'quiz-email', class: 'login-label' }, t('Email')),
               el('input', {
                 type: 'email',
                 id: 'quiz-email',
@@ -158,7 +160,7 @@ export default async function decorate(block) {
                 required: '',
                 autocomplete: 'email',
               }),
-              el('label', { for: 'quiz-password', class: 'login-label' }, 'Password'),
+              el('label', { for: 'quiz-password', class: 'login-label' }, t('Password')),
               el('input', {
                 type: 'password',
                 id: 'quiz-password',
@@ -166,19 +168,19 @@ export default async function decorate(block) {
                 required: '',
                 autocomplete: 'current-password',
               }),
-              el('button', { type: 'submit', class: 'button primary' }, 'Sign in'),
-              el('a', { href: '#', class: 'login-forgot' }, 'Forgot Password?'),
+              el('button', { type: 'submit', class: 'button primary' }, t('Sign in')),
+              el('a', { href: '#', class: 'login-forgot' }, t('Forgot Password?')),
             ),
             el(
               'div',
               { class: 'login-bottom-text' },
-              'Don\'t have a Fr\u00e9scopa account yet? ',
-              el('a', { href: '#', class: 'login-create' }, 'Create one today'),
+              t('Don\'t have a Fr\u00e9scopa account yet? '),
+              el('a', { href: '#', class: 'login-create' }, t('Create one today')),
             ),
             el(
               'button',
               { type: 'button', class: 'button secondary', onclick: restart },
-              'Restart Quiz',
+              t('Restart Quiz'),
             ),
           ),
         ),
@@ -220,7 +222,7 @@ export default async function decorate(block) {
               max: '10',
               value: '5',
               class: 'quiz-slider',
-              'aria-label': `${o.minOption} to ${o.maxOption}`,
+              'aria-label': t('{0} to {1}', o.minOption, o.maxOption),
             }),
           )),
           el(
@@ -234,7 +236,7 @@ export default async function decorate(block) {
                 e.preventDefault();
                 next();
               },
-            }, 'Get Your Results'),
+            }, t('Get Your Results')),
           ),
         ),
         el('div', { class: 'quiz-progress' }, progressText()),

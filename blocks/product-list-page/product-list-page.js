@@ -16,6 +16,8 @@
  *   never authored on the source
  */
 
+import t from '../../scripts/i18n.js';
+
 const NO_RESULTS = 'Your search returned no results.';
 const ICON = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" '
   + 'viewBox="0 0 16 16" aria-hidden="true"><path d="M8.982 1.566a1.13 1.13 0 0 0-1.96 0L.165 '
@@ -86,7 +88,7 @@ async function loadLive(block, results) {
       .filter(Boolean);
     if (!items.length) return;
     const count = results.querySelector('.plp-count');
-    count.textContent = `${items.length} products`;
+    count.textContent = t('{0} products', items.length);
     count.hidden = false;
     results.querySelector('.plp-empty').replaceWith(el('ol', 'plp-list', ...items.map(buildTile)));
   } catch (e) {
@@ -103,11 +105,11 @@ export default function decorate(block) {
     }
   });
 
-  const count = el('p', 'plp-count', '0 products');
+  const count = el('p', 'plp-count', t('{0} products', 0));
   count.hidden = true;
   const icon = el('span', 'plp-icon');
   icon.innerHTML = ICON;
-  const notice = el('div', 'plp-notice', icon, el('h3', 'plp-message', NO_RESULTS));
+  const notice = el('div', 'plp-notice', icon, el('h3', 'plp-message', t(NO_RESULTS)));
   notice.setAttribute('role', 'status');
   const results = el('div', 'plp-results', count, el('div', 'plp-empty', notice));
 

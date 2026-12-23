@@ -14,9 +14,11 @@
  * @ew-exempt all — definition-driven form; the authored rows are the JSON/link config
  */
 
+import translate from '../../scripts/i18n.js';
+
 const SUBMIT_SERVICE = 'https://forms.adobe.com/adobe/forms/af/submit/';
 const SUBMIT_BASE = 'https://forms.adobe.com';
-const THANK_YOU = 'Thank you for your submission.';
+const THANK_YOU = translate('Thank you for your submission.');
 
 const toClassName = (s) => String(s || '').toLowerCase().replace(/[^0-9a-z]/gi, '-')
   .replace(/-+/g, '-')
@@ -146,8 +148,8 @@ function wizardButtons(fs) {
     w.append(b);
     return [w, b];
   };
-  const [prevWrap, prev] = make('prev', 'Back');
-  const [nextWrap, next] = make('next', 'Continue');
+  const [prevWrap, prev] = make('prev', translate('Back'));
+  const [nextWrap, next] = make('next', translate('Continue'));
   const go = (delta) => {
     const steps = [...fs.querySelectorAll(':scope > fieldset')];
     const at = steps.findIndex((st) => st.classList.contains('current-wizard-step'));
@@ -262,7 +264,7 @@ function renderField(fd) {
     button.className = 'button';
     button.id = fd.id;
     button.name = fd.name;
-    button.textContent = fd.label?.value || 'Submit';
+    button.textContent = fd.label?.value || translate('Submit');
     div.append(button);
     return div;
   }
@@ -334,7 +336,7 @@ async function sendForm(form) {
     message(form, 'success', form.dataset.thankYouMsg || THANK_YOU);
     form.reset();
   } catch (e) {
-    message(form, 'error', 'Some error occured while submitting the form');
+    message(form, 'error', translate('Some error occured while submitting the form'));
   } finally {
     if (button) button.disabled = false;
   }
