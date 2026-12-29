@@ -1,0 +1,61 @@
+/* Brand Concierge as an in-page section: a fixed-height panel the chat scrolls within. */
+main .brand-concierge {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  height: min(720px, 85vh);
+  height: min(720px, 85dvh);
+  margin-inline: auto;
+  max-width: 1200px;
+  width: 100%;
+}
+
+main .brand-concierge .brand-concierge-mount {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: auto;
+  width: 100%;
+}
+
+/* Adobe's widget sets height: 100% inside the mount; let it follow the panel height. */
+main .brand-concierge .brand-concierge-mount .brand-concierge-flex-wrapper {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  width: 100%;
+}
+
+main .brand-concierge .brand-concierge-mount .brand-concierge-container.initial-state {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+/* Welcome state: heading, suggestion cards and input centred in the panel. */
+main .brand-concierge .brand-concierge-mount .brand-concierge-container.initial-state
+  > .chat-interface:not(.input-align-page-bottom) {
+  box-sizing: border-box;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: var(--chat-interface-content-gap, 24px);
+  justify-content: center;
+  margin-inline: auto;
+  max-width: 100%;
+  min-height: 0;
+  width: 100%;
+}
+
+main .brand-concierge .brand-concierge-mount .chat-history {
+  min-height: 0 !important;
+}
+
+/* class name set by Adobe's widget */
+/* stylelint-disable-next-line selector-class-pattern */
+main .brand-concierge .brand-concierge-mount .bc-card__image {
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
+}
