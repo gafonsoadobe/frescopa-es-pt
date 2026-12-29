@@ -1,7 +1,7 @@
 /**
  * brand-concierge — an Adobe Brand Concierge chat shown as a section of the page.
  *
- * Authoring (one row, one cell): the name of the concierge to show, e.g. `latam-es`.
+ * Authoring (one row, one cell): the name of the concierge to show: `latam-es` or `latam-pt`.
  *   | Brand Concierge |
  *   | latam-es        |
  * Each name maps to an entry in CONCIERGES below: the Adobe Experience Platform connection
@@ -33,6 +33,11 @@ const CONCIERGES = {
     ...FRESCOPA_AEP,
     datastreamId: '7bdceffd-e548-4440-8f79-cfa5f793e951',
     style: 'latam-es',
+  },
+  'latam-pt': {
+    ...FRESCOPA_AEP,
+    datastreamId: '7bdceffd-e548-4440-8f79-cfa5f793e951',
+    style: 'latam-pt',
   },
 };
 
