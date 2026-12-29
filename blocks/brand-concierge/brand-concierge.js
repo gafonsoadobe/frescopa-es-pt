@@ -22,8 +22,10 @@ const ALLOY_SRC = 'https://cdn1.adoberesources.net/alloy/2.35.1/alloy.min.js';
 const AGENT_SRC = 'https://experience.adobe.net/solutions/experience-platform-brand-concierge-web-agent/static-assets/main.js';
 const ALLOY_INSTANCE = 'alloy';
 
+// orgId must be the organization that owns the datastream: the Web SDK reads the visitor
+// ID from a cookie named after it, and the concierge rejects requests without that ID.
 const FRESCOPA_AEP = {
-  orgId: '20BC21DB696622C60A495EE0@AdobeOrg',
+  orgId: '0E061E2D61F93F260A495FD6@AdobeOrg',
   region: 'va7',
   tenantId: 'adobeshowcase',
 };
