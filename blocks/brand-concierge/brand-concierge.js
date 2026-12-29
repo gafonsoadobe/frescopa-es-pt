@@ -24,13 +24,16 @@ const ALLOY_INSTANCE = 'alloy';
 
 const FRESCOPA_AEP = {
   orgId: '20BC21DB696622C60A495EE0@AdobeOrg',
-  datastreamId: 'e2729b7e-73d6-460f-af4c-0d9193b4c161',
   region: 'va7',
   tenantId: 'adobeshowcase',
 };
 
 const CONCIERGES = {
-  'latam-es': { ...FRESCOPA_AEP, style: 'latam-es' },
+  'latam-es': {
+    ...FRESCOPA_AEP,
+    datastreamId: '7bdceffd-e548-4440-8f79-cfa5f793e951',
+    style: 'latam-es',
+  },
 };
 
 // Adobe's web agent supports one concierge per page: the first block claims it.
