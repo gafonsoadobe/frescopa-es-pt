@@ -1,3 +1,17 @@
+/*
+ * The section gets the class `brand-concierge-container`, which Adobe's widget also uses (and
+ * lays out as a flex column). That shrank the block to its content, and the widget then chose
+ * its mobile layout on desktop: keep the section a plain block and the wrapper full width.
+ */
+main > .section.brand-concierge-container {
+  display: block;
+}
+
+main > .section.brand-concierge-container > .brand-concierge-wrapper {
+  box-sizing: border-box;
+  width: 100%;
+}
+
 /* Brand Concierge as an in-page section: a fixed-height panel the chat scrolls within. */
 main .brand-concierge {
   box-sizing: border-box;
