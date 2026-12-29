@@ -5,7 +5,7 @@
  *   | Brand Concierge |
  *   | latam-es        |
  * Each name maps to an entry in CONCIERGES below: the Adobe Experience Platform connection
- * (organization, datastream, region, analytics tenant) and its style file in `configs/`,
+ * (organization, datastream, region) and its style file in `configs/`,
  * downloaded as-is from the Brand Concierge UI (it sets `window.styleConfiguration`).
  * Unknown or missing names render nothing.
  *
@@ -27,7 +27,6 @@ const ALLOY_INSTANCE = 'alloy';
 const FRESCOPA_AEP = {
   orgId: '0E061E2D61F93F260A495FD6@AdobeOrg',
   region: 'va7',
-  tenantId: 'adobeshowcase',
 };
 
 const CONCIERGES = {
@@ -87,7 +86,6 @@ async function startConcierge(config, mount) {
     instanceName: ALLOY_INSTANCE,
     stylingConfigurations: styleConfiguration,
     selector: `#${mount.id}`,
-    analytics: { tenantId: config.tenantId },
     stickySession: false,
   });
 }
