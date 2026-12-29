@@ -33,12 +33,12 @@ const FRESCOPA_AEP = {
 const CONCIERGES = {
   'latam-es': {
     ...FRESCOPA_AEP,
-    datastreamId: '7bdceffd-e548-4440-8f79-cfa5f793e951',
+    datastreamId: '290f6ce8-5c9e-4f08-9852-69022a6ec9f7',
     style: 'latam-es',
   },
   'latam-pt': {
     ...FRESCOPA_AEP,
-    datastreamId: '7bdceffd-e548-4440-8f79-cfa5f793e951',
+    datastreamId: '71f916c7-6ee6-4dae-a05d-6a92497c5ecf',
     style: 'latam-pt',
   },
 };
